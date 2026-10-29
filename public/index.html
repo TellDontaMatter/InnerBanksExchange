@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBXchange Inventory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>IBXchange <span>Inventory</span></h1></header>
+<main>
+  <section class="card">
+    <h2 id="form-title">Submit inventory</h2>
+    <form id="item-form" novalidate>
+      <input type="hidden" name="id">
+      <div class="grid">
+        <label>SKU * <input name="sku" maxlength="64" required><small class="err" data-for="sku"></small></label>
+        <label>Name * <input name="name" maxlength="200" required><small class="err" data-for="name"></small></label>
+        <label>Quantity * <input name="quantity" type="number" min="0" step="1" value="0" required><small class="err" data-for="quantity"></small></label>
+        <label>Unit cost ($) <input name="unitCost" type="number" min="0" step="0.01"><small class="err" data-for="unitCost"></small></label>
+        <label>Category <input name="category" maxlength="100"></label>
+        <label>Location <input name="location" maxlength="100"></label>
+      </div>
+      <label>Notes <textarea name="notes" rows="2" maxlength="2000"></textarea></label>
+      <div class="actions">
+        <button type="submit" id="submit-btn">Submit</button>
+        <button type="button" id="cancel-btn" class="secondary" hidden>Cancel edit</button>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="card">
+    <div class="row"><h2>Current inventory</h2><input id="search" type="search" placeholder="Search…"></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>SKU</th><th>Name</th><th>Qty</th><th>Unit cost</th><th>Category</th><th>Location</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p id="empty" hidden>No inventory yet.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
