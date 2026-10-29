@@ -10,3 +10,13 @@ Required: `sku` (unique, case-insensitive), `name`, `quantity` (whole number >= 
 Optional: `unitCost`, `category`, `location`, `notes`. Validation failures return
 422 with `{ error, fields: { field: message } }`; duplicate SKUs return 409.
 Data is stored in `data/inventory.json`.
+
+## Deploy to Cloudflare (separate Worker + D1, own table)
+
+    npm i -D wrangler
+    npx wrangler d1 create ibxchange-inventory-db     # paste database_id into wrangler.toml
+    npx wrangler d1 migrations apply ibxchange-inventory-db --remote
+    npx wrangler deploy
+
+Local test: `npx wrangler d1 migrations apply ibxchange-inventory-db --local && npx wrangler dev --local`.
+NOTE: the API has no authentication yet. Add auth before exposing it publicly.
