@@ -61,6 +61,7 @@
     button:hover { opacity: 0.9; }
     button:disabled { opacity: 0.5; cursor: wait; }
     #status-msg { margin-top: 16px; text-align: center; font-size: 0.95rem; font-family: monospace; overflow-wrap: anywhere; }
+    #photo-preview { display: block; margin-top: 10px; max-width: 100%; max-height: 220px; border-radius: 8px; border: 1px solid var(--border); }
     .ok { color: var(--accent); }
     .bad { color: var(--danger); }
   </style>
@@ -85,6 +86,12 @@
       <div class="form-group">
         <label for="item-category">Category</label>
         <input type="text" id="item-category" maxlength="100" placeholder="e.g., Hardware, Concierge, Equipment">
+      </div>
+
+      <div class="form-group">
+        <label for="item-photo">Photo (optional)</label>
+        <input type="file" id="item-photo" accept="image/*">
+        <img id="photo-preview" alt="" hidden>
       </div>
 
       <div class="form-group">
@@ -140,6 +147,39 @@
       }
     }
 
+    // Shrinks a photo on the phone so it fits in the Firestore document (1 MB limit) without needing Storage.
+    function loadImage(file) {
+      return new Promise((resolve, reject) => {
+        const url = URL.createObjectURL(file);
+        const img = new Image();
+        img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
+        img.onerror = () => { URL.revokeObjectURL(url); reject(new Error("Could not read that photo. Try a JPEG or PNG.")); };
+        img.src = url;
+      });
+    }
+    async function shrinkPhoto(file) {
+      const img = await loadImage(file);
+      for (const [max, q] of [[800, 0.7], [640, 0.6], [480, 0.5]]) {
+        const scale = Math.min(1, max / Math.max(img.width, img.height));
+        const c = document.createElement("canvas");
+        c.width = Math.round(img.width * scale);
+        c.height = Math.round(img.height * scale);
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        const data = c.toDataURL("image/jpeg", q);
+        if (data.length < 380000) return data; // matches the limit in firestore.rules
+      }
+      throw new Error("That photo is too large even after shrinking. Pick a smaller one.");
+    }
+
+    const photoInput = document.getElementById("item-photo");
+    const photoPreview = document.getElementById("photo-preview");
+    photoInput.addEventListener("change", () => {
+      const f = photoInput.files[0];
+      if (!f) { photoPreview.hidden = true; return; }
+      photoPreview.src = URL.createObjectURL(f);
+      photoPreview.hidden = false;
+    });
+
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       submitBtn.disabled = true;
@@ -154,16 +194,21 @@
       if (!Number.isFinite(price) || price < 0) { show("✖ Enter a valid price (0 or more).", false); submitBtn.disabled = false; return; }
 
       try {
+        const file = photoInput.files[0];
+        const photo = file ? await shrinkPhoto(file) : null;
+        const record = { name, price, category, status, timestamp: serverTimestamp() };
+        if (photo) record.photo = photo;
         // A hung network never rejects on its own; give up after 15s so the button doesn't stay stuck.
         await Promise.race([
-          addDoc(collection(db, "inventory"), { name, price, category, status, timestamp: serverTimestamp() }),
+          addDoc(collection(db, "inventory"), record),
           new Promise((_, rej) => setTimeout(() => rej({ code: "deadline-exceeded" }), 15000)),
         ]);
         show("✔ Success! Record synced to live ticker.", true);
         form.reset();
+        photoPreview.hidden = true;
       } catch (err) {
         console.error("Intake write error:", err);
-        show(explain(err), false);
+        show(err instanceof Error ? "✖ " + err.message : explain(err), false);
       } finally {
         submitBtn.disabled = false;
       }

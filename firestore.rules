@@ -6,7 +6,7 @@ service cloud.firestore {
       allow read: if true;
 
       // The intake portal can only CREATE well-formed items. No edits or deletes from the browser.
-      allow create: if request.resource.data.keys().hasOnly(['name', 'price', 'category', 'status', 'timestamp'])
+      allow create: if request.resource.data.keys().hasOnly(['name', 'price', 'category', 'status', 'timestamp', 'photo'])
                     && request.resource.data.name is string
                     && request.resource.data.name.size() > 0
                     && request.resource.data.name.size() <= 200
@@ -15,7 +15,12 @@ service cloud.firestore {
                     && request.resource.data.category is string
                     && request.resource.data.category.size() <= 100
                     && request.resource.data.status in ['Available', 'Pending', 'Reserved']
-                    && request.resource.data.timestamp == request.time;
+                    && request.resource.data.timestamp == request.time
+                    // photo is optional: a shrunken JPEG data URL, under ~380 KB
+                    && (!('photo' in request.resource.data)
+                        || (request.resource.data.photo is string
+                            && request.resource.data.photo.size() < 400000
+                            && request.resource.data.photo.matches('^data:image/jpeg;base64,.*')));
 
       allow update, delete: if false;
     }

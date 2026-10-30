@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Inner Banks Exchange — Live Inventory</title>
+  <title>Inner Banks Exchange — Shop (Back End)</title>
   <style>
     :root { --bg-color:#0b0b0f; --card-bg:#14141c; --accent:#00ffcc; --text:#f0f0f5; --text-muted:#8a8a9e; --border:#262636; --danger:#ff4444; --warn:#ffb020; }
     * { box-sizing: border-box; }
@@ -16,6 +16,8 @@
     .item { background:var(--card-bg); border:1px solid var(--border); border-radius:10px; padding:14px 16px; display:flex; justify-content:space-between; gap:12px; align-items:flex-start; }
     .item .name { font-weight:600; overflow-wrap:anywhere; }
     .item .cat { color:var(--text-muted); font-size:0.85rem; margin-top:2px; }
+    .thumb { width: 64px; height: 64px; border-radius: 8px; object-fit: cover; border: 1px solid var(--border); flex-shrink: 0; background: #1e1e28; }
+    .left { display: flex; gap: 12px; min-width: 0; }
     .right { text-align:right; flex-shrink:0; }
     .price { font:600 1.1rem monospace; color:var(--accent); }
     .chip { display:inline-block; margin-top:4px; padding:2px 10px; border-radius:99px; font-size:0.75rem; border:1px solid var(--border); color:var(--text-muted); }
@@ -28,7 +30,7 @@
 </head>
 <body>
   <div class="container">
-    <header><h2>Live Inventory</h2><span id="conn">connecting…</span></header>
+    <header><h2>Shop · Back End</h2><span id="conn">connecting…</span></header>
     <div id="list"><div class="empty">Loading…</div></div>
   </div>
 
@@ -60,8 +62,13 @@
       for (const d of docs) {
         const x = d.data();
         const row = el("div", "item");
-        const left = el("div");
-        left.append(el("div", "name", x.name || "Untitled"), el("div", "cat", x.category || "General"));
+        const left = el("div", "left");
+        if (typeof x.photo === "string" && x.photo.startsWith("data:image/")) {
+          const img = el("img", "thumb"); img.src = x.photo; img.alt = x.name || ""; left.append(img);
+        }
+        const text = el("div");
+        text.append(el("div", "name", x.name || "Untitled"), el("div", "cat", x.category || "General"));
+        left.append(text);
         const right = el("div", "right");
         right.append(
           el("div", "price", typeof x.price === "number" ? money.format(x.price) : "—"),
