@@ -12,8 +12,8 @@ API: `POST /api/items` (public), `GET /api/items/:id/photo` (public), `GET /api/
 
 ## Deploy from your phone (Cloudflare dashboard, no computer)
 
-1. Cloudflare dashboard → **Storage & Databases → D1 → Create database**, name it `ibx-exchange-db`. Copy its **Database ID**.
-2. Put that ID in `wrangler.toml` as `database_id` (edit on GitHub, commit to the branch).
+1. The D1 database `ibx-exchange-db` is already created and its tables exist (ID is in `wrangler.toml`).
+2. (nothing to do)
 3. Dashboard → **Workers & Pages → Create → Import a repository** → pick this repo and branch.
    - Build/deploy command: `npx wrangler d1 migrations apply ibx-exchange-db --remote && npx wrangler deploy`
 4. After the first deploy: Worker → **Settings → Variables and Secrets → Add** a **secret** named `ADMIN_TOKEN` (the shop back-end password).

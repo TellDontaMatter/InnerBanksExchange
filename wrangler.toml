@@ -14,5 +14,5 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "ibx-exchange-db"
-database_id = "REPLACE_WITH_ID_FROM_d1_create"
+database_id = "40824b93-a005-47cf-8fbe-9e58fa190e41"
 migrations_dir = "migrations"
