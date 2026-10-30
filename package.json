@@ -1,10 +1,13 @@
 {
-  "name": "ibxchange-inventory",
-  "version": "1.0.0",
+  "name": "ibx-exchange",
+  "version": "2.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "test": "node --test"
+    "dev": "wrangler dev --local",
+    "migrate:local": "wrangler d1 migrations apply ibx-exchange-db --local",
+    "deploy": "wrangler deploy",
+    "test": "node test/e2e.mjs"
   },
-  "engines": { "node": ">=18" }
+  "devDependencies": { "wrangler": "^4" }
 }

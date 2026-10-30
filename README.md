@@ -1,22 +1,34 @@
-# KrisRuck – IBXchange Inventory
+# IBX Exchange (Cloudflare)
 
-Inventory submission API plus front end. No dependencies, Node 18+.
+One Cloudflare Worker + D1 database. No Firebase.
 
-    npm start     # http://localhost:3000  (PORT and DATA_FILE env vars override)
-    npm test
+| Page | What it is |
+|---|---|
+| `/` | Landing page, 3 hero cards (Community, List an item, How it works) |
+| `/intake/` | Intake form: name, price, category, status, optional photo |
+| `/shop/` | Shop back end, password protected: see items + photos, change status, delete |
 
-API: `GET/POST /api/inventory`, `GET/PUT/PATCH/DELETE /api/inventory/:id`.
-Required: `sku` (unique, case-insensitive), `name`, `quantity` (whole number >= 0).
-Optional: `unitCost`, `category`, `location`, `notes`. Validation failures return
-422 with `{ error, fields: { field: message } }`; duplicate SKUs return 409.
-Data is stored in `data/inventory.json`.
+API: `POST /api/items` (public), `GET /api/items/:id/photo` (public), `GET /api/items`, `PATCH /api/items/:id`, `DELETE /api/items/:id` (admin password required).
 
-## Deploy to Cloudflare (separate Worker + D1, own table)
+## Deploy from your phone (Cloudflare dashboard, no computer)
 
-    npm i -D wrangler
-    npx wrangler d1 create ibxchange-inventory-db     # paste database_id into wrangler.toml
-    npx wrangler d1 migrations apply ibxchange-inventory-db --remote
+1. Cloudflare dashboard → **Storage & Databases → D1 → Create database**, name it `ibx-exchange-db`. Copy its **Database ID**.
+2. Put that ID in `wrangler.toml` as `database_id` (edit on GitHub, commit to the branch).
+3. Dashboard → **Workers & Pages → Create → Import a repository** → pick this repo and branch.
+   - Build/deploy command: `npx wrangler d1 migrations apply ibx-exchange-db --remote && npx wrangler deploy`
+4. After the first deploy: Worker → **Settings → Variables and Secrets → Add** a **secret** named `ADMIN_TOKEN` (the shop back-end password).
+5. Every push to the branch redeploys automatically.
+
+## Deploy from a computer
+
+    npm install
+    npx wrangler d1 create ibx-exchange-db          # paste database_id into wrangler.toml
+    npx wrangler d1 migrations apply ibx-exchange-db --remote
+    npx wrangler secret put ADMIN_TOKEN
     npx wrangler deploy
 
-Local test: `npx wrangler d1 migrations apply ibxchange-inventory-db --local && npx wrangler dev --local`.
-NOTE: the API has no authentication yet. Add auth before exposing it publicly.
+## Test locally
+
+    npm install && npm run migrate:local && npm test
+
+Security notes: anyone can submit items on `/intake/` (inputs are validated; photos must be small JPEGs). The shop list and all edits require `ADMIN_TOKEN`; if it isn't set, admin routes stay closed.

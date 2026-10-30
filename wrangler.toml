@@ -1,4 +1,4 @@
-name = "ibxchange-inventory"
+name = "ibx-exchange"
 main = "worker/index.js"
 compatibility_date = "2025-01-01"
 
@@ -7,10 +7,12 @@ directory = "./public"
 binding = "ASSETS"
 run_worker_first = ["/api/*"]
 
-# Create the DB first:  npx wrangler d1 create ibxchange-inventory-db
-# then paste the printed database_id below.
+# 1. npx wrangler d1 create ibx-exchange-db      -> paste the printed database_id below
+# 2. npx wrangler d1 migrations apply ibx-exchange-db --remote
+# 3. npx wrangler secret put ADMIN_TOKEN          -> the password for the shop back end
+# 4. npx wrangler deploy
 [[d1_databases]]
 binding = "DB"
-database_name = "ibxchange-inventory-db"
+database_name = "ibx-exchange-db"
 database_id = "REPLACE_WITH_ID_FROM_d1_create"
 migrations_dir = "migrations"
