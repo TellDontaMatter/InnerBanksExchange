@@ -269,6 +269,14 @@
             <button type="submit" class="submit-btn">Add to dashboard</button>
           </form>
         </details>
+        <details style="margin-top:8px">
+          <summary style="cursor:pointer;color:var(--accent);font-weight:600;font-size:14px">Import from another assistant</summary>
+          <form id="projImportForm" style="display:grid;gap:8px;margin-top:10px">
+            <textarea id="projImport" rows="5" placeholder="Paste a JSON list, or one project per line:&#10;Name | https://site.example | what it is" required></textarea>
+            <button type="submit" class="submit-btn">Add these to the dashboard</button>
+            <div id="projImportMsg" style="font-size:13px;color:var(--muted)"></div>
+          </form>
+        </details>
         <p style="color:var(--muted);font-size:12px;margin-top:12px">The dot shows whether each site answered just now. Your list is private to your login. <span id="projSync" style="font-weight:600">Checking sync...</span></p>
       </section>
     </div>
@@ -847,6 +855,32 @@
       if (!name || !/^https?:\/\//i.test(url)) return;
       projects.push({ name, url, note: document.getElementById('projNote').value.trim() });
       saveProjects(); renderProjects(); e.target.reset();
+    });
+    // Import: paste a JSON list ([{name,url,note}]) or "Name | URL | note" lines from another assistant.
+    // Only http(s) links are kept, entries already listed (same URL) are skipped, and nothing is deployed.
+    function parseProjectImport(text) {
+      const t = text.trim();
+      let rows = [];
+      try {
+        const j = JSON.parse(t);
+        const arr = Array.isArray(j) ? j : (j && Array.isArray(j.projects) ? j.projects : []);
+        rows = arr.map(o => ({ name: String((o && o.name) || ''), url: String((o && o.url) || ''), note: String((o && (o.note || o.description)) || '') }));
+      } catch (e) {
+        rows = t.split(/\r?\n/).map(l => l.split('|').map(s => s.trim())).filter(p => p.length >= 2).map(p => ({ name: p[0], url: p[1], note: p[2] || '' }));
+      }
+      return cleanProjects(rows.map(r => ({ name: r.name.trim(), url: r.url.trim(), note: r.note.trim() }))).filter(p => p.name);
+    }
+    document.getElementById('projImportForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const out = document.getElementById('projImportMsg');
+      const found = parseProjectImport(document.getElementById('projImport').value);
+      const have = new Set(projects.map(p => p.url.replace(/\/+$/, '').toLowerCase()));
+      const fresh = found.filter(p => { const k = p.url.replace(/\/+$/, '').toLowerCase(); if (have.has(k)) return false; have.add(k); return true; });
+      if (!found.length) { out.style.color = '#ef4444'; out.textContent = 'Nothing usable found. Each project needs a name and an http(s) link.'; return; }
+      projects.push(...fresh); saveProjects(); renderProjects();
+      out.style.color = 'var(--accent)';
+      out.textContent = 'Added ' + fresh.length + (fresh.length === 1 ? ' project' : ' projects') + (found.length > fresh.length ? ', skipped ' + (found.length - fresh.length) + ' already listed' : '') + '.';
+      e.target.reset();
     });
     renderProjects();
     // refresh the counts whenever a list reloads (approve, remove, dismiss)
