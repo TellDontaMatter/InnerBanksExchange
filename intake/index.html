@@ -176,6 +176,8 @@
     .pane[hidden] { display: none; }
     .proj { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); color: var(--text); text-decoration: none; }
     .proj:last-child { border-bottom: 0; }
+    .projhead { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; margin: 14px 0 2px; }
+    .projhead:first-child { margin-top: 0; }
     .proj b { display: block; font-size: 14px; }
     .proj small { color: var(--muted); font-size: 12px; }
     .proj .dot { width: 9px; height: 9px; border-radius: 50%; background: #6b7280; flex: none; }
@@ -826,11 +828,13 @@
         e.style.color = r.every(Boolean) ? 'var(--muted)' : '#ef4444';
       });
     }
+    const IBX_HOSTS = new Set(['ibxconnect.web.app', 'ibxshop.web.app', 'ibxhelp.web.app', 'ibx-intake.web.app', 'ibxchange.web.app']);
+    const isIbxUrl = (u) => { try { return IBX_HOSTS.has(new URL(u).hostname); } catch (e) { return false; } };
     function renderProjects() {
       const box = document.getElementById('projList');
       box.textContent = '';
       if (!projects.length) { box.textContent = 'No projects yet. Add one below.'; return; }
-      projects.forEach((pr, i) => {
+      const addRow = (pr, i) => {
         const row = document.createElement('div'); row.className = 'proj';
         const a = document.createElement('a'); a.className = 'projlink'; a.href = pr.url; a.target = '_blank'; a.rel = 'noopener';
         const dot = document.createElement('span'); dot.className = 'dot';
@@ -846,6 +850,15 @@
         row.append(a, rm);
         box.appendChild(row);
         fetch(pr.url, { mode: 'no-cors', cache: 'no-store' }).then(() => dot.classList.add('up')).catch(() => dot.classList.add('down'));
+      };
+      // Two sections: sites built and deployed from this project, then everything else (links + status dot only).
+      // A project belongs to the first section when its address is one of the IBX sites; no saved data changes.
+      [['Inner Banks Exchange', true], ['Other projects', false]].forEach(([title, ibx]) => {
+        const idx = projects.map((p, i) => i).filter(i => isIbxUrl(projects[i].url) === ibx);
+        if (!idx.length) return;
+        const h = document.createElement('div'); h.className = 'projhead'; h.textContent = title;
+        box.appendChild(h);
+        idx.forEach(i => addRow(projects[i], i));
       });
     }
     document.getElementById('projForm').addEventListener('submit', (e) => {
