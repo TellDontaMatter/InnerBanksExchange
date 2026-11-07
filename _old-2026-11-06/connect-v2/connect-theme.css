@@ -1,0 +1,136 @@
+/* IBX Connect — "Still water" theme (loads after ibx.css, Connect only).
+   Calm, not loud: misty river blues, warm cream, one soft sunrise glow. Quiet sentence-case type, hairline borders,
+   soft shadows, slow motion. Fishing, boating, early mornings on the Chowan.
+   Measured contrast (WCAG): ink/paper 11.4, ink-2/paper 6.3, link/mist 5.6, white/blue 6.8, ink/pale 9.3, pale text/navy 12.3. */
+:root {
+  --paper: #f7f2e6;      /* warm cream */
+  --paper-2: #eef2ef;    /* river mist */
+  --card: #fffdf8;
+  --ink: #12344c;        /* deep river blue (text) */
+  --ink-2: #44606f;
+  --line: rgba(18, 52, 76, .16);
+  --link: #1b5a8c;
+  --green: #1f5f8f;      /* primary fill: river blue, white text 6.8:1 */
+  --mint: #d3e5ec;       /* pale water: badges, highlights */
+  --sand: #efe4c6;
+  --sea: #1d5f7a;
+  --cta: #1f5f8f;
+  --cta-ink: #ffffff;
+  --good: #1b5a8c;
+  --shadow: 0 10px 30px rgba(18, 52, 76, .10);
+  --soft: 0 4px 18px rgba(18, 52, 76, .08);
+  --r: 14px;
+}
+body { background: var(--paper); }
+
+/* ---- calm type: Instrument Sans, sentence case, lighter weight; Big Shoulders stays for the wordmark only ---- */
+.hero h1, .here-sec h2, .band h2, .board-top h2, .reach h2, .tile h3, .note h3, .cols h3, .place h3,
+.wire-sec h2, .about h2 {
+  font-family: var(--f-body); text-transform: none; font-weight: 600; letter-spacing: -.015em; line-height: 1.12;
+}
+.hero h1 { font-size: clamp(31px, 7.2vw, 54px); max-width: 17ch; }
+.here-sec h2, .band h2, .board-top h2, .reach h2, .wire-sec h2 { font-size: clamp(26px, 5.6vw, 38px); }
+.tile h3, .note h3, .cols h3 { font-size: 21px; }
+.place h3 { font-size: 21px; }
+.eyebrow, .tile .k, .badge, .lrow .lab, .place small, .tresults .rt { font-weight: 500; letter-spacing: .1em; }
+.eyebrow { color: var(--sea); }
+.eyebrow::before { background: #9bbfd1; height: 2px; }
+.hero h1 em { font-style: normal; background: none; color: var(--link); }
+.hero-sub { font-size: 18px; color: var(--ink-2); }
+
+/* ---- surfaces: hairlines and soft shadows instead of heavy outlines ---- */
+.ledger, .tile, .note, .formbox, .place, .cols article, .faq details, .tresults, .empty, .wire-answer, .wire-list {
+  border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--soft);
+}
+.ledger-head { border-bottom: 1px solid var(--line); background: var(--mint); color: var(--ink); border-radius: var(--r) var(--r) 0 0; font-weight: 500; }
+.ledger { box-shadow: var(--shadow); }
+.note { border-top: 1px solid var(--line); }
+.note::before { display: none; }
+.note.spot { box-shadow: inset 0 4px 0 #9bbfd1, var(--soft); }
+.tile .k i { border: 1px solid var(--line); background: var(--mint); }
+.tsearch input, .board-sec select, .board-sec input, .board-sec textarea, .search input, .wire-ask input { border: 1px solid #9db3be; border-radius: 10px; background: #fff; }
+.tsearch input { border-radius: 10px 0 0 10px; border-right: 0; }
+.tsearch button { border: 1px solid var(--green); border-radius: 0 10px 10px 0; }
+.share { border-top: 1px dashed var(--line); }
+.share a, .share button { border: 1px solid var(--line); background: transparent; font-weight: 500; }
+.tabs, .filters { border-bottom: 1px solid var(--line); }
+.tabs button, .chip { border: 1px solid #9db3be; background: #fff; font-weight: 500; letter-spacing: .04em; }
+.tabs button:hover, .chip:hover { background: var(--mint); }
+.tabs button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.counties li { border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.counties b { font-family: var(--f-body); text-transform: none; font-weight: 600; font-size: 17px; letter-spacing: 0; }
+
+/* ---- buttons: quiet river blue, no offset shadow ---- */
+.btn { background: var(--cta); color: var(--cta-ink); box-shadow: none; border-radius: 999px; padding: 13px 26px; font-weight: 600; }
+.btn:hover { transform: none; background: #174d75; box-shadow: var(--soft); }
+.btn.ghost { background: rgba(255, 255, 255, .7); color: var(--ink); box-shadow: inset 0 0 0 1px #8fb0c1; }
+.btn.ghost:hover { background: #fff; color: var(--ink); }
+.formbox { overflow: hidden; }
+.formbox summary { background: var(--cta); color: #fff; border-radius: 0; font-weight: 600; border-bottom: 0; }
+.formbox[open] summary { border-bottom: 0; }
+.go { border-radius: 999px; }
+.go:hover { background: #174d75; }
+.trust li { text-transform: none; letter-spacing: 0; font: 500 13.5px/1.2 var(--f-body); background: rgba(255, 255, 255, .75); box-shadow: inset 0 0 0 1px #b5cbd6; color: var(--ink); }
+.trust li.plain { background: transparent; }
+.tick-list b { background: var(--mint); font-weight: 500; }
+
+/* ---- header / footer: deep river, gentle ---- */
+.network { background: #0d2a3f; }
+.network a { color: #cfe3ec; }
+.masthead { background: #12344c; border-bottom: 0; }
+.nav a.on { border-color: #9bbfd1; }
+.nav a:hover { border-color: #9bbfd1; }
+.brand-word small, .nav a, .foot h4, .legal, .foot .soon { color: #c3d9e4; }
+.nav a:hover, .nav a.on, .network a.here { color: #fff; }
+footer { background: #12344c; border-top: 0; }
+.foot p, .foot a { color: #e9f1f4; }
+.network a i { background: #9bbfd1; }
+
+/* ---- hero: early morning on the water ---- */
+.hero { position: relative; overflow: hidden; background: linear-gradient(180deg, #f7f2e6 0%, #f7f2e6 45%, #fbeedd 100%); border-bottom: 0; }
+.hero .wrap { position: relative; z-index: 1; padding-bottom: 200px; padding-top: 36px; }
+.scene { position: absolute; left: 0; right: 0; bottom: 0; height: 200px; z-index: 0; pointer-events: none; }
+.scene svg { display: block; width: 100%; height: 100%; }
+@media (min-width: 980px) { .hero .wrap { padding-bottom: 260px; padding-top: 56px; } .scene { height: 270px; } }
+.ledger.live { background: rgba(255, 253, 248, .92); }
+
+/* ---- Only on the Inner Banks ---- */
+.here-sec { background: linear-gradient(180deg, #e8f0f1, #dbe8ec); padding: 48px 0 52px; }
+.here-sec .wrap > p { color: var(--ink-2); max-width: 62ch; margin-top: 10px; }
+.places { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; margin-top: 24px; list-style: none; }
+.place { background: var(--card); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.place svg { display: block; width: 100%; height: 110px; border-bottom: 0; }
+.place div { padding: 16px 20px 20px; }
+.place small { text-transform: uppercase; font-size: 11px; color: var(--sea); }
+.place h3 { margin: 6px 0 6px; }
+.place p { font-size: 16px; color: var(--ink-2); }
+.share-cta { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.share-cta p { font-weight: 500; max-width: 46ch; }
+@media (min-width: 700px) { .places { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 980px) { .places { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---- section rhythm: cream / mist, no tan slabs ---- */
+.tiles { background: #e8f0f1; }
+.band.sand { background: #eef2ef; }
+.board-sec { background: #eef2ef; }
+.reach { background: var(--card); border: 0; }
+.fine { color: var(--ink-2); }
+
+/* ---- living scene: very slow, decorative only ---- */
+.scene svg .gt { transform-box: fill-box; transform-origin: center; animation: glint 9s ease-in-out infinite; }
+.scene svg .g2 { animation-delay: 1.5s; } .scene svg .g3 { animation-delay: 3s; } .scene svg .g4 { animation-delay: 4.5s; }
+.scene svg .ripple { animation: drift 28s ease-in-out infinite alternate; }
+.scene svg .ripple.r2 { animation-duration: 36s; animation-direction: alternate-reverse; }
+.scene svg .cloud { animation: drift 90s ease-in-out infinite alternate; }
+.scene svg .mist { animation: mist 30s ease-in-out infinite alternate; }
+.scene svg .reeds { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 9s ease-in-out infinite alternate; }
+.scene svg .reeds.r { animation-duration: 11s; animation-delay: -3s; }
+.scene svg .boat { transform-box: fill-box; transform-origin: 50% 90%; animation: bob 8s ease-in-out infinite; }
+.scene svg .bobber { transform-box: fill-box; transform-origin: center; animation: bobber 5s ease-in-out infinite; }
+@keyframes glint { 0%, 100% { transform: scaleX(1); opacity: .8; } 50% { transform: scaleX(.7); opacity: .5; } }
+@keyframes drift { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
+@keyframes mist { from { transform: translateX(-50px); opacity: .3; } to { transform: translateX(70px); opacity: .5; } }
+@keyframes sway { from { transform: rotate(-1.2deg); } to { transform: rotate(1.2deg); } }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(-.6deg); } 50% { transform: translateY(2.5px) rotate(.6deg); } }
+@keyframes bobber { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(1.5px); } }
+@media (prefers-reduced-motion: reduce) { .scene svg * { animation: none !important; } }

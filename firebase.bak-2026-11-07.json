@@ -1,0 +1,62 @@
+{
+    "hosting": [
+        {
+            "target": "shop",
+            "public": "shop",
+            "ignore": [
+                "firebase.json",
+                "netlify.toml",
+                "**/.*",
+                "**/node_modules/**"
+            ]
+        },
+        {
+            "target": "intake",
+            "public": "intake",
+            "ignore": [
+                "firebase.json",
+                "netlify.toml",
+                "**/.*",
+                "**/node_modules/**"
+            ]
+        },
+        {
+            "target": "connect",
+            "public": "connect",
+            "ignore": [
+                "firebase.json",
+                "netlify.toml",
+                "**/.*",
+                "**/node_modules/**"
+            ],
+            "headers": [
+                {
+                    "source": "/wire/**",
+                    "headers": [
+                        {
+                            "key": "Access-Control-Allow-Origin",
+                            "value": "*"
+                        },
+                        {
+                            "key": "Cache-Control",
+                            "value": "public, max-age=300"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "target": "help",
+            "public": "help",
+            "ignore": [
+                "firebase.json",
+                "netlify.toml",
+                "**/.*",
+                "**/node_modules/**"
+            ]
+        }
+    ],
+    "firestore": {
+        "rules": "firestore.rules"
+    }
+}

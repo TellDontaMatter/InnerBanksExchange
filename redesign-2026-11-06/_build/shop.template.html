@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>IBX Shop — Flat-Priced Local Goods in Edenton &amp; the Inner Banks, NC</title>
+<meta name="description" content="A flat-priced shop for North Carolina's Inner Banks: one-of-a-kind lots from Edenton, each with a lot number, a size, a plain grade and its flaws written down. Buy with Stripe checkout.">
+<link rel="canonical" href="https://ibxshop.web.app/">
+<meta name="theme-color" content="#10222a">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="Inner Banks Exchange">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ibxshop.web.app/">
+<meta property="og:title" content="IBX Shop — Flat-Priced Local Goods in Edenton &amp; the Inner Banks, NC">
+<meta property="og:description" content="One-of-a-kind lots from Edenton, NC at flat, fair prices. Every tag shows the grade and the flaws in writing.">
+<meta property="og:image" content="https://ibxshop.web.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IBX Shop: flat-priced local goods in Edenton and the Inner Banks of North Carolina">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IBX Shop — Flat-Priced Local Goods in Edenton &amp; the Inner Banks, NC">
+<meta name="twitter:description" content="One-of-a-kind lots from Edenton, NC at flat, fair prices.">
+<meta name="twitter:image" content="https://ibxshop.web.app/og.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ibx.css">
+<script type="application/ld+json">
+@@JSONLD@@
+</script>
+</head>
+<body>
+<a class="skip" href="#shop">Skip to the shop</a>
+
+<nav class="network" aria-label="Inner Banks Exchange network">
+  <div class="wrap">
+    <a href="https://ibxshop.web.app/" class="here" aria-current="page"><i></i>IBX Shop</a>
+    <a href="https://ibxconnect.web.app/"><i></i>IBX Connect</a>
+    <a href="https://ibxhelp.web.app/"><i></i>IBX Help</a>
+    <a href="https://seeyouryou.web.app" target="_blank" rel="noopener"><i></i>S.E.E. Engine</a>
+    <a href="https://movebyphilc.netlify.app" target="_blank" rel="noopener"><i></i>Route | Philc</a>
+  </div>
+</nav>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="IBX Shop home">
+      @@MARK@@
+      <span class="brand-word">Inner Banks <small>Exchange &middot; North Carolina</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#shop" class="on">Shop</a>
+      <a href="https://ibxconnect.web.app/">Community Board</a>
+      <a href="https://ibxhelp.web.app/">Help Wanted</a>
+      <a href="https://ibxconnect.web.app/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Edenton &middot; North Carolina's Inner Banks</div>
+        <h1>Fair prices, close to home in the <em>Inner Banks</em></h1>
+        <p class="hero-sub">One-of-a-kind lots from Edenton, NC at flat, fair prices. Every tag shows the size, the grade and the flaws in writing, so nothing surprises you.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#shop">Browse the shop</a>
+          <a class="btn ghost" href="https://ibxconnect.web.app/">Community Board</a>
+        </div>
+        <ul class="trust" aria-label="About IBX Shop">
+          <li>Run by locals, for locals</li>
+          <li>Flat prices, one of each</li>
+          <li class="plain">Secure Stripe checkout</li>
+        </ul>
+      </div>
+
+      <aside class="ledger" aria-label="Shop at a glance">
+        <div class="ledger-head"><span>Shop at a glance</span> <span id="ledgerDate">Today</span></div>
+        <div class="ledger-body">
+          <div class="ledger-row"><span>Lots live</span><b id="statListed">0</b></div>
+          <div class="ledger-row"><span>Categories</span><b id="statOpen">0</b></div>
+          <div class="ledger-row"><span>Newest lot</span><b id="statSold">0</b></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="shop" id="shop" aria-labelledby="lotsHeading">
+    <div class="wrap">
+      <div class="shop-top">
+        <div>
+          <h2 id="lotsHeading">In the shop</h2>
+          <p>Flat, fair prices. One of each, straight from the live inventory. When it sells, it comes down.</p>
+        </div>
+        <div class="shop-tools">
+          <div class="search"><input type="search" id="searchInput" placeholder="Search brand, style or size" aria-label="Search the shop" autocomplete="off"></div>
+          <div class="count" id="count" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter lots by category"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="standard" id="standard">
+    <div class="wrap">
+      <div>
+        <h2>The tag <em>standard</em></h2>
+        <p class="lead">Every item has a lot number, a size and a flat price. When we've graded an item, its grade and a plain note about any flaws are on the tag too.</p>
+      </div>
+      <ol class="scale">
+        <li><span class="g">A</span><div><h3>Clean and ready</h3><p>No wear worth mentioning. Cleaned, treated or repaired where needed, and good to use the day it arrives.</p></div></li>
+        <li><span class="g">B</span><div><h3>Honest wear</h3><p>Normal signs of use such as light fading, small scuffs, or patina. Photographed and written down so nothing surprises you.</p></div></li>
+        <li><span class="g">C</span><div><h3>Priced for the work</h3><p>Visible damage or a project piece. The price reflects the flaw and the flaw is the first thing on the tag.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="reach" aria-labelledby="reachHeading">
+    <div class="wrap">
+      <h2 id="reachHeading">A shop for the Inner Banks</h2>
+      <div class="prose">
+        <p>IBX Shop is part of Inner Banks Exchange, a small local project in Edenton, North Carolina. We sell secondhand and local goods to neighbors across the Inner Banks: jackets and outerwear, tops and bottoms, shoes and accessories, lighting, home decor, and workshop tools.</p>
+        <p>Each item is one of a kind. It gets a lot number, a size and a flat price, and when we've graded it, the grade and a plain note about any flaws. When a lot sells, it comes down. Checkout is handled by Stripe, and we never see or store your card number.</p>
+      </div>
+      <ul class="counties">
+        @@COUNTIES@@
+      </ul>
+      <div class="faq">
+        <details><summary>Who runs IBX Shop?</summary><p>Inner Banks Exchange is run by locals, for locals. See the <a href="https://ibxconnect.web.app/about.html">About page</a> for contact details and how the sites work.</p></details>
+        <details><summary>What do the grades A, B and C mean?</summary><p>A is clean and ready, B is honest wear that's photographed and written down, and C is priced for the work: visible damage or a project piece, with the flaw first on the tag.</p></details>
+        <details><summary>Where do I find help, jobs or events nearby?</summary><p>Use the <a href="https://ibxconnect.web.app/">community board</a> for events, youth programs and local resources, and <a href="https://ibxhelp.web.app/">IBX Help</a> for help wanted and services offered.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="network">
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="#top" aria-label="Back to top">@@MARK@@<span class="brand-word">Inner Banks <small>Exchange &middot; North Carolina</small></span></a>
+      <p>A flat-priced shop, a community board and a help-wanted list for North Carolina's Inner Banks. Run by locals, for locals.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#shop">The shop</a></li>
+        <li><a href="https://ibxconnect.web.app/">Community Board</a></li>
+        <li><a href="https://ibxconnect.web.app/?tab=resources">Find Help</a></li>
+        <li><a href="https://ibxhelp.web.app/">Help Wanted &amp; Services</a></li>
+        <li><a href="https://ibxconnect.web.app/about.html">About &amp; contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Network</h4>
+      <ul>
+        <li><a href="https://seeyouryou.web.app" target="_blank" rel="noopener">S.E.E. Engine</a></li>
+        <li><span class="soon">Household Knowledge Bank (coming soon)</span></li>
+        <li><a href="https://movebyphilc.netlify.app" target="_blank" rel="noopener">Route | Philc</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <span>&copy; 2026 Inner Banks Exchange. Edenton, North Carolina.</span>
+    <span>Powered by Firebase &amp; Stripe</span>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+<script>
+@@SCRIPT@@
+</script>
+</body>
+</html>

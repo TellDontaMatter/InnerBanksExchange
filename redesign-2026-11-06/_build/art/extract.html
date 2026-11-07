@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:transparent}canvas{display:block}</style>
+<canvas id="c"></canvas>
+<script>
+const img = new Image();
+img.onload = () => {
+  const W = img.naturalWidth, H = img.naturalHeight;
+  const src = document.createElement("canvas"); src.width = W; src.height = H;
+  const sc = src.getContext("2d"); sc.drawImage(img, 0, 0);
+  const d = sc.getImageData(0, 0, W, H).data;
+  // bbox of the brush "IBX" (scaled from the 2000x1130 original)
+  const k = W / 2000, x0 = Math.round(380 * k), x1 = Math.round(1700 * k), y0 = Math.round(80 * k), y1 = Math.round(800 * k);
+  const out = document.getElementById("c"); out.width = x1 - x0; out.height = y1 - y0;
+  const oc = out.getContext("2d"); const o = oc.createImageData(out.width, out.height);
+  for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) {
+    const i = (y * W + x) * 4, r = d[i], g = d[i + 1], b = d[i + 2];
+    const cream = Math.min(1, Math.max(0, (b - 150) / 45)) * Math.min(1, Math.max(0, (r - 205) / 30)) * Math.min(1, Math.max(0, (g - 180) / 30));
+    const j = ((y - y0) * out.width + (x - x0)) * 4;
+    o.data[j] = 248; o.data[j + 1] = 232; o.data[j + 2] = 214; o.data[j + 3] = Math.round(cream * 255);
+  }
+  oc.putImageData(o, 0, 0);
+  document.title = "done " + W + "x" + H + " -> " + out.width + "x" + out.height;
+};
+img.src = "ibx-art.webp";
+</script>

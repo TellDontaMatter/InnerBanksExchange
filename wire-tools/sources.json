@@ -1,0 +1,278 @@
+{
+ "note": "Sources for the IBX news wire. tier: gov | local-tv | local-print | state-newsroom | independent | grassroots | wire. local:true means the outlet itself covers the Inner Banks, so every item passes the place gate. via:google reads an outlet-restricted search because the outlet has no usable feed. Sweeps search by place name.",
+ "tiers": {
+  "gov": "Government",
+  "local-tv": "Local TV",
+  "local-print": "Local paper",
+  "state-newsroom": "State newsroom",
+  "independent": "Independent",
+  "grassroots": "Community group",
+  "wire": "Wire service"
+ },
+ "feeds": [
+  {
+   "id": "nws-nc",
+   "name": "National Weather Service (NC alerts)",
+   "tier": "gov",
+   "url": "https://api.weather.gov/alerts/active.atom?area=NC",
+   "alerts": true
+  },
+  {
+   "id": "witn",
+   "name": "WITN (Washington, NC)",
+   "tier": "local-tv",
+   "via": "google",
+   "site": "witn.com"
+  },
+  {
+   "id": "wnct",
+   "name": "WNCT (Greenville, NC)",
+   "tier": "local-tv",
+   "via": "google",
+   "site": "wnct.com"
+  },
+  {
+   "id": "wavy",
+   "name": "WAVY (Hampton Roads)",
+   "tier": "local-tv",
+   "via": "google",
+   "site": "wavy.com"
+  },
+  {
+   "id": "dailyadvance",
+   "name": "The Daily Advance (Elizabeth City)",
+   "tier": "local-print",
+   "via": "google",
+   "site": "dailyadvance.com",
+   "local": true
+  },
+  {
+   "id": "reflector",
+   "name": "The Daily Reflector (Greenville)",
+   "tier": "local-print",
+   "via": "google",
+   "site": "reflector.com"
+  },
+  {
+   "id": "edentonthisweek",
+   "name": "Edenton This Week",
+   "tier": "grassroots",
+   "via": "google",
+   "site": "edentonthisweek.com",
+   "local": true
+  },
+  {
+   "id": "coastalreview",
+   "name": "Coastal Review",
+   "tier": "independent",
+   "via": "google",
+   "site": "coastalreview.org"
+  },
+  {
+   "id": "ncnewsline",
+   "name": "NC Newsline",
+   "tier": "state-newsroom",
+   "via": "google",
+   "site": "ncnewsline.com"
+  },
+  {
+   "id": "wunc",
+   "name": "WUNC",
+   "tier": "state-newsroom",
+   "via": "google",
+   "site": "wunc.org"
+  },
+  {
+   "id": "chowan-gov",
+   "name": "Chowan County government",
+   "tier": "gov",
+   "via": "google",
+   "site": "chowancounty-nc.gov",
+   "local": true
+  },
+  {
+   "id": "edenton-gov",
+   "name": "Town of Edenton",
+   "tier": "gov",
+   "via": "google",
+   "site": "townofedenton.com",
+   "local": true
+  },
+  {
+   "id": "coa",
+   "name": "College of the Albemarle",
+   "tier": "gov",
+   "via": "google",
+   "site": "albemarle.edu",
+   "local": true
+  },
+  {
+   "id": "unitedway",
+   "name": "Albemarle Area United Way",
+   "tier": "grassroots",
+   "via": "google",
+   "site": "aaunitedway.org",
+   "local": true
+  },
+  {
+   "id": "ap",
+   "name": "Associated Press",
+   "tier": "wire",
+   "via": "google",
+   "site": "apnews.com"
+  }
+ ],
+ "sweeps": [
+  {
+   "id": "sw-chowan",
+   "name": "Search: Edenton and Chowan County",
+   "tier": "independent",
+   "query": "Edenton NC OR \"Chowan County\" NC"
+  },
+  {
+   "id": "sw-bertie",
+   "name": "Search: Bertie County",
+   "tier": "independent",
+   "query": "\"Bertie County\" NC OR Windsor NC"
+  },
+  {
+   "id": "sw-beaufort",
+   "name": "Search: Beaufort County and Washington",
+   "tier": "independent",
+   "query": "\"Beaufort County\" NC OR \"Washington, N.C.\""
+  },
+  {
+   "id": "sw-hertford",
+   "name": "Search: Hertford County",
+   "tier": "independent",
+   "query": "\"Hertford County\" NC OR Ahoskie OR Murfreesboro NC"
+  },
+  {
+   "id": "sw-martin",
+   "name": "Search: Martin County",
+   "tier": "independent",
+   "query": "\"Martin County\" NC OR Williamston NC"
+  },
+  {
+   "id": "sw-pasq",
+   "name": "Search: Pasquotank and Camden",
+   "tier": "independent",
+   "query": "Pasquotank OR \"Elizabeth City\" NC OR \"Camden County\" NC"
+  },
+  {
+   "id": "sw-perq",
+   "name": "Search: Perquimans and Gates",
+   "tier": "independent",
+   "query": "Perquimans OR \"Gates County\" NC OR Gatesville NC"
+  },
+  {
+   "id": "sw-tyrrell",
+   "name": "Search: Tyrrell and Washington County",
+   "tier": "independent",
+   "query": "\"Tyrrell County\" NC OR \"Washington County\" NC OR Plymouth NC"
+  },
+  {
+   "id": "sw-albemarle",
+   "name": "Search: Albemarle region",
+   "tier": "independent",
+   "query": "\"Inner Banks\" NC OR \"Albemarle Sound\" OR \"Roanoke-Chowan\""
+  },
+  {
+   "id": "sw-gateway",
+   "name": "Search: Suffolk edge",
+   "tier": "independent",
+   "query": "Suffolk Virginia community resources"
+  },
+  {
+   "id": "sw-wdn",
+   "name": "Search: Washington Daily News",
+   "tier": "local-print",
+   "query": "\"Washington Daily News\" NC"
+  }
+ ],
+ "places": {
+  "strong": [
+   "Edenton",
+   "Chowan County",
+   "Pasquotank",
+   "Perquimans",
+   "Elizabeth City",
+   "Ahoskie",
+   "Chocowinity",
+   "Belhaven",
+   "Williamston",
+   "Gatesville",
+   "Inner Banks",
+   "Albemarle Sound",
+   "Albemarle region",
+   "Albemarle Area",
+   "Roanoke-Chowan",
+   "Chowan University",
+   "College of the Albemarle",
+   "Suffolk, Va.",
+   "Suffolk, Virginia"
+  ],
+  "weak": [
+   "Bertie",
+   "Beaufort County",
+   "Camden County",
+   "Gates County",
+   "Hertford County",
+   "Martin County",
+   "Pitt County",
+   "Tyrrell County",
+   "Washington County",
+   "Washington, N.C.",
+   "Windsor",
+   "Plymouth",
+   "Columbia",
+   "Murfreesboro",
+   "Winton",
+   "Roper",
+   "Aurora",
+   "Bath"
+  ],
+  "countyOf": {
+   "Edenton": "Chowan",
+   "Chowan": "Chowan",
+   "Pasquotank": "Pasquotank",
+   "Elizabeth City": "Pasquotank",
+   "Perquimans": "Perquimans",
+   "Ahoskie": "Hertford",
+   "Hertford": "Hertford",
+   "Murfreesboro": "Hertford",
+   "Winton": "Hertford",
+   "Chocowinity": "Beaufort",
+   "Belhaven": "Beaufort",
+   "Beaufort": "Beaufort",
+   "Washington": "Beaufort",
+   "Williamston": "Martin",
+   "Martin": "Martin",
+   "Roper": "Washington",
+   "Plymouth": "Washington",
+   "Gatesville": "Gates",
+   "Gates": "Gates",
+   "Bertie": "Bertie",
+   "Windsor": "Bertie",
+   "Camden": "Camden",
+   "Tyrrell": "Tyrrell",
+   "Columbia": "Tyrrell",
+   "Pitt": "Pitt",
+   "Suffolk": "Gateway"
+  },
+  "alertCounties": [
+   "Bertie",
+   "Beaufort",
+   "Camden",
+   "Chowan",
+   "Gates",
+   "Hertford",
+   "Martin",
+   "Pasquotank",
+   "Perquimans",
+   "Pitt",
+   "Tyrrell",
+   "Washington"
+  ]
+ }
+}

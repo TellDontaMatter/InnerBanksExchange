@@ -1,429 +1,392 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>IBX Connect</title>
-<meta name="description" content="Your source for community info on North Carolina's Inner Banks: local resources, events, youth programs and neighbors helping neighbors.">
-<meta property="og:title" content="IBX Connect">
-<meta property="og:description" content="Your source for community info on North Carolina's Inner Banks: local resources, events, youth programs and neighbors helping neighbors.">
+<title>IBX Connect — Inner Banks NC Community Board: Events, Jobs &amp; Local Help</title>
+<meta name="description" content="Community board for North Carolina's Inner Banks: events in Edenton, jobs, youth programs and local help across Chowan, Perquimans, Pasquotank and nearby counties. Posted by neighbors, for neighbors.">
+<link rel="canonical" href="https://ibxconnect.web.app/">
+<meta name="theme-color" content="#1b2748">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="Inner Banks Exchange">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0b171b">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ibxconnect.web.app/">
+<meta property="og:title" content="IBX Connect — Inner Banks NC Community Board: Events, Jobs &amp; Local Help">
+<meta property="og:description" content="Events in Edenton, jobs, youth programs and local help across North Carolina's Inner Banks. Posted by neighbors, for neighbors.">
+<meta property="og:image" content="https://ibxconnect.web.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IBX Connect: the community board for North Carolina's Inner Banks">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IBX Connect — Inner Banks NC Community Board">
+<meta name="twitter:description" content="Events in Edenton, jobs, youth programs and local help across North Carolina's Inner Banks.">
+<meta name="twitter:image" content="https://ibxconnect.web.app/og.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
-<style>
-/* IBX SHOP BRAND SYSTEM
-   Concept: a dock ledger. Every item is a consignment tag with a lot number,
-   a grade, and its flaws in writing. Salt-paper ground, estuary ink, one
-   channel-marker red-orange for the single action on each tag. */
-:root {
-  --paper: #ecefe9;
-  --paper-2: #e1e6df;
-  --card: #f6f7f2;
-  --manila: #e8d8ad;
-  --manila-ink: #4a3b17;
-  --ink: #10222a;
-  --ink-2: #51656b;
-  --line: #c3ccc4;
-  --sea: #1d5c60;
-  --marker: #d8461a;
-  --marker-ink: #ffffff;
-  --flaw-bg: #f3e3d9;
-  --flaw-ink: #7a2e12;
-  --ok: #2f7a4f;
-
-  --f-display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
-  --f-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
-
-  --gutter: max(16px, env(safe-area-inset-left, 0px));
-  --gutter-r: max(16px, env(safe-area-inset-right, 0px));
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #0b171b; --paper-2: #10222a; --card: #12262d; --manila: #cdbb8a; --manila-ink: #2c2410;
-    --ink: #e7eee9; --ink-2: #93a8ac; --line: #213840; --sea: #5fb3b3; --marker: #ff6a3d;
-    --marker-ink: #1a0a04; --flaw-bg: #2d1c15; --flaw-ink: #f2a98a; --ok: #6fcf97;
-    color-scheme: dark;
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ibx.css?v=20261107c">
+<link rel="stylesheet" href="wire/wire.css?v=20261107c">
+<link rel="stylesheet" href="connect-theme.css?v=20261107c">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ibxconnect.web.app/#org",
+   "name": "Inner Banks Exchange",
+   "url": "https://ibxconnect.web.app/",
+   "logo": "https://ibxconnect.web.app/favicon.svg",
+   "description": "A small local project in Edenton, North Carolina: a community board, a help-wanted and services list, and a flat-priced shop for the Inner Banks.",
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Chowan County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Perquimans County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Pasquotank County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Bertie County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Gates County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Camden County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Hertford County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Martin County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Washington County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Tyrrell County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Beaufort County, North Carolina"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Pitt County, North Carolina"
+    }
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Edenton",
+    "addressRegion": "NC",
+    "addressCountry": "US"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "opsteadyhome@outlook.com"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ibxconnect.web.app/#website",
+   "url": "https://ibxconnect.web.app/",
+   "name": "IBX Connect",
+   "description": "Community board for North Carolina's Inner Banks: events, jobs, youth programs and local help.",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://ibxconnect.web.app/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://ibxconnect.web.app/#page",
+   "url": "https://ibxconnect.web.app/",
+   "name": "IBX Connect — Inner Banks NC Community Board: Events, Jobs & Local Help",
+   "isPartOf": {
+    "@id": "https://ibxconnect.web.app/#website"
+   },
+   "about": {
+    "@id": "https://ibxconnect.web.app/#org"
+   },
+   "inLanguage": "en-US",
+   "mainEntity": {
+    "@id": "https://ibxconnect.web.app/#resources"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://ibxconnect.web.app/#resources",
+   "name": "Local resources in Edenton and Chowan County, NC",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Edenton-Chowan Food Pantry",
+     "url": "https://www.edenton-chowanpantry.org/",
+     "description": "Food assistance for low-income families in Chowan County. 1370 N. Broad St., Edenton"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Edenton Emergency Aid Program",
+     "url": "https://www.townofedenton.com/media/2851",
+     "description": "Emergency help with shelter, food, clothing, and money for utilities, medicine and rent."
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Chowan County Social Services (DSS)",
+     "url": "https://www.chowancounty-nc.gov/index.asp?SEC=30DE37A2-4D75-4A23-83E4-476A5A715C92&DE=EBFB2D1E-DBCF-4708-9128-7EEF6BD42A6D",
+     "description": "Food and nutrition benefits and transportation help. 100 W. Freemason Circle, Mon-Fri 8am-5pm"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Albemarle Area United Way",
+     "url": "https://www.aaunitedway.org/",
+     "description": "Community care, education, financial stability, and health and wellness services."
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Edenton and Chowan County Community Resource Directory",
+     "url": "https://www.townofedenton.com/media/2851",
+     "description": "The Town of Edenton's full directory of local services (Third Edition)."
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "NCWorks Career Center (Chowan)",
+     "url": "https://nccareers.org/ncworks-nextgen-program",
+     "description": "Hiring events, job referrals, and work-search workshops for youth and adults."
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "NCWorks NextGen (ages 16-24)",
+     "url": "https://nccareers.org/ncworks-nextgen-program",
+     "description": "Job and career coaching for young people. Available in Chowan, Perquimans, Gates, Tyrrell and nearby counties."
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "College of the Albemarle (ages 16-24)",
+     "url": "https://www.albemarle.edu/programs-classes/noncredit/courses/high-school-equivalency/",
+     "description": "GED program, job certification program and career readiness workshops."
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "4-H Youth Programs",
+     "url": "https://chowan.ces.ncsu.edu/",
+     "description": "Youth programming through NC Cooperative Extension."
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "Chowan County Health Department",
+     "url": "https://www.publichealth.nc.gov/contact/LHD",
+     "description": "Public health services for Chowan County, run by Albemarle Regional Health Services. 202 W. Hicks St., Edenton. Call to confirm services and hours."
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "Edenton Town Hall",
+     "url": "https://www.townofedentonnc.gov/town-hall",
+     "description": "Town of Edenton offices, council information and staff directory. 400 S. Broad St., Edenton (side entrance on W. King St.)"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "Chowan County Government",
+     "url": "https://www.chowancounty-nc.gov/",
+     "description": "Official county government website."
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "NC 211",
+     "url": "https://nc211.org/",
+     "description": "Free, confidential help finding food, housing, health care and other local services. Dial 2-1-1."
+    }
+   ]
+  },
+  {
+   "@type": "Event",
+   "name": "Edenton Farmers Market Thanksgiving Market",
+   "startDate": "2026-11-25T12:00:00-05:00",
+   "endDate": "2026-11-25T15:00:00-05:00",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Edenton Farmers Market, downtown Edenton",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Edenton",
+     "addressRegion": "NC",
+     "addressCountry": "US"
+    }
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Edenton Farmers Market",
+    "url": "https://www.edentonfarmersmarket.org/"
+   },
+   "description": "Thanksgiving Market at the Edenton Farmers Market, 12-3pm.",
+   "url": "https://www.edentonfarmersmarket.org/"
+  },
+  {
+   "@type": "Event",
+   "name": "Edenton Farmers Market Christmas Festival",
+   "startDate": "2026-12-12",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Edenton Farmers Market, downtown Edenton",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Edenton",
+     "addressRegion": "NC",
+     "addressCountry": "US"
+    }
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Edenton Farmers Market",
+    "url": "https://www.edentonfarmersmarket.org/"
+   },
+   "description": "Christmas Festival at the Edenton Farmers Market.",
+   "url": "https://www.edentonfarmersmarket.org/"
+  },
+  {
+   "@type": "Event",
+   "name": "Edenton Farmers Market Christmas Market",
+   "startDate": "2026-12-23T12:00:00-05:00",
+   "endDate": "2026-12-23T15:00:00-05:00",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "Edenton Farmers Market, downtown Edenton",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Edenton",
+     "addressRegion": "NC",
+     "addressCountry": "US"
+    }
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Edenton Farmers Market",
+    "url": "https://www.edentonfarmersmarket.org/"
+   },
+   "description": "Christmas Market at the Edenton Farmers Market, 12-3pm.",
+   "url": "https://www.edentonfarmersmarket.org/"
   }
+ ]
 }
-:root[data-theme="dark"] {
-  --paper: #0b171b; --paper-2: #10222a; --card: #12262d; --manila: #cdbb8a; --manila-ink: #2c2410;
-  --ink: #e7eee9; --ink-2: #93a8ac; --line: #213840; --sea: #5fb3b3; --marker: #ff6a3d;
-  --marker-ink: #1a0a04; --flaw-bg: #2d1c15; --flaw-ink: #f2a98a; --ok: #6fcf97;
-  color-scheme: dark;
-}
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--f-body);
-  font-size: 16px;
-  line-height: 1.5;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  -webkit-font-smoothing: antialiased;
-}
-img { max-width: 100%; display: block; }
-a { color: inherit; }
-:focus-visible { outline: 3px solid var(--marker); outline-offset: 3px; border-radius: 2px; }
-.wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter-r); }
-.mono { font-family: var(--f-mono); }
-
-/* ---------- Network bar ---------- */
-.network {
-  position: sticky; top: 0; z-index: 100;
-  background: var(--ink); color: var(--paper);
-  height: 38px; overflow: hidden; display: flex; align-items: center;
-  border-bottom: 1px solid var(--line);
-}
-.network-track { display: inline-flex; white-space: nowrap; animation: marquee 48s linear infinite; }
-.network:hover .network-track, .network:focus-within .network-track { animation-play-state: paused; }
-.network a {
-  display: inline-flex; align-items: center; gap: 10px; margin-right: 44px;
-  font: 500 12px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase;
-  text-decoration: none; color: color-mix(in srgb, var(--paper) 78%, transparent);
-  transition: color .2s;
-}
-.network a:hover { color: var(--marker); }
-.network a i { width: 7px; height: 7px; background: var(--marker); display: block; transform: rotate(45deg); }
-@keyframes marquee { to { transform: translateX(-50%); } }
-
-/* ---------- Masthead ---------- */
-.masthead { border-bottom: 1px solid var(--line); }
-.masthead .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
-.brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand-mark { width: 44px; height: 44px; flex: none; }
-.brand-word { font-family: var(--f-display); font-weight: 900; font-size: 34px; line-height: .85; letter-spacing: .01em; text-transform: uppercase; }
-.brand-word small { display: block; font: 500 10.5px/1 var(--f-mono); letter-spacing: .22em; color: var(--ink-2); margin-top: 6px; }
-.nav { display: flex; gap: 22px; align-items: center; font: 500 13px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; }
-.nav a { text-decoration: none; color: var(--ink-2); padding: 6px 0; border-bottom: 2px solid transparent; }
-.nav a:hover { color: var(--ink); border-color: var(--marker); }
-
-/* ---------- Hero ---------- */
-.hero { position: relative; overflow: hidden; }
-.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 56px; align-items: end; padding-top: 72px; padding-bottom: 88px; }
-.eyebrow { font: 500 12px/1 var(--f-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--sea); display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
-.eyebrow::before { content: ""; width: 34px; height: 2px; background: var(--marker); }
-.hero h1 {
-  font-family: var(--f-display); font-weight: 900; text-transform: uppercase;
-  font-size: clamp(56px, 10.5vw, 148px); line-height: .84; letter-spacing: -.005em; text-wrap: balance;
-}
-.hero h1 em { font-style: normal; color: var(--marker); }
-.hero-sub { max-width: 52ch; margin-top: 28px; font-size: 18px; color: var(--ink-2); }
-.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-.btn {
-  display: inline-flex; align-items: center; gap: 10px; text-decoration: none; cursor: pointer; border: 0;
-  font: 600 14px/1 var(--f-body); letter-spacing: .02em; padding: 15px 22px; border-radius: 3px;
-  background: var(--marker); color: var(--marker-ink); transition: transform .15s, filter .15s;
-}
-.btn:hover { filter: brightness(1.07); transform: translateY(-1px); }
-.btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
-.btn.ghost:hover { background: var(--ink); color: var(--paper); }
-
-.ledger { background: var(--card); border: 1.5px solid var(--ink); border-radius: 4px; padding: 0; position: relative; }
-.ledger-head { display: flex; justify-content: space-between; padding: 11px 16px; border-bottom: 1.5px solid var(--ink); font: 500 11px/1 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; background: var(--manila); color: var(--manila-ink); border-radius: 2px 2px 0 0; }
-.ledger-body { padding: 8px 16px 16px; }
-.ledger-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 13px 0; border-bottom: 1px dashed var(--line); font: 500 13px var(--f-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); }
-.ledger-row b { font: 900 38px/1 var(--f-display); color: var(--ink); letter-spacing: 0; font-variant-numeric: tabular-nums; }
-.ledger-row:last-of-type { border-bottom: 0; }
-.gauge { height: 54px; margin: 6px -16px -16px; position: relative; overflow: hidden; border-top: 1.5px solid var(--ink); border-radius: 0 0 2px 2px; background: var(--paper-2); }
-.gauge svg { position: absolute; left: 0; bottom: 0; width: 200%; height: 100%; animation: tide 9s linear infinite; }
-@keyframes tide { to { transform: translateX(-50%); } }
-.gauge span { position: absolute; right: 14px; top: 10px; font: 500 10.5px var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); z-index: 1; }
-
-.tideline { display: block; width: 100%; height: 38px; color: var(--paper-2); }
-
-/* ---------- Shop ---------- */
-.shop { background: var(--paper-2); padding: 64px 0 96px; flex: 1; }
-.shop-top { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 28px; }
-.shop-top h2 { font: 900 clamp(38px, 6vw, 64px)/.9 var(--f-display); text-transform: uppercase; }
-.shop-top p { color: var(--ink-2); max-width: 46ch; margin-top: 10px; }
-.count { font: 500 13px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
-.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1.5px solid var(--ink); }
-.chip {
-  font: 500 12.5px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; cursor: pointer;
-  padding: 11px 15px; border-radius: 999px; background: transparent; color: var(--ink); border: 1.5px solid var(--line);
-  transition: background .15s, border-color .15s, color .15s;
-}
-.chip:hover { border-color: var(--ink); }
-.chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.chip sup { font-size: 10px; margin-left: 6px; opacity: .65; }
-
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 28px; }
-
-/* ---------- Tag card ---------- */
-.tag {
-  background: var(--card); border: 1.5px solid var(--ink); border-radius: 4px; overflow: hidden;
-  display: flex; flex-direction: column; min-width: 0; position: relative;
-  transition: transform .2s, box-shadow .2s;
-}
-.tag:hover { transform: translateY(-4px); box-shadow: 6px 6px 0 var(--ink); }
-.tag-top {
-  display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  background: var(--manila); color: var(--manila-ink); padding: 10px 14px 10px 16px;
-  border-bottom: 1.5px solid var(--ink); font: 500 11.5px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase;
-}
-.tag-top .hole { width: 14px; height: 14px; border-radius: 50%; background: var(--paper-2); border: 1.5px solid var(--ink); flex: none; }
-.tag-img { aspect-ratio: 4 / 3; background: var(--paper-2); position: relative; overflow: hidden; border-bottom: 1.5px solid var(--ink); }
-.tag-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
-.tag:hover .tag-img img { transform: scale(1.04); }
-.grade {
-  position: absolute; left: 12px; bottom: 12px; display: flex; align-items: stretch;
-  background: var(--card); border: 1.5px solid var(--ink); border-radius: 3px; overflow: hidden;
-}
-.grade b { font: 900 22px/1 var(--f-display); padding: 6px 10px 5px; background: var(--ink); color: var(--paper); }
-.grade span { font: 500 10.5px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; padding: 0 10px; display: flex; align-items: center; }
-.sold-stamp {
-  position: absolute; inset: 0; display: grid; place-items: center; background: color-mix(in srgb, var(--paper) 62%, transparent); backdrop-filter: grayscale(1);
-}
-.sold-stamp span { font: 900 54px/1 var(--f-display); letter-spacing: .06em; text-transform: uppercase; color: var(--marker); border: 5px solid var(--marker); padding: 6px 20px 2px; transform: rotate(-9deg); }
-.tag-body { padding: 18px 18px 18px; display: flex; flex-direction: column; flex: 1; gap: 10px; }
-.tag-kind { font: 500 11.5px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--sea); }
-.tag-title { font: 800 26px/1.02 var(--f-display); text-transform: uppercase; letter-spacing: .005em; text-wrap: balance; }
-.specs { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 13.5px; }
-.specs dt { font: 500 11px/1.9 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); }
-.specs dd { color: var(--ink); }
-.flaws { font-size: 13px; background: var(--flaw-bg); color: var(--flaw-ink); border-radius: 3px; padding: 9px 11px; }
-.flaws b { font: 600 10.5px var(--f-mono); letter-spacing: .14em; text-transform: uppercase; display: block; margin-bottom: 3px; }
-.tag-foot { margin-top: auto; padding-top: 14px; border-top: 1.5px dashed var(--line); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.price { font: 900 40px/1 var(--f-display); letter-spacing: .005em; font-variant-numeric: tabular-nums; }
-.price sup { font-size: 18px; vertical-align: top; position: relative; top: 4px; margin-right: 2px; }
-.price s { text-decoration-thickness: 3px; color: var(--ink-2); }
-.buy { padding: 13px 18px; }
-.buy.off { background: transparent; color: var(--ink-2); box-shadow: inset 0 0 0 1.5px var(--line); cursor: default; pointer-events: none; }
-.empty { grid-column: 1 / -1; padding: 48px; text-align: center; border: 1.5px dashed var(--ink-2); font: 500 14px var(--f-mono); color: var(--ink-2); }
-
-/* ---------- Entry tiles + search (Exchange) ---------- */
-.tiles { background: var(--paper-2); padding: 0 0 8px; }
-.tiles .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; padding-bottom: 40px; }
-.tile {
-  display: flex; flex-direction: column; gap: 6px; text-decoration: none; min-width: 0;
-  background: var(--card); border: 1.5px solid var(--ink); border-radius: 4px; padding: 18px 20px 20px;
-  transition: transform .2s, box-shadow .2s;
-}
-.tile:hover { transform: translateY(-4px); box-shadow: 6px 6px 0 var(--ink); }
-.tile .k { font: 500 11px/1 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--sea); display: flex; justify-content: space-between; align-items: center; }
-.tile .k i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--ink); background: var(--paper-2); }
-.tile h3 { font: 900 32px/.95 var(--f-display); text-transform: uppercase; margin-top: 8px; }
-.tile p { color: var(--ink-2); font-size: 14.5px; }
-.tile .go { margin-top: 8px; font: 600 13px var(--f-body); color: var(--marker); }
-.search { position: relative; width: 100%; max-width: 360px; }
-.search input {
-  width: 100%; padding: 13px 16px; background: var(--card); color: var(--ink);
-  border: 1.5px solid var(--ink); border-radius: 3px; font: 500 14px var(--f-body);
-}
-.search input::placeholder { color: var(--ink-2); }
-.search input:focus-visible { outline: 3px solid var(--marker); outline-offset: 2px; }
-.shop-tools { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
-@media (max-width: 700px) { .shop-tools { align-items: stretch; width: 100%; } .search { max-width: none; } }
-
-/* ---------- Standard ---------- */
-.standard { background: var(--ink); color: var(--paper); padding: 80px 0; }
-.standard .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 56px; }
-.standard h2 { font: 900 clamp(40px, 6vw, 72px)/.88 var(--f-display); text-transform: uppercase; text-wrap: balance; }
-.standard h2 em { font-style: normal; color: var(--marker); }
-.standard .lead { margin-top: 18px; color: color-mix(in srgb, var(--paper) 72%, transparent); max-width: 40ch; }
-.scale { list-style: none; display: grid; gap: 0; border-top: 1px solid color-mix(in srgb, var(--paper) 25%, transparent); }
-.scale li { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 18px; padding: 22px 0; border-bottom: 1px solid color-mix(in srgb, var(--paper) 25%, transparent); align-items: start; }
-.scale .g { font: 900 64px/.8 var(--f-display); color: var(--marker); }
-.scale h3 { font: 800 22px/1 var(--f-display); text-transform: uppercase; letter-spacing: .03em; margin-bottom: 6px; }
-.scale p { color: color-mix(in srgb, var(--paper) 72%, transparent); font-size: 15px; max-width: 56ch; }
-
-/* ---------- Footer ---------- */
-footer { border-top: 1.5px solid var(--ink); background: var(--paper); }
-.foot { display: grid; grid-template-columns: minmax(0, 1.2fr) repeat(2, minmax(0, 1fr)); gap: 40px; padding-top: 48px; padding-bottom: 36px; }
-.foot h4 { font: 500 11.5px/1 var(--f-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 16px; }
-.foot ul { list-style: none; display: grid; gap: 10px; }
-.foot a { text-decoration: none; font-weight: 500; }
-.foot a:hover { color: var(--marker); }
-.foot p { color: var(--ink-2); font-size: 14px; max-width: 36ch; margin-top: 14px; }
-.legal { border-top: 1px solid var(--line); padding-top: 18px; padding-bottom: calc(22px + env(safe-area-inset-bottom, 0px)); font: 400 12px var(--f-mono); letter-spacing: .05em; color: var(--ink-2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
-
-/* ---------- Responsive ---------- */
-@media (max-width: 900px) {
-  .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-top: 48px; padding-bottom: 64px; }
-  .standard .wrap { grid-template-columns: minmax(0, 1fr); gap: 36px; }
-  .foot { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .foot > div:first-child { grid-column: 1 / -1; }
-}
-@media (max-width: 560px) {
-  .nav { display: none; }
-  .brand-word { font-size: 30px; }
-  .hero-sub { font-size: 16px; }
-  .scale li { grid-template-columns: 56px minmax(0, 1fr); }
-  .scale .g { font-size: 50px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .network-track, .gauge svg { animation: none; }
-  .tag, .tag-img img, .btn { transition: none; }
-}
-.foot .soon { color: var(--ink-2); font-size: 14px; }
-
-/* ---------- Board (Connect + Help) ---------- */
-:root { --bad: #c4452a; --good: #2f7a4f; }
-:root[data-theme="dark"] { --bad: #ff8a63; --good: #6fcf97; }
-.nav a.on { color: var(--ink); border-color: var(--marker); }
-.board-sec { background: var(--paper-2); padding: 56px 0 96px; scroll-margin-top: 38px; }
-.board-top { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 28px; }
-.board-top h2 { font: 900 clamp(38px, 6vw, 64px)/.9 var(--f-display); text-transform: uppercase; }
-.board-top p { color: var(--ink-2); max-width: 46ch; margin-top: 10px; }
-.board-sec select, .board-sec input, .board-sec textarea {
-  width: 100%; padding: 12px 14px; background: var(--card); color: var(--ink);
-  border: 1.5px solid var(--ink); border-radius: 3px; font: 500 14px var(--f-body);
-}
-.board-sec textarea { min-height: 84px; resize: vertical; }
-.board-sec ::placeholder { color: var(--ink-2); }
-.board-tools { width: 100%; max-width: 320px; display: grid; gap: 10px; }
-.tiles { position: relative; z-index: 5; }
-.tile .th { color: inherit; text-decoration: none; }
-.tile .th:hover h3 { color: var(--marker); }
-.tsearch { position: relative; display: flex; margin-top: 10px; }
-.tsearch input { flex: 1; min-width: 0; padding: 12px 14px; background: var(--paper); color: var(--ink); border: 1.5px solid var(--ink); border-right: 0; border-radius: 3px 0 0 3px; font: 500 14px var(--f-body); }
-.tsearch input::placeholder { color: var(--ink-2); }
-.tsearch button { width: 48px; border: 1.5px solid var(--marker); background: var(--marker); color: var(--marker-ink); border-radius: 0 3px 3px 0; font: 700 18px var(--f-body); cursor: pointer; }
-.tsearch button:hover { filter: brightness(1.07); }
-.tresults { position: absolute; left: 0; right: 0; top: calc(100% + 8px); z-index: 30; list-style: none; margin: 0; padding: 6px; background: var(--card); border: 1.5px solid var(--ink); border-radius: 4px; box-shadow: 6px 6px 0 var(--ink); max-height: 340px; overflow: auto; }
-.tresults a { display: block; padding: 10px; border-radius: 3px; color: var(--ink); text-decoration: none; font: 600 14px/1.3 var(--f-body); cursor: pointer; }
-.tresults a:hover, .tresults a:focus-visible { background: var(--paper-2); }
-.tresults .rt { display: block; font: 500 10.5px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--sea); margin-bottom: 4px; }
-.tresults a.all { color: var(--marker); }
-.tresults[hidden] { display: none !important; }
-.foot .soon { color: var(--ink-2); font-size: 14px; }
-.formbox { background: var(--card); border: 1.5px solid var(--ink); border-radius: 4px; margin-bottom: 28px; max-width: 640px; }
-.formbox summary { cursor: pointer; padding: 14px 18px; font: 600 14px var(--f-body); letter-spacing: .02em; list-style: none; display: flex; justify-content: space-between; align-items: center; }
-.formbox summary::-webkit-details-marker { display: none; }
-.formbox summary::after { content: "+"; font: 600 20px var(--f-mono); color: var(--marker); }
-.formbox[open] summary::after { content: "\2212"; }
-.formbox form { display: grid; gap: 10px; padding: 0 18px 18px; }
-.msg { font-size: 13px; color: var(--ink-2); }
-.go { background: var(--marker); color: var(--marker-ink); border: 0; border-radius: 3px; padding: 13px 18px; font: 600 14px var(--f-body); cursor: pointer; }
-.go:hover { filter: brightness(1.07); }
-.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1.5px solid var(--ink); }
-.tabs button { font: 500 12.5px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; cursor: pointer; padding: 11px 15px; border-radius: 999px; background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
-.tabs button:hover { border-color: var(--ink); }
-.tabs button.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.board { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 40px 28px; }
-.note { position: relative; background: var(--card); border: 1.5px solid var(--ink); border-top: 30px solid var(--manila); border-radius: 4px; padding: 18px; min-width: 0; word-wrap: break-word; display: flex; flex-direction: column; gap: 8px; transition: transform .2s, box-shadow .2s; }
-.note:hover { transform: translateY(-4px); box-shadow: 6px 6px 0 var(--ink); }
-.note::before { content: ""; position: absolute; top: -23px; right: 14px; width: 14px; height: 14px; border-radius: 50%; background: var(--paper-2); border: 1.5px solid var(--ink); }
-.note.spot { border-top-color: var(--marker); }
-.note.flash { outline: 3px solid var(--marker); outline-offset: 3px; }
-.badge { display: inline-block; align-self: flex-start; font: 500 11px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--sea); }
-.note > .badge + .badge { margin-left: 0 !important; color: var(--ink-2); }
-.note h3 { font: 800 26px/1.02 var(--f-display); text-transform: uppercase; text-wrap: balance; }
-.note p { font-size: 14.5px; white-space: pre-wrap; color: var(--ink); }
-.meta { font: 500 12px/1.5 var(--f-mono); color: var(--ink-2); letter-spacing: .02em; }
-.more { color: var(--marker); font: 600 14px var(--f-body); text-decoration: none; }
-.more:hover { text-decoration: underline; }
-.share { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 12px; border-top: 1.5px dashed var(--line); }
-.share a, .share button { font: 500 11px/1 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; background: transparent; border: 1.5px solid var(--line); border-radius: 999px; padding: 7px 10px; color: var(--ink-2); text-decoration: none; cursor: pointer; }
-.share a:hover, .share button:hover { border-color: var(--ink); color: var(--ink); }
-details.cm { font-size: 14px; }
-details.cm summary { cursor: pointer; font: 500 11.5px var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--sea); }
-.cm .c { background: var(--paper-2); border-radius: 3px; padding: 8px 10px; margin-top: 8px; font-size: 13.5px; }
-.cm form { display: grid; gap: 6px; margin-top: 10px; }
-.empty { grid-column: 1 / -1; padding: 48px 20px; text-align: center; border: 1.5px dashed var(--ink-2); font: 500 14px var(--f-mono); color: var(--ink-2); }
-.fine { margin-top: 36px; font-size: 13px; color: var(--ink-2); max-width: 70ch; }
-/* ---------- Marsh palette: blackwater, straw, golden-hour sun (Albemarle shoreline) ---------- */
-:root[data-theme="dark"] {
-  --paper: #12150e; --paper-2: #1a1f14; --card: #20271a; --line: #323a26;
-  --ink: #f3eedb; --ink-2: #b9bc9f; --sea: #8fbfb6;
-  --marker: #f2b632; --marker-ink: #231a05;
-  --manila: #dcc98c; --manila-ink: #3a2e0e;
-  --flaw-bg: #33250f; --flaw-ink: #f2cf8a;
-}
-.hero { background: radial-gradient(70% 90% at 88% 100%, rgba(242,182,50,.16), transparent 70%); }
-
-/* ---------- Today panel (ticker / weather / announcements) ---------- */
-.ledger.live .ledger-body { padding-top: 4px; }
-.lrow { display: flex; flex-direction: column; gap: 7px; padding: 14px 0; border-bottom: 1px dashed var(--line); min-width: 0; }
-.lrow .lab { font: 500 11px/1 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--sea); }
-.lrow .val { font: 600 15px/1.35 var(--f-body); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.lrow .val.wrap { white-space: normal; overflow: visible; }
-.lrow .alert { color: var(--marker); }
-.tick { overflow: hidden; white-space: nowrap; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
-.tick-track { display: inline-flex; white-space: nowrap; font: 600 15px/1.35 var(--f-body); animation: marquee var(--dur, 40s) linear infinite; }
-.tick:hover .tick-track, .tick:focus-within .tick-track { animation-play-state: paused; }
-.tick-group { display: inline-flex; flex: none; }
-.ti { color: var(--ink); text-decoration: none; margin-right: 38px; }
-.ti:hover { color: var(--marker); }
-.ti b { font: 500 11px var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--marker); margin-right: 8px; }
-.ledger.live .gauge { margin-top: 0; }
-@media (prefers-reduced-motion: reduce) { .tick { overflow-x: auto; } .tick-track { animation: none; } }</style>
+</script>
 </head>
 <body>
+<a class="skip" href="#board">Skip to the board</a>
 
-<header class="network" aria-label="Inner Banks Exchange network">
-  <div class="network-track">
-    <a href="https://ibxshop.web.app/" target="_blank" rel="noopener"><i></i>IBX Shop: Local Goods &amp; Gear</a>
-    <a href="https://ibxconnect.web.app/" target="_blank" rel="noopener"><i></i>IBX Connect: Community Board</a>
-    <a href="https://ibxhelp.web.app/" target="_blank" rel="noopener"><i></i>IBX Help: Help Wanted &amp; Services Offered</a>
-    <a href="https://seeyouryou.web.app" target="_blank" rel="noopener"><i></i>S.E.E. Engine: Decision Evaluation</a>
-    <a href="https://movebyphilc.netlify.app" target="_blank" rel="noopener"><i></i>Route | Philc: Military Relocation Routing</a>
-    <a href="https://ibxshop.web.app/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><i></i>IBX Shop: Local Goods &amp; Gear</a>
-    <a href="https://ibxconnect.web.app/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><i></i>IBX Connect: Community Board</a>
-    <a href="https://ibxhelp.web.app/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><i></i>IBX Help: Help Wanted &amp; Services Offered</a>
-    <a href="https://seeyouryou.web.app" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><i></i>S.E.E. Engine: Decision Evaluation</a>
-    <a href="https://movebyphilc.netlify.app" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><i></i>Route | Philc: Military Relocation Routing</a>
-  </div>
-</header>
-
-<div class="masthead">
+<nav class="network" aria-label="Inner Banks Exchange network">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Inner Banks Exchange home">
-      <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-hidden="true">
-        <path d="M8 4h32a4 4 0 0 1 4 4v32a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="var(--ink)"/>
-        <circle cx="38" cy="10" r="2.6" fill="var(--paper)"/>
-        <path d="M4 30c4-3 8-3 12 0s8 3 12 0 8-3 12 0 4 1 4 1v9a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="var(--marker)"/>
-        <path d="M11 11h4v13h-4zM18.5 11H22l3 5.2 3-5.2h3.5l-4.7 7 4.9 6.5h-3.7L25 19.1 21.5 24.5H18l4.9-6.5z" fill="var(--paper)"/>
-      </svg>
+    <a href="https://ibxshop.web.app/"><i></i>IBX Shop</a>
+    <a href="https://ibxconnect.web.app/" class="here" aria-current="page"><i></i>IBX Connect</a>
+    <a href="https://ibxhelp.web.app/"><i></i>IBX Help</a>
+    <a href="https://seeyouryou.web.app" target="_blank" rel="noopener"><i></i>S.E.E. Engine</a>
+    <a href="https://movebyphilc.netlify.app" target="_blank" rel="noopener"><i></i>Route | Philc</a>
+  </div>
+</nav>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="IBX Connect home">
+      <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-hidden="true"><path d="M8 4h32a4 4 0 0 1 4 4v32a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#f7f3e8"/><circle cx="38" cy="10" r="2.6" fill="#10222a"/><path d="M4 30c4-3 8-3 12 0s8 3 12 0 8-3 12 0 4 1 4 1v9a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#ff6a3d"/><path d="M11 11h4v13h-4zM18.5 11H22l3 5.2 3-5.2h3.5l-4.7 7 4.9 6.5h-3.7L25 19.1 21.5 24.5H18l4.9-6.5z" fill="#10222a"/></svg>
       <span class="brand-word">Inner Banks <small>Exchange &middot; North Carolina</small></span>
     </a>
     <nav class="nav" aria-label="Primary">
-      <a href="https://ibxshop.web.app/">Shop</a>
-      <a href="https://ibxconnect.web.app/" class="on">Community Board</a>
+      <a href="#board" class="on">Community Board</a>
       <a href="https://ibxhelp.web.app/">Help Wanted</a>
+      <a href="https://ibxshop.web.app/">Shop</a>
+      <a href="about.html">About</a>
     </nav>
   </div>
-</div>
+</header>
 
 <main id="top">
   <section class="hero">
-    <div class="wrap" style="">
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 1200 270" preserveAspectRatio="xMidYMax slice" focusable="false">
+        <defs>
+          <radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd36a" stop-opacity=".85"/><stop offset=".5" stop-color="#f58a2a" stop-opacity=".35"/><stop offset="1" stop-color="#f58a2a" stop-opacity="0"/></radialGradient>
+          <linearGradient id="rv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9532b"/><stop offset=".35" stop-color="#9a4254"/><stop offset="1" stop-color="#343a62"/></linearGradient>
+          <symbol id="cy" viewBox="0 0 100 200"><path d="M30 200Q44 182 46 150L47 70H53L54 150Q56 182 70 200Z"/><ellipse cx="50" cy="62" rx="20" ry="38"/><ellipse cx="32" cy="98" rx="24" ry="24"/><ellipse cx="68" cy="104" rx="24" ry="22"/><ellipse cx="50" cy="126" rx="30" ry="18"/></symbol>
+          <g id="tl"><path d="M0 192V182L2.5 169.0L5.0 183.2L10.8 173.6L16.6 181.0L22.5 173.5L28.4 181.5L34.5 177.1L40.7 181.2L46.4 179.4L52.0 182.1L58.6 170.3L65.3 181.9L71.9 171.7L78.6 181.7L85.2 169.1L91.8 182.7L98.1 176.0L104.3 182.8L108.8 172.3L113.2 181.8L119.0 169.5L124.8 182.9L129.8 173.9L134.8 183.2L141.4 179.3L148.0 182.6L153.5 168.9L159.0 183.3L163.3 176.6L167.6 182.3L171.6 173.6L175.6 183.1L182.2 168.1L188.8 181.5L194.1 173.8L199.5 181.2L206.2 175.2L212.9 183.0L218.1 175.8L223.2 182.4L229.3 169.5L235.4 180.7L238.2 175.1L241.1 183.7L248.1 177.4L255.0 183.4L259.6 172.9L264.2 180.3L270.6 156.8L277.1 180.4L283.0 176.7L289.0 183.0L291.8 180.0L294.6 183.1L300.5 174.1L306.3 183.0L312.8 177.2L319.3 180.4L322.3 174.1L325.3 180.3L330.7 168.9L336.1 180.4L339.4 168.4L342.7 181.3L346.4 177.3L350.1 181.7L352.9 170.8L355.6 181.1L360.4 179.6L365.1 180.3L368.2 162.1L371.3 183.9L377.8 157.6L384.2 180.2L390.2 175.0L396.1 181.1L402.6 175.2L409.0 182.4L415.5 173.3L422.0 181.5L427.8 176.0L433.6 182.3L437.0 171.9L440.4 180.0L445.8 157.3L451.1 183.2L456.5 178.4L461.9 181.8L467.9 168.7L473.9 183.3L478.4 178.0L482.9 181.9L487.9 173.9L492.9 182.6L498.8 179.7L504.7 181.8L508.1 171.3L511.5 183.1L517.0 174.8L522.5 180.9L528.7 156.2L534.9 181.3L541.7 179.7L548.5 181.6L554.3 169.2L560.0 183.5L562.9 178.7L565.7 184.0L571.0 168.7L576.2 183.5L579.6 171.9L583.0 182.2L590.0 174.9L597.0 180.9L601.2 175.0L605.5 183.1L611.7 168.3L617.8 180.3L622.6 178.5L627.4 181.6L630.6 179.1L633.9 181.4L638.9 167.5L643.9 183.7L648.3 176.2L652.6 184.0L657.0 178.9L661.4 180.3L667.4 170.8L673.4 180.6L680.2 170.4L687.0 181.7L691.1 175.1L695.1 182.0L700.2 171.3L705.3 181.5L711.0 157.0L716.8 180.0L721.3 167.3L725.8 180.1L729.9 179.0L734.0 180.5L739.7 160.8L745.4 180.9L748.8 177.1L752.2 183.6L758.8 170.4L765.5 181.2L770.4 168.5L775.3 181.7L781.7 176.8L788.1 182.3L792.4 177.7L796.7 183.1L803.2 170.1L809.8 181.3L816.2 178.6L822.7 180.3L825.2 178.4L827.7 183.9L833.3 169.2L838.9 183.2L845.7 171.6L852.5 183.5L857.8 179.8L863.1 181.6L869.0 178.5L874.9 181.1L881.7 173.4L888.5 180.9L894.1 171.2L899.8 183.6L902.5 172.6L905.2 181.7L908.8 177.3L912.4 181.5L918.6 173.8L924.8 183.8L930.4 175.1L936.0 181.4L942.1 177.3L948.2 182.0L954.4 169.0L960.6 180.8L966.4 156.4L972.2 183.2L977.9 178.1L983.6 180.2L990.4 179.3L997.2 183.0L1004.0 157.4L1010.7 182.9L1014.1 179.6L1017.5 181.8L1020.6 176.1L1023.8 183.1L1026.5 179.5L1029.3 181.5L1033.9 170.3L1038.5 182.0L1044.1 175.3L1049.8 180.1L1055.7 168.5L1061.7 181.6L1067.8 177.9L1073.9 181.1L1079.3 174.8L1084.8 182.5L1089.5 178.5L1094.2 183.7L1098.3 175.9L1102.4 181.4L1105.5 179.4L1108.5 180.7L1114.9 179.5L1121.3 182.7L1125.7 169.1L1130.0 184.0L1136.9 177.5L1143.9 182.3L1146.6 177.9L1149.2 181.0L1152.8 169.7L1156.4 182.7L1161.0 176.4L1165.6 180.5L1172.0 171.9L1178.4 180.5L1184.6 170.2L1190.8 180.1L1196.4 176.6L1202.0 182.7V192z"/></g>
+        </defs>
+        <circle cx="300" cy="192" r="200" fill="url(#gl)"/>
+        <g class="cloud"><ellipse cx="260" cy="64" rx="170" ry="9" fill="#3b3f50" opacity=".55"/><ellipse cx="320" cy="82" rx="110" ry="6" fill="#e2552a" opacity=".35"/><ellipse cx="840" cy="46" rx="190" ry="10" fill="#3b3f50" opacity=".5"/><ellipse cx="780" cy="66" rx="120" ry="6" fill="#e2552a" opacity=".3"/><ellipse cx="560" cy="108" rx="150" ry="6" fill="#c8432a" opacity=".35"/></g>
+        <path d="M262 192a38 38 0 0 1 76 0z" fill="#ffd36a"/>
+        <use href="#tl" fill="#14161f"/>
+        <rect y="192" width="1200" height="78" fill="url(#rv)"/>
+        <use href="#tl" fill="#14161f" opacity=".35" transform="translate(0 384) scale(1 -1)"/>
+        <g fill="#ffc15a" opacity=".85"><rect class="gt g1" x="220" y="198" width="160" height="3" rx="1.5"/><rect class="gt g2" x="240" y="207" width="120" height="3" rx="1.5"/><rect class="gt g3" x="258" y="216" width="84" height="3" rx="1.5"/><rect class="gt g4" x="272" y="226" width="56" height="3" rx="1.5"/><rect class="gt g2" x="284" y="236" width="32" height="3" rx="1.5"/></g>
+        <g class="ripple" fill="#ffd9a0" opacity=".3"><rect x="600" y="206" width="220" height="2" rx="1"/><rect x="980" y="214" width="170" height="2" rx="1"/><rect x="420" y="244" width="200" height="2" rx="1"/></g>
+        <g class="ripple r2" fill="#ffd9a0" opacity=".22"><rect x="740" y="230" width="190" height="2" rx="1"/><rect x="60" y="238" width="170" height="2" rx="1"/></g>
+        <ellipse class="mist" cx="700" cy="194" rx="300" ry="9" fill="#f6c27a" opacity=".22"/>
+        <g fill="#14161f"><use href="#cy" x="40" y="52" width="110" height="220"/><use href="#cy" x="140" y="112" width="64" height="128" opacity=".8"/><use href="#cy" x="1060" y="44" width="120" height="226"/><use href="#cy" x="1000" y="124" width="56" height="112" opacity=".75"/></g>
+        <g class="boat" fill="#14161f"><path d="M648 214h124q-8 15-34 16h-54q-26-1-36-16z"/><path d="M700 214l4-22h12l4 22z"/><circle cx="710" cy="186" r="7"/><path d="M701 182q9-8 18 0z"/><path d="M718 196L796 158" stroke="#14161f" stroke-width="1.8" fill="none" stroke-linecap="round"/></g>
+        <path d="M796 158L804 234" stroke="#14161f" stroke-width=".9" opacity=".6" fill="none"/>
+        <circle class="bobber" cx="804" cy="234" r="3.2" fill="#ff7a3d"/>
+        <g class="reeds l" stroke="#14161f" stroke-width="2.2" stroke-linecap="round" fill="none"><path d="M10 270V206M24 270V192M38 270V212"/><ellipse cx="24" cy="188" rx="4" ry="11" fill="#14161f" stroke="none"/></g>
+        <g class="reeds r" stroke="#14161f" stroke-width="2.2" stroke-linecap="round" fill="none"><path d="M1166 270V200M1180 270V186M1192 270V210"/><ellipse cx="1180" cy="182" rx="4" ry="11" fill="#14161f" stroke="none"/></g>
+      </svg>
+    </div>
+    <div class="whisper" aria-hidden="true"><img class="w-ibx" src="img/ibx-brush.png" alt="" width="1000" height="545" decoding="async"><img class="w-connect" src="img/connect-neon.png" alt="" width="900" height="180" decoding="async"></div>
+    <div class="wrap">
       <div>
-        <div class="eyebrow">North Carolina's Inner Banks</div>
-        <h1>Your Source for<br><em>Community</em><br>Info</h1>
-        <p class="hero-sub">What's happening, who's hiring and where to find help, all posted by your Inner Banks neighbors.</p>
+        <div class="eyebrow">Edenton on the Chowan River &middot; 12 Inner Banks counties</div>
+        <h1>The community board for North Carolina's <em>Inner Banks</em></h1>
+        <p class="hero-sub">Events in Edenton, jobs, youth programs and where to find help in Chowan, Perquimans, Pasquotank and nearby counties. Posted by neighbors, for neighbors.</p>
         <div class="hero-cta">
-          <a class="btn" href="#board">Open the board</a>
-          <a class="btn ghost" href="https://ibxshop.web.app/">Visit the shop</a>
+          <a class="btn" href="#post">Post to the board</a>
+          <a class="btn ghost" href="#board">Browse the board</a>
         </div>
+        <ul class="trust" aria-label="About IBX Connect">
+          <li>Run by locals, for locals</li>
+          <li>12 Inner Banks counties</li>
+          <li class="plain">No account needed</li>
+        </ul>
       </div>
       <aside class="ledger live" aria-label="Today on the Inner Banks">
         <div class="ledger-head"><span>Today on the Inner Banks</span> <span id="ledgerDate">Today</span></div>
         <div class="ledger-body">
-          <div class="lrow"><span class="lab">Latest on the board</span><div class="tick" id="tick"><div class="tick-track" id="tickTrack"></div></div></div>
-          <div class="lrow"><span class="lab">Weather &middot; Edenton</span><div class="val wrap" id="wxVal">Loading the forecast...</div></div>
+          <div class="lrow"><span class="lab">Latest on the board</span><ul class="tick-list" id="tickTrack"><li class="val">Loading the board...</li></ul></div>
+          <div class="lrow"><span class="lab">Weather &middot; Edenton</span><div class="val" id="wxVal">Loading the forecast...</div></div>
           <div class="lrow"><span class="lab">Announcements</span><div class="val" id="noteVal">No announcements right now.</div></div>
-          <div class="gauge" aria-hidden="true">
-            <svg viewBox="0 0 400 54" preserveAspectRatio="none">
-              <path d="M0 26c25-14 50-14 75 0s50 14 75 0 50-14 75 0 50 14 75 0 50-14 75 0 50 14 75 0 50-14 75 0 50 14 75 0V54H0z" fill="var(--sea)" opacity=".28"/>
-              <path d="M0 34c25-12 50-12 75 0s50 12 75 0 50-12 75 0 50 12 75 0 50-12 75 0 50 12 75 0 50-12 75 0 50 12 75 0V54H0z" fill="var(--sea)"/>
-            </svg>
-          </div>
         </div>
       </aside>
     </div>
-    <svg class="tideline" viewBox="0 0 1200 38" preserveAspectRatio="none" aria-hidden="true"><path d="M0 38V20c100-24 200-24 300 0s200 24 300 0 200-24 300 0 200 24 300 0v18z" fill="currentColor"/></svg>
   </section>
 
   <section class="tiles" aria-label="Where to go">
@@ -434,12 +397,93 @@ details.cm summary { cursor: pointer; font: 500 11.5px var(--f-mono); letter-spa
     </div>
   </section>
 
+  <section class="here-sec" id="only-here" aria-labelledby="hereHeading">
+    <div class="wrap">
+      <h2 id="hereHeading">Only on the Inner Banks</h2>
+      <p>Cypress in still water, sailboats on the canal and the docks at dusk. Real places in the counties this board serves.</p>
+      <ul class="places">
+        <li class="place photo">
+          <img src="img/places/edenton-bay.jpg" alt="Edenton Bay at dusk, Edenton, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Edenton</small><h3>Edenton Bay at dusk</h3><p>Sailboats at the town docks as the sky turns lavender and pink over the water.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Edenton2015.jpg" target="_blank" rel="noopener noreferrer">Tnewman39</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/millpond.jpg" alt="Merchants Millpond, Gates County, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Gates County</small><h3>Merchants Millpond</h3><p>Bald cypress turning copper in the fall at Merchants Millpond State Park.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Merchants_Millpond_SP_NC_5581.jpg" target="_blank" rel="noopener noreferrer">bobistraveling</a> · <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/chowan-cypress.jpg" alt="Cypress on the Chowan, Chowan River, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Chowan River</small><h3>Cypress on the Chowan</h3><p>Bald cypress standing in the water along the Chowan River, in the Chowan Swamp Gamelands.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Chowan_River_Chowan_Swamp_Gamelands_ncwetlands_AM.jpg" target="_blank" rel="noopener noreferrer">ncwetlands.org</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a></p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/dismal-canal.jpg" alt="The Dismal Swamp Canal, Great Dismal Swamp, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Great Dismal Swamp</small><h3>The Dismal Swamp Canal</h3><p>A sailboat motoring up the canal. It is part of the Intracoastal Waterway, often called the oldest continuously operating man-made canal in the country.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dismal_Swamp_Traffic.jpg" target="_blank" rel="noopener noreferrer">Peretz Partensky</a> · <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="here-sec history" id="history" aria-labelledby="histHeading">
+    <div class="wrap">
+      <h2 id="histHeading">Historic Edenton and the counties around it</h2>
+      <p>Edenton was one of North Carolina's first colonial towns, and the history is still standing. A few places worth the drive.</p>
+      <ul class="places">
+        <li class="place photo">
+          <img src="img/places/cupola-house.jpg" alt="Cupola House, Edenton, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Edenton</small><h3>Cupola House</h3><p>Built in 1758 and still standing in Edenton's historic district.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Cupola_House_(1758).JPG" target="_blank" rel="noopener noreferrer">Harvey Harrison</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/courthouse.jpg" alt="Chowan County Courthouse, Edenton, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Edenton</small><h3>Chowan County Courthouse</h3><p>The 1767 courthouse on the Edenton green, often called one of the finest colonial courthouses in the country.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Chowan_County_Courthouse.JPG" target="_blank" rel="noopener noreferrer">Leah Rucker</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/st-pauls.jpg" alt="St. Paul's Episcopal Church, Edenton, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Edenton</small><h3>St. Paul's Episcopal Church</h3><p>A colonial-era church in Edenton, begun in 1736. Photographed by Frances Benjamin Johnston.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:St._Paul%27s_Church,_Edenton_(Chowan_County,_North_Carolina).jpg" target="_blank" rel="noopener noreferrer">Frances Benjamin Johnston</a> · Public domain</p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/barker-house.jpg" alt="The Barker House, Edenton waterfront, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Edenton waterfront</small><h3>The Barker House</h3><p>The home of Penelope Barker, who organized the Edenton Tea Party in 1774. Today it is the town's visitor center.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Barker_House,_Home_of_Penelope_Barker.JPG" target="_blank" rel="noopener noreferrer">Leah Rucker</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/teapot.jpg" alt="The Edenton Tea Party, Edenton, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Edenton</small><h3>The Edenton Tea Party</h3><p>In 1774, 51 women of Edenton signed a pledge to boycott British tea, one of the earliest organized political actions by women in the colonies. A teapot marks the spot.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Edenton_Teapot.jpg" target="_blank" rel="noopener noreferrer">Frank C Jones</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/lighthouse.jpg" alt="Roanoke River Lighthouse, Edenton waterfront, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Edenton waterfront</small><h3>Roanoke River Lighthouse</h3><p>A replica of the Roanoke River screwpile lighthouse stands at the Edenton waterfront.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Roanoke_River_Lighthouse.jpg" target="_blank" rel="noopener noreferrer">Partnerjohn</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/hope.jpg" alt="Hope Plantation, Bertie County, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Bertie County</small><h3>Hope Plantation</h3><p>An 1803 Federal-style house near Windsor in Bertie County.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Front_of_1803_Hope_Mansion.jpg" target="_blank" rel="noopener noreferrer">NCDavid33</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p></div>
+        </li>
+        <li class="place photo">
+          <img src="img/places/hertford-bridge.jpg" alt="Hertford's S-curve bridge, Perquimans County, North Carolina" width="800" height="600" loading="lazy" decoding="async">
+          <div><small>Perquimans County</small><h3>Hertford's S-curve bridge</h3><p>The old steel bridge over the Perquimans River that has carried traffic through Hertford for generations.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:HertfordNC-SBridge.JPG" target="_blank" rel="noopener noreferrer">Tyler Newman</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div>
+        </li>
+      </ul>
+      <p class="fine">Photos are used under their Creative Commons or public-domain licenses, cropped and resized for this page. Select a name for the original on Wikimedia Commons. Know a place that should be here? <a href="#post">Pin it to the board</a>.</p>
+    </div>
+  </section>
+
+  <section id="wire"></section>
+
   <section class="board-sec" id="board" aria-labelledby="boardHeading">
     <div class="wrap">
       <div class="board-top">
         <div>
           <h2 id="boardHeading">The board</h2>
-          <p>Pinned by neighbors and reviewed before they appear. Pick a tab, or add your own post.</p>
+          <p>Pinned by neighbors. Posts that pass our automatic checks go live right away. Pick a tab, filter by county, or add your own post.</p>
         </div>
         <div class="board-tools">
           <input type="search" id="boardSearch" placeholder="Search the board" aria-label="Search the board" maxlength="60" autocomplete="off">
@@ -447,7 +491,7 @@ details.cm summary { cursor: pointer; font: 500 11.5px var(--f-mono); letter-spa
         </div>
       </div>
 
-      <details class="formbox">
+      <details class="formbox" id="post">
         <summary>Post to the board</summary>
         <form id="postForm">
           <select id="county" required aria-label="County or area"></select>
@@ -468,7 +512,87 @@ details.cm summary { cursor: pointer; font: 500 11.5px var(--f-mono); letter-spa
 
       <div class="tabs" id="tabs" role="group" aria-label="Filter by category"></div>
       <div class="board" id="list"><div class="empty">Loading...</div></div>
-      <p class="fine">New posts and comments are reviewed before they appear. Local resource info was compiled in October 2026 from public sources. Phone numbers, hours and dates can change, so call ahead or check the link.</p>
+      <p class="fine">Posts that pass the automatic checks go live right away, and anything that doesn't waits for a person to review it. Comments are reviewed before they appear. Local resource info was compiled in October 2026 from public sources. Phone numbers, hours and dates can change, so call ahead or check the link.</p>
+    </div>
+  </section>
+
+  <section class="reach" id="counties" aria-labelledby="reachHeading">
+    <div class="wrap">
+      <h2 id="reachHeading">Counties and towns on the board</h2>
+      <div class="prose">
+        <p>IBX Connect covers North Carolina's Inner Banks: the counties around the Albemarle Sound and the rivers that feed it. Most of what's pinned today is in <strong>Edenton and Chowan County</strong>, and the board grows as neighbors in Perquimans, Pasquotank, Bertie, Gates and the counties around them add what they know.</p>
+      </div>
+      <ul class="counties">
+        <li><b>Chowan County</b><span>Edenton</span></li>
+        <li><b>Perquimans County</b><span>Hertford</span></li>
+        <li><b>Pasquotank County</b><span>Elizabeth City</span></li>
+        <li><b>Bertie County</b><span>Windsor</span></li>
+        <li><b>Gates County</b><span>Gatesville</span></li>
+        <li><b>Camden County</b><span>Camden</span></li>
+        <li><b>Hertford County</b><span>Winton</span></li>
+        <li><b>Martin County</b><span>Williamston</span></li>
+        <li><b>Washington County</b><span>Plymouth</span></li>
+        <li><b>Tyrrell County</b><span>Columbia</span></li>
+        <li><b>Beaufort County</b><span>Washington, NC</span></li>
+        <li><b>Pitt County</b><span>Greenville (western edge)</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band sand" aria-labelledby="whatHeading">
+    <div class="wrap">
+      <h2 id="whatHeading">What you'll find on IBX Connect</h2>
+      <div class="cols">
+        <article><h3>Events in Edenton</h3><p>The Edenton Farmers Market, market festivals and a running community calendar for Edenton and Chowan County.</p></article>
+        <article><h3>Jobs and youth programs</h3><p>NCWorks hiring events, GED and career programs for ages 16-24, and 4-H youth programs through NC Cooperative Extension.</p></article>
+        <article><h3>Local help</h3><p>The Edenton-Chowan Food Pantry, county Social Services, the health department, emergency aid and NC 2-1-1, with phone numbers and addresses.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="resources" aria-labelledby="resHeading">
+    <div class="wrap">
+      <h2 id="resHeading">Local resources: Edenton and Chowan County, NC</h2>
+      <p class="lede">A plain list of the curated resources on the board, with contact details. Call ahead to confirm hours and dates.</p>
+      <h3 class="eyebrow" style="margin-top:26px">Help and resources</h3>
+      <div class="cols">
+        <article><h3>Edenton-Chowan Food Pantry</h3><p>Food assistance for low-income families in Chowan County.<br>1370 N. Broad St., Edenton</p><p class="meta">(252) 482-2504</p><a class="more" href="https://www.edenton-chowanpantry.org/" target="_blank" rel="noopener noreferrer">More about Edenton-Chowan Food Pantry<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>Edenton Emergency Aid Program</h3><p>Emergency help with shelter, food, clothing, and money for utilities, medicine and rent.</p><p class="meta">See the Community Resource Directory</p><a class="more" href="https://www.townofedenton.com/media/2851" target="_blank" rel="noopener noreferrer">More about Edenton Emergency Aid Program<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>Chowan County Social Services (DSS)</h3><p>Food and nutrition benefits and transportation help.<br>100 W. Freemason Circle, Mon-Fri 8am-5pm</p><p class="meta">Apply and details online</p><a class="more" href="https://www.chowancounty-nc.gov/index.asp?SEC=30DE37A2-4D75-4A23-83E4-476A5A715C92&amp;DE=EBFB2D1E-DBCF-4708-9128-7EEF6BD42A6D" target="_blank" rel="noopener noreferrer">More about Chowan County Social Services (DSS)<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>Albemarle Area United Way</h3><p>Community care, education, financial stability, and health and wellness services.</p><p class="meta">(252) 333-1510</p><a class="more" href="https://www.aaunitedway.org/" target="_blank" rel="noopener noreferrer">More about Albemarle Area United Way<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>Edenton and Chowan County Community Resource Directory</h3><p>The Town of Edenton's full directory of local services (Third Edition).</p><p class="meta">Town of Edenton</p><a class="more" href="https://www.townofedenton.com/media/2851" target="_blank" rel="noopener noreferrer">More info<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>Chowan County Health Department</h3><p>Public health services for Chowan County, run by Albemarle Regional Health Services.<br>202 W. Hicks St., Edenton. Call to confirm services and hours.</p><p class="meta">(252) 482-6003</p><a class="more" href="https://www.publichealth.nc.gov/contact/LHD" target="_blank" rel="noopener noreferrer">More about Chowan County Health Department<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>Edenton Town Hall</h3><p>Town of Edenton offices, council information and staff directory.<br>400 S. Broad St., Edenton (side entrance on W. King St.)</p><p class="meta">townofedentonnc.gov</p><a class="more" href="https://www.townofedentonnc.gov/town-hall" target="_blank" rel="noopener noreferrer">More about Edenton Town Hall<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>Chowan County Government</h3><p>Official county government website.</p><p class="meta">chowancounty-nc.gov</p><a class="more" href="https://www.chowancounty-nc.gov/" target="_blank" rel="noopener noreferrer">More about Chowan County Government<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>NC 211</h3><p>Free, confidential help finding food, housing, health care and other local services. Dial 2-1-1.</p><p class="meta">2-1-1</p><a class="more" href="https://nc211.org/" target="_blank" rel="noopener noreferrer">More about NC 211<span class="vh"> (opens in a new tab)</span></a></article>
+      </div>
+      <h3 class="eyebrow" style="margin-top:26px">Events</h3>
+      <div class="cols">
+        <article><h3>Edenton Farmers Market</h3><p>Saturdays 9am-1pm (April-December). Wednesdays 3-5:30pm (mid-May to September). Local produce, meat, eggs, honey, baked goods, arts and crafts.</p><p class="meta">Downtown Edenton</p><a class="more" href="https://www.edentonfarmersmarket.org/" target="_blank" rel="noopener noreferrer">More about Edenton Farmers Market<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>Market Festivals</h3><p>Fall Community Appreciation Festival: Oct 17<br>Thanksgiving Market: Nov 25, 12-3pm<br>Christmas Festival: Dec 12<br>Christmas Market: Dec 23, 12-3pm</p><p class="meta">Edenton Farmers Market</p><a class="more" href="https://www.edentonfarmersmarket.org/" target="_blank" rel="noopener noreferrer">More about Market Festivals<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>More local events</h3><p>A running community calendar for Edenton.</p><p class="meta">Edenton This Week</p><a class="more" href="https://edentonthisweek.com/community-events" target="_blank" rel="noopener noreferrer">More about More local events<span class="vh"> (opens in a new tab)</span></a></article>
+      </div>
+      <h3 class="eyebrow" style="margin-top:26px">Jobs and work</h3>
+      <div class="cols">
+        <article><h3>NCWorks Career Center (Chowan)</h3><p>Hiring events, job referrals, and work-search workshops for youth and adults.</p><p class="meta">NCWorks</p><a class="more" href="https://nccareers.org/ncworks-nextgen-program" target="_blank" rel="noopener noreferrer">More about NCWorks Career Center (Chowan)<span class="vh"> (opens in a new tab)</span></a></article>
+      </div>
+      <h3 class="eyebrow" style="margin-top:26px">Kids and youth</h3>
+      <div class="cols">
+        <article><h3>NCWorks NextGen (ages 16-24)</h3><p>Job and career coaching for young people. Available in Chowan, Perquimans, Gates, Tyrrell and nearby counties.</p><p class="meta">NCWorks</p><a class="more" href="https://nccareers.org/ncworks-nextgen-program" target="_blank" rel="noopener noreferrer">More about NCWorks NextGen (ages 16-24)<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>College of the Albemarle (ages 16-24)</h3><p>GED program, job certification program and career readiness workshops.</p><p class="meta">College of the Albemarle</p><a class="more" href="https://www.albemarle.edu/programs-classes/noncredit/courses/high-school-equivalency/" target="_blank" rel="noopener noreferrer">More info<span class="vh"> (opens in a new tab)</span></a></article>
+        <article><h3>4-H Youth Programs</h3><p>Youth programming through NC Cooperative Extension.</p><p class="meta">NC Cooperative Extension</p><a class="more" href="https://chowan.ces.ncsu.edu/" target="_blank" rel="noopener noreferrer">More about 4-H Youth Programs<span class="vh"> (opens in a new tab)</span></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band sand" aria-labelledby="faqHeading">
+    <div class="wrap">
+      <h2 id="faqHeading">Questions neighbors ask</h2>
+      <div class="faq">
+        <details><summary>Who runs IBX Connect?</summary><p>Inner Banks Exchange is a small local project for North Carolina's Inner Banks. It is run by locals, for locals. There are no accounts, no ads and no tracking tools. See the <a href="about.html">About page</a> for contact details.</p></details>
+        <details><summary>How do I post an event or a request?</summary><p>Open "Post to the board," pick your county, type and details, and add a phone number or email. Posts that pass the automatic checks go live right away. Web links aren't allowed in posts.</p></details>
+        <details><summary>What if I need help right now?</summary><p>Dial 2-1-1 for free, confidential help finding food, housing, health care and other local services, or use the local resources above.</p></details>
+      </div>
     </div>
   </section>
 </main>
@@ -476,22 +600,17 @@ details.cm summary { cursor: pointer; font: 500 11.5px var(--f-mono); letter-spa
 <footer id="network">
   <div class="wrap foot">
     <div>
-      <a class="brand" href="#top" aria-label="Back to top"><svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-hidden="true">
-        <path d="M8 4h32a4 4 0 0 1 4 4v32a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="var(--ink)"/>
-        <circle cx="38" cy="10" r="2.6" fill="var(--paper)"/>
-        <path d="M4 30c4-3 8-3 12 0s8 3 12 0 8-3 12 0 4 1 4 1v9a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="var(--marker)"/>
-        <path d="M11 11h4v13h-4zM18.5 11H22l3 5.2 3-5.2h3.5l-4.7 7 4.9 6.5h-3.7L25 19.1 21.5 24.5H18l4.9-6.5z" fill="var(--paper)"/>
-      </svg><span class="brand-word">Inner Banks <small>Exchange &middot; North Carolina</small></span></a>
-      <p>A shop, a community board and a help-wanted list for North Carolina's Inner Banks.</p>
+      <a class="brand" href="#top" aria-label="Back to top"><svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-hidden="true"><path d="M8 4h32a4 4 0 0 1 4 4v32a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#f7f3e8"/><circle cx="38" cy="10" r="2.6" fill="#10222a"/><path d="M4 30c4-3 8-3 12 0s8 3 12 0 8-3 12 0 4 1 4 1v9a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#ff6a3d"/><path d="M11 11h4v13h-4zM18.5 11H22l3 5.2 3-5.2h3.5l-4.7 7 4.9 6.5h-3.7L25 19.1 21.5 24.5H18l4.9-6.5z" fill="#10222a"/></svg><span class="brand-word">Inner Banks <small>Exchange &middot; North Carolina</small></span></a>
+      <p>A community board, a help-wanted list and a shop for North Carolina's Inner Banks. Run by locals, for locals.</p>
     </div>
     <div>
       <h4>Explore</h4>
       <ul>
         <li><a href="https://ibxshop.web.app/">IBX Shop</a></li>
-        <li><a href="https://ibxconnect.web.app/">Community Board</a></li>
-        <li><a href="https://ibxconnect.web.app/?tab=resources">Local resources</a></li>
+        <li><a href="/">Community Board</a></li>
+        <li><a href="/?tab=resources">Local resources</a></li>
         <li><a href="https://ibxhelp.web.app/">Help Wanted &amp; Services</a></li>
-        <li><a href="https://ibxconnect.web.app/about.html">About &amp; contact</a></li>
+        <li><a href="about.html">About &amp; contact</a></li>
       </ul>
     </div>
     <div>
@@ -504,11 +623,13 @@ details.cm summary { cursor: pointer; font: 500 11.5px var(--f-mono); letter-spa
     </div>
   </div>
   <div class="wrap legal">
-    <span>&copy; 2026 Inner Banks Exchange. Direct local inventory network.</span>
+    <span>&copy; 2026 Inner Banks Exchange. Edenton, North Carolina.</span>
     <span>Powered by Firebase &amp; Stripe</span>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
 <script>
 const firebaseConfig = {
     projectId: "thruket-site1",
@@ -805,29 +926,22 @@ const firebaseConfig = {
     let tickSig = '', noteSig = '', noteTimer = null, noteIdx = 0;
 
     function buildTicker() {
-      const live = posts.filter(p => ALLOWED.has(p.category)).slice(0, 6);
-      const fixed = STATIC.filter(s => s.category === 'events' && ALLOWED.has(s.category)).slice(0, 3);
+      const live = posts.filter(p => ALLOWED.has(p.category)).slice(0, 3);
+      const fixed = STATIC.filter(s => s.category === 'events' && ALLOWED.has(s.category)).slice(0, 4 - live.length);
       const items = [...live, ...fixed].map(p => ({ tag: LABELS[p.category] || p.category, text: p.title }));
       const sig = JSON.stringify(items);
       if (sig === tickSig) return;
       tickSig = sig;
-      const track = $id('tickTrack');
-      track.textContent = '';
-      if (!items.length) { track.style.animation = 'none'; track.textContent = 'Nothing new on the board yet.'; return; }
-      track.style.animation = '';
-      const group = () => {
-        const g = document.createElement('span'); g.className = 'tick-group';
-        items.forEach(it => {
-          const a = document.createElement('a'); a.href = '#board'; a.className = 'ti';
-          const b = document.createElement('b'); b.textContent = it.tag;
-          a.append(b, document.createTextNode(it.text));
-          g.appendChild(a);
-        });
-        return g;
-      };
-      track.append(group(), group());
-      const chars = items.reduce((n, it) => n + it.tag.length + it.text.length + 2, 0);
-      track.style.setProperty('--dur', Math.max(25, chars * 0.22) + 's');
+      const list = $id('tickTrack');
+      list.textContent = '';
+      if (!items.length) { const li = document.createElement('li'); li.className = 'val'; li.textContent = 'Nothing new on the board yet.'; list.appendChild(li); return; }
+      items.forEach(it => {
+        const li = document.createElement('li');
+        const a = document.createElement('a'); a.href = '#board';
+        const b = document.createElement('b'); b.textContent = it.tag;
+        a.append(b, document.createTextNode(it.text));
+        li.appendChild(a); list.appendChild(li);
+      });
     }
 
     function buildNotes() {
@@ -948,6 +1062,17 @@ const firebaseConfig = {
     if (bs) bs.value = boardQuery;
     current = 'all'; renderTabs(); render();
   })();
+  /* open the post form when someone follows a #post link */
+  (function () { var f = document.getElementById('post'); function chk() { if (f && location.hash === '#post') f.open = true; } chk(); window.addEventListener('hashchange', chk); })();
+  /* open the post form when someone follows a #post link */
+  (function () { var f = document.getElementById('post'); function chk() { if (f && location.hash === '#post') f.open = true; } chk(); window.addEventListener('hashchange', chk); })();
+  /* open the post form when someone follows a #post link */
+  (function () { var f = document.getElementById('post'); function chk() { if (f && location.hash === '#post') f.open = true; } chk(); window.addEventListener('hashchange', chk); })();
+  /* open the post form when someone follows a #post link */
+  (function () { var f = document.getElementById('post'); function chk() { if (f && location.hash === '#post') f.open = true; } chk(); window.addEventListener('hashchange', chk); })();
+  /* open the post form when someone follows a #post link */
+  (function () { var f = document.getElementById('post'); function chk() { if (f && location.hash === '#post') f.open = true; } chk(); window.addEventListener('hashchange', chk); })();
 </script>
+<script src="wire/wire.js" defer></script>
 </body>
 </html>

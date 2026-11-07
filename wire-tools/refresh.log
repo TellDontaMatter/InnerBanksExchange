@@ -1,0 +1,20 @@
+﻿2026-11-04T01:17:19 start
+2026-11-04T01:17:21 ingest: sources ok 26/26; kept 192, shown by default 28 | by category: {"government":12,"youth":12,"resources":3,"hidden":164,"jobs":1} | dropped: {"place":1007,"obituary":19,"old":28,"duplicate":23} | 
+2026-11-04T01:17:21 sanity ok: sources 26/26, shown 28, alerts 0
+2026-11-04T01:17:27 deployed hosting:connect
+2026-11-04T01:17:43 start
+2026-11-04T01:17:44 ingest: sources ok 26/26; kept 192, shown by default 28 | by category: {"government":12,"youth":12,"resources":3,"hidden":164,"jobs":1} | dropped: {"place":1007,"obituary":19,"old":28,"duplicate":23} | 
+2026-11-04T01:17:44 sanity ok: sources 26/26, shown 28, alerts 0
+2026-11-04T01:17:48 deployed hosting:connect
+2026-11-04T05:30:00 start
+2026-11-04T05:30:03 ingest: sources ok 26/26; kept 185, shown by default 23 | by category: {"government":7,"youth":12,"resources":3,"hidden":162,"jobs":1} | dropped: {"place":1019,"obituary":49,"old":27,"duplicate":21} | 
+2026-11-04T05:30:03 sanity ok: sources 26/26, shown 23, alerts 0
+2026-11-04T05:30:08 deployed hosting:connect
+2026-11-05T05:51:15 start
+2026-11-05T05:51:17 ingest: sources ok 26/26; kept 126, shown by default 15 | by category: {"youth":3,"government":9,"resources":2,"hidden":111,"jobs":1} | dropped: {"place":902,"obituary":8,"old":33,"duplicate":7} | 
+2026-11-05T05:51:17 sanity ok: sources 26/26, shown 15, alerts 0
+2026-11-05T05:51:25 deployed hosting:connect
+2026-11-06T05:30:02 start
+2026-11-06T05:30:05 ingest: sources ok 26/26; kept 133, shown by default 15 | by category: {"youth":4,"government":8,"resources":2,"hidden":118,"jobs":1} | dropped: {"place":900,"obituary":12,"old":32,"duplicate":3} | 
+2026-11-06T05:30:05 sanity ok: sources 26/26, shown 15, alerts 0
+2026-11-06T05:30:11 deployed hosting:connect

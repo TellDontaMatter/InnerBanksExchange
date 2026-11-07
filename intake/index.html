@@ -235,6 +235,15 @@
           <a id="flagReportsBox" href="#ws-new" data-pane="reports"><b id="flagReports">-</b><span>Reports</span></a>
         </div>
       </section>
+      <section class="flag">
+        <div class="flaghead"><span class="dot" id="flagWireDot"></span><b>IBX News Wire</b><a href="https://ibxconnect.web.app/#wire" target="_blank" rel="noopener">Open wire &rarr;</a></div>
+        <div class="flagstats">
+          <a id="wireAlertsBox" href="https://ibxconnect.web.app/#wire" target="_blank" rel="noopener"><b id="wireAlerts">-</b><span>Active alerts</span></a>
+          <a href="https://ibxconnect.web.app/#wire" target="_blank" rel="noopener"><b id="wireShown">-</b><span>Headlines shown</span></a>
+          <a href="https://ibxconnect.web.app/wire/status.json" target="_blank" rel="noopener"><b id="wireSources">-</b><span>Sources OK</span></a>
+        </div>
+        <p id="wireInfo" style="font-size:12px;color:var(--muted);margin-top:10px">Checking the wire...</p>
+      </section>
     </div>
     <p id="flagChecked" style="color:var(--muted);font-size:12px;margin:-4px 0 4px">Checking your flagship sites...</p>
     <p id="flagAuto" style="color:var(--muted);font-size:12px;margin:0 0 16px"></p>
@@ -436,7 +445,8 @@
       const h1 = document.querySelector('header h1'); if (h1) h1.textContent = user ? 'Workspace' : 'Log New Inventory';
       if (user) {
         loadItems(); loadPosts(); loadSettings(); loadSpotlights(); loadComments(); loadLive(); loadReports(); loadSummary();
-        checkFlagships(); loadProjectsRemote();
+        checkFlagships(); loadProjectsRemote(); loadWire();
+        if (!window.wireTimer) window.wireTimer = setInterval(() => { if (auth.currentUser) loadWire(); }, 600000);
         if (!window.summaryTimer) window.summaryTimer = setInterval(() => { if (auth.currentUser) { loadSummary(); checkFlagships(); } }, 20000);
       }
     });
@@ -781,7 +791,15 @@
       { name: 'Suffsa', note: 'Learning app', url: 'https://suffsa.netlify.app/' },
       { name: 'Route | Philc', note: 'PCS move planner', url: 'https://movebyphilc.netlify.app/' },
       { name: 'S.E.E. Engine', note: 'Decision evaluation', url: 'https://seeyouryou.web.app/' },
-      { name: 'City Pay', note: 'Unit-price lookup (Grok bot)', url: 'https://city-pay.pages.dev/' }
+      { name: 'City Pay', note: 'Unit-price lookup (Grok bot)', url: 'https://city-pay.pages.dev/' },
+      { name: 'Know Ya Bloc', note: 'Evidence First release kit site', url: 'https://fabulous-bubblegum-7c40f2.netlify.app/' },
+      { name: 'Know Ya Bloc (Instagram)', note: 'Public newsroom', url: 'https://www.instagram.com/knowyabloc' },
+      { name: 'Street Level', note: 'Street-level tech analysis (Instagram)', url: 'https://www.instagram.com/philc_tellsit' },
+      { name: 'Evidence 1st', note: 'Evidence First site (same as Know Ya Bloc)', url: 'https://fabulous-bubblegum-7c40f2.netlify.app/' },
+      { name: 'Don\'t Matter Gumroad store', note: 'Records kits, City Pay export, license pack', url: 'https://dontamatterz.gumroad.com/' },
+      { name: 'Silent Systems: The Loom Ep3', note: 'YouTube, live Nov 3', url: 'https://youtu.be/SkuNu_feXZ8' },
+      { name: 'Daybreak Drift (1-hour DnB)', note: 'YouTube; 20-track album on streaming Nov 20', url: 'https://youtu.be/2z0QDp3hmQg' },
+      { name: 'Phil-C on Spotify', note: 'Artist page, claimed Nov 6', url: 'https://open.spotify.com/artist/3xIsx0liklj56EBkRnDSDK' }
     ];
     let projects = DEFAULT_PROJECTS.slice();
     try { const s = JSON.parse(localStorage.getItem('ibxProjects') || 'null'); if (Array.isArray(s)) projects = s; } catch (e) {}
@@ -808,6 +826,25 @@
           await pushProjects(); // first run: publish this browser's list
         }
       } catch (e) { setSync('Saved on this device only (cloud sync is not enabled in Firebase yet)', false); }
+    }
+    // News wire health: reads the public status file the wire tool writes next to the Connect page.
+    function loadWire() {
+      const dot = document.getElementById('flagWireDot'), info = document.getElementById('wireInfo');
+      if (!dot || !info) return;
+      fetch('https://ibxconnect.web.app/wire/status.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(s => {
+        const ageH = (Date.now() - Date.parse(s.generated)) / 36e5, stale = !(ageH < 36);
+        document.getElementById('wireAlerts').textContent = s.alerts_now;
+        document.getElementById('wireShown').textContent = s.stories_shown_by_default;
+        document.getElementById('wireSources').textContent = s.sources_ok + '/' + s.sources_total;
+        document.getElementById('wireAlertsBox').classList.toggle('hot', s.alerts_now > 0);
+        dot.classList.toggle('up', !stale && s.sources_ok > 0); dot.classList.toggle('down', stale || s.sources_ok === 0);
+        const hidden = (s.counts && s.counts.hidden) || 0, parts = ['Updated ' + new Date(s.generated).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })];
+        parts.push(hidden + ' headlines held back as noise (sports, crime, other)');
+        if (s.failed && s.failed.length) parts.push('Not answering: ' + s.failed.map(f => f.name).join(', '));
+        if (stale) parts.push('STALE: run the wire update (node wire-tools/ingest.mjs, then deploy connect)');
+        info.textContent = parts.join('. ') + '.';
+        info.style.color = stale ? '#ef4444' : 'var(--muted)';
+      }).catch(() => { dot.classList.add('down'); dot.classList.remove('up'); info.textContent = 'The wire status file did not load (not published yet, or offline).'; });
     }
     const FLAGSHIPS = [['flagShopDot', 'https://ibxshop.web.app/'], ['flagConnectDot', 'https://ibxconnect.web.app/']];
     function checkFlagships() {

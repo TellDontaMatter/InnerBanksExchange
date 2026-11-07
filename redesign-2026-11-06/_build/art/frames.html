@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#222;color:#fff;font:14px sans-serif}canvas{display:block;margin:4px}#g{display:flex;flex-wrap:wrap;width:1500px}</style>
+<video id="v" src="rec.mp4" muted preload="auto" style="display:none"></video><div id="g"></div>
+<script>
+const v=document.getElementById('v'),g=document.getElementById('g');
+v.addEventListener('loadedmetadata',async()=>{
+  const d=v.duration,N=8;document.title='dur '+d+' '+v.videoWidth+'x'+v.videoHeight;
+  const w=730,h=Math.round(730*v.videoHeight/v.videoWidth);
+  for(let i=0;i<N;i++){
+    v.currentTime=Math.min(d-0.05,(d*(i+.5))/N);
+    await new Promise(r=>v.addEventListener('seeked',r,{once:true}));
+    const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(v,0,0,w,h);
+    const lab=document.createElement('div');lab.textContent='t='+v.currentTime.toFixed(1)+'s';lab.style.cssText='position:absolute;color:#ff0;background:#000a;padding:2px 6px;margin:8px';
+    const wrap=document.createElement('div');wrap.style.position='relative';wrap.append(c,lab);g.append(wrap);
+  }
+  document.body.dataset.done=1;
+});
+</script>

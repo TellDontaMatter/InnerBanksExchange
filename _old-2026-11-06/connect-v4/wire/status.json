@@ -1,0 +1,316 @@
+{
+ "generated": "2026-11-06T10:30:05.342Z",
+ "sources_total": 26,
+ "sources_ok": 26,
+ "stories_total": 133,
+ "stories_shown_by_default": 15,
+ "alerts_now": 0,
+ "counts": {
+  "youth": 4,
+  "government": 8,
+  "resources": 2,
+  "hidden": 118,
+  "jobs": 1
+ },
+ "dropped": {
+  "place": 900,
+  "obituary": 12,
+  "old": 32,
+  "duplicate": 3
+ },
+ "top": [
+  {
+   "title": "Better Skills. Better Jobs.",
+   "source": "College of the Albemarle",
+   "category": "youth",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbFlqel9MVUoycS1Zc2JTUTVCQW9HZFBJdjBpM3VoMGhIX0c0b2J5emFSQ0t6NFBDSzRMeVRDTVdNOU0zZnVjakVFVEhaUDY3NHlkZ1R1ODdRQ2pKdDZMUDloN2lkV3paTGRwOG1Ea0R4SmZIa0hPZWJ3bTVFVGJNdm1rQXdVQ2tuTGNSeDlsTExQRzRNNS1fNjJueUw0VTRnNnNYclVNUHRhNmFpazBLSDlMdXZBV1B6Q3NoeTd2bFRlWDJkSndv?oc=5"
+  },
+  {
+   "title": "Beaufort County Board of Education seeks bids for John C. Tayloe Elementary property",
+   "source": "WCTI",
+   "category": "youth",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGFQOEtPaU9SbVRwVHkyMlpPNFFMTFlic0xRc2pGS3luME1uQzNZZkxRckhTZk9jamVLSkdqWjUyQUNhR1pEZU5qWFc0ZXFBS0NMbURLM0JkSXpscVFnU0ZndHgxODZzQ0tkYnlrcDhnQ3lYM2lvZ0VkSDBvc3lwd3RuWll5azdhYXhXMzg3UU54RDFsM3oyVEhXbGtSUmRCd0NZUDQ1b19LVlJnaGJqQmJ6bw?oc=5"
+  },
+  {
+   "title": "Martin County reelects sheriff, commissioners",
+   "source": "reflector.com",
+   "category": "government",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVHF3ck9MZVhvV0pXSF9RUVk2aU9ZTVRIM0ZRTGFMYnkybHpOUG5VZzIwUDBlUEVPWjI2X1E0WjhLRjQxRVBWYjJJbjExc0FGbjg3TzRMUEJDTjJlOGVLVl93dWJDMVRBVjE5UjhwRkFiUzZGYlRKZDczNTM4M2MxM3pwRHBGalptd0JSaWdvc1FVYVdtMHN5Wnhobk9lSGFLeWdPRk1ab0lXeEpUekUzckREMU5xemVwd1lfZjVLd1d4cDRTVWxBMmY0Tjk4ZDJWN2JOVFA2bjE5dw?oc=5"
+  },
+  {
+   "title": "Bertie County Election Results - Roanoke-Chowan News-Herald",
+   "source": "Roanoke-Chowan News-Herald",
+   "category": "government",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2Q1Umg2VEFHSUdjSk0tSzlZWmJ3ZjZhTkVkRTRwRS1TYmgzdFd2QWtObngzbUthcHVhck5NeC1OcVFnVWRiTW1CN3BoM3NTX1ExbXRhZUs0TmJzRzNIcEJESm4tQmNfWjRWTmpyc3pEZnUyM1dGN0lnaW9QTDFhSVU0TE9rbmRYS1BJVnZR?oc=5"
+  },
+  {
+   "title": "Hertford County Election Results - Roanoke-Chowan News-Herald",
+   "source": "Roanoke-Chowan News-Herald",
+   "category": "government",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmMzOEF3ZG1KZHVROVpfM3pGdGpnNFpZYTRWT19EVDRuYmU1Q3lCUFRYN3haZXJKOTFyeHJwcUNrX05xVDdqaHpzOUdKNjhweTdFekIzUkZXSWVtUVN1c0M2NGhQSy04Sk9wN2YyN0dWODlZZlQwTDBkNGwtbUVBVnZmSVhaSm1TUVotbjM1WFo?oc=5"
+  }
+ ],
+ "failed": [],
+ "sources": [
+  {
+   "id": "chowan-gov",
+   "name": "Chowan County government",
+   "tier": "gov",
+   "method": "search",
+   "ok": true,
+   "fetched": 2,
+   "kept": 2,
+   "error": null
+  },
+  {
+   "id": "coa",
+   "name": "College of the Albemarle",
+   "tier": "gov",
+   "method": "search",
+   "ok": true,
+   "fetched": 31,
+   "kept": 2,
+   "error": null
+  },
+  {
+   "id": "nws-nc",
+   "name": "National Weather Service (NC alerts)",
+   "tier": "gov",
+   "method": "feed",
+   "ok": true,
+   "fetched": 2,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "edenton-gov",
+   "name": "Town of Edenton",
+   "tier": "gov",
+   "method": "search",
+   "ok": true,
+   "fetched": 1,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "unitedway",
+   "name": "Albemarle Area United Way",
+   "tier": "grassroots",
+   "method": "search",
+   "ok": true,
+   "fetched": 2,
+   "kept": 2,
+   "error": null
+  },
+  {
+   "id": "edentonthisweek",
+   "name": "Edenton This Week",
+   "tier": "grassroots",
+   "method": "search",
+   "ok": true,
+   "fetched": 3,
+   "kept": 1,
+   "error": null
+  },
+  {
+   "id": "coastalreview",
+   "name": "Coastal Review",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 45,
+   "kept": 1,
+   "error": null
+  },
+  {
+   "id": "sw-albemarle",
+   "name": "Search: Albemarle region",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 9,
+   "kept": 2,
+   "error": null
+  },
+  {
+   "id": "sw-beaufort",
+   "name": "Search: Beaufort County and Washington",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 15,
+   "kept": 8,
+   "error": null
+  },
+  {
+   "id": "sw-bertie",
+   "name": "Search: Bertie County",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 32,
+   "kept": 21,
+   "error": null
+  },
+  {
+   "id": "sw-chowan",
+   "name": "Search: Edenton and Chowan County",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 24,
+   "kept": 14,
+   "error": null
+  },
+  {
+   "id": "sw-hertford",
+   "name": "Search: Hertford County",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 41,
+   "kept": 23,
+   "error": null
+  },
+  {
+   "id": "sw-martin",
+   "name": "Search: Martin County",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 25,
+   "kept": 20,
+   "error": null
+  },
+  {
+   "id": "sw-pasq",
+   "name": "Search: Pasquotank and Camden",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 35,
+   "kept": 20,
+   "error": null
+  },
+  {
+   "id": "sw-perq",
+   "name": "Search: Perquimans and Gates",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 12,
+   "kept": 12,
+   "error": null
+  },
+  {
+   "id": "sw-gateway",
+   "name": "Search: Suffolk edge",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 6,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "sw-tyrrell",
+   "name": "Search: Tyrrell and Washington County",
+   "tier": "independent",
+   "method": "search",
+   "ok": true,
+   "fetched": 9,
+   "kept": 2,
+   "error": null
+  },
+  {
+   "id": "sw-wdn",
+   "name": "Search: Washington Daily News",
+   "tier": "local-print",
+   "method": "search",
+   "ok": true,
+   "fetched": 10,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "dailyadvance",
+   "name": "The Daily Advance (Elizabeth City)",
+   "tier": "local-print",
+   "method": "search",
+   "ok": true,
+   "fetched": 100,
+   "kept": 4,
+   "error": null
+  },
+  {
+   "id": "reflector",
+   "name": "The Daily Reflector (Greenville)",
+   "tier": "local-print",
+   "method": "search",
+   "ok": true,
+   "fetched": 100,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "wavy",
+   "name": "WAVY (Hampton Roads)",
+   "tier": "local-tv",
+   "method": "search",
+   "ok": true,
+   "fetched": 100,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "witn",
+   "name": "WITN (Washington, NC)",
+   "tier": "local-tv",
+   "method": "search",
+   "ok": true,
+   "fetched": 100,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "wnct",
+   "name": "WNCT (Greenville, NC)",
+   "tier": "local-tv",
+   "method": "search",
+   "ok": true,
+   "fetched": 100,
+   "kept": 2,
+   "error": null
+  },
+  {
+   "id": "ncnewsline",
+   "name": "NC Newsline",
+   "tier": "state-newsroom",
+   "method": "search",
+   "ok": true,
+   "fetched": 76,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "wunc",
+   "name": "WUNC",
+   "tier": "state-newsroom",
+   "method": "search",
+   "ok": true,
+   "fetched": 100,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "id": "ap",
+   "name": "Associated Press",
+   "tier": "wire",
+   "method": "search",
+   "ok": true,
+   "fetched": 100,
+   "kept": 0,
+   "error": null
+  }
+ ]
+}

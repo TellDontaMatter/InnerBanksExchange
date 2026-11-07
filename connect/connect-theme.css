@@ -1,0 +1,187 @@
+/* IBX Connect — "Still water" theme (loads after ibx.css, Connect only).
+   Calm, not loud: misty river blues, warm cream, one soft sunrise glow. Quiet sentence-case type, hairline borders,
+   soft shadows, slow motion. Fishing, boating, early mornings on the Chowan.
+   Measured contrast (WCAG): ink/paper 11.4, ink-2/paper 6.3, link/mist 5.6, white/blue 6.8, ink/pale 9.3, pale text/navy 12.3. */
+:root {
+  --paper: #aeb1cf;      /* twilight lavender: the page background */
+  --paper-2: #b9bcd6;    /* lighter lavender */
+  --card: #efedf3;
+  --ink: #141f3d;        /* deep river blue (text) */
+  --ink-2: #2d3a5c;
+  --line: rgba(20, 31, 61, .24);
+  --link: #1f3a78;
+  --green: #26437a;      /* primary fill: river blue, white text 6.8:1 */
+  --mint: #d4d6e8;       /* pale water: badges, highlights */
+  --sand: #dcd0df;
+  --lift: #f3f1f6;
+  --sea: #2a3f6e;
+  --cta: #26437a;
+  --cta-ink: #ffffff;
+  --good: #1b5a8c;
+  --shadow: 0 10px 30px rgba(18, 52, 76, .10);
+  --soft: 0 4px 18px rgba(18, 52, 76, .08);
+  --r: 14px;
+}
+body { background: linear-gradient(180deg, #aeb1cf 0%, #b9bcd6 60%, #aeb1cf 100%); }
+.masthead, .network, footer { color: #efedf3; }
+.cols article, .faq details { background: var(--card); }
+
+/* ---- calm type: Instrument Sans, sentence case, lighter weight; Big Shoulders stays for the wordmark only ---- */
+.hero h1, .here-sec h2, .band h2, .board-top h2, .reach h2, .tile h3, .note h3, .cols h3, .place h3,
+.wire-sec h2, .about h2 {
+  font-family: var(--f-body); text-transform: none; font-weight: 600; letter-spacing: -.015em; line-height: 1.12;
+}
+.hero h1 { font-size: clamp(31px, 7.2vw, 54px); max-width: 17ch; }
+.here-sec h2, .band h2, .board-top h2, .reach h2, .wire-sec h2 { font-size: clamp(26px, 5.6vw, 38px); }
+.tile h3, .note h3, .cols h3 { font-size: 21px; }
+.place h3 { font-size: 21px; }
+.eyebrow, .tile .k, .badge, .lrow .lab, .place small, .tresults .rt { font-weight: 500; letter-spacing: .1em; }
+.eyebrow { color: var(--sea); }
+.eyebrow::before { background: #c9cbe3; height: 2px; }
+.hero h1 em { font-style: normal; background: none; color: var(--link); }
+.hero-sub { font-size: 18px; color: var(--ink-2); }
+
+/* ---- surfaces: hairlines and soft shadows instead of heavy outlines ---- */
+.ledger, .tile, .note, .formbox, .place, .cols article, .faq details, .tresults, .empty, .wire-answer, .wire-list {
+  border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--soft);
+}
+.ledger-head { border-bottom: 1px solid var(--line); background: var(--mint); color: var(--ink); border-radius: var(--r) var(--r) 0 0; font-weight: 500; }
+.ledger { box-shadow: var(--shadow); }
+.note { border-top: 1px solid var(--line); }
+.note::before { display: none; }
+.note.spot { box-shadow: inset 0 4px 0 #c9cbe3, var(--soft); }
+.tile .k i { border: 1px solid var(--line); background: var(--mint); }
+.tsearch input, .board-sec select, .board-sec input, .board-sec textarea, .search input, .wire-ask input { border: 1px solid #9db3be; border-radius: 10px; background: var(--lift); }
+.tsearch input { border-radius: 10px 0 0 10px; border-right: 0; }
+.tsearch button { border: 1px solid var(--green); border-radius: 0 10px 10px 0; }
+.share { border-top: 1px dashed var(--line); }
+.share a, .share button { border: 1px solid var(--line); background: transparent; font-weight: 500; }
+.tabs, .filters { border-bottom: 1px solid var(--line); }
+.tabs button, .chip { border: 1px solid #8c92b4; background: var(--lift); font-weight: 500; letter-spacing: .04em; }
+.tabs button:hover, .chip:hover { background: var(--mint); }
+.tabs button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.counties li { border: 1px solid var(--line); border-radius: 10px; background: var(--lift); }
+.counties b { font-family: var(--f-body); text-transform: none; font-weight: 600; font-size: 17px; letter-spacing: 0; }
+
+/* ---- buttons: quiet river blue, no offset shadow ---- */
+.btn { background: var(--cta); color: var(--cta-ink); box-shadow: none; border-radius: 999px; padding: 13px 26px; font-weight: 600; }
+.btn:hover { transform: none; background: #1b3366; box-shadow: var(--soft); }
+.btn.ghost { background: rgba(243, 241, 246, .6); color: var(--ink); box-shadow: inset 0 0 0 1px #8a90b4; }
+.btn.ghost:hover { background: var(--lift); color: var(--ink); }
+.formbox { overflow: hidden; }
+.formbox summary { background: var(--cta); color: #fff; border-radius: 0; font-weight: 600; border-bottom: 0; }
+.formbox[open] summary { border-bottom: 0; }
+.go { border-radius: 999px; }
+.go:hover { background: #1b3366; }
+.trust li { text-transform: none; letter-spacing: 0; font: 500 13.5px/1.2 var(--f-body); background: rgba(243, 241, 246, .6); box-shadow: inset 0 0 0 1px #9aa0c0; color: var(--ink); }
+.trust li.plain { background: transparent; }
+.tick-list b { background: var(--mint); font-weight: 500; }
+
+/* ---- header / footer: deep river, gentle ---- */
+.network { background: #141d38; }
+.network a { color: #d5d8ec; }
+.masthead { background: #1b2748; border-bottom: 0; }
+.nav a.on { border-color: #c9cbe3; }
+.nav a:hover { border-color: #c9cbe3; }
+.brand-word small, .nav a, .foot h4, .legal, .foot .soon { color: #cfd3ea; }
+.nav a:hover, .nav a.on, .network a.here { color: #fff; }
+footer { background: #1b2748; border-top: 0; }
+.foot p, .foot a { color: #eceef8; }
+.network a i { background: #c9cbe3; }
+
+/* ---- hero: early morning on the water ---- */
+.hero { position: relative; overflow: hidden; background: linear-gradient(180deg, #a9acca 0%, #b4a9c6 42%, #cdb0c4 72%, #dcb4b4 100%); border-bottom: 0; }
+.hero .wrap { position: relative; z-index: 1; padding-bottom: 200px; padding-top: 36px; }
+.scene { position: absolute; left: 0; right: 0; bottom: 0; height: 200px; z-index: 0; pointer-events: none; }
+.scene svg { display: block; width: 100%; height: 100%; }
+@media (min-width: 980px) { .hero .wrap { padding-bottom: 260px; padding-top: 56px; } .scene { height: 270px; } }
+.ledger.live { background: rgba(239, 237, 243, .94); }
+
+/* ---- Only on the Inner Banks ---- */
+.here-sec { background: linear-gradient(180deg, #b9bcd6, #aeb1cf); padding: 48px 0 52px; }
+.here-sec .wrap > p { color: var(--ink-2); max-width: 62ch; margin-top: 10px; }
+.places { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; margin-top: 24px; list-style: none; }
+.place { background: var(--card); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.place svg { display: block; width: 100%; height: 110px; border-bottom: 0; filter: saturate(.8) brightness(.88); }
+.place div { padding: 16px 20px 20px; }
+.place small { text-transform: uppercase; font-size: 11px; color: var(--sea); }
+.place h3 { margin: 6px 0 6px; }
+.place p { font-size: 16px; color: var(--ink-2); }
+.share-cta { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.share-cta p { font-weight: 500; max-width: 46ch; }
+@media (min-width: 700px) { .places { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 980px) { .places { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---- section rhythm: cream / mist, no tan slabs ---- */
+.tiles { background: transparent; }
+.band.sand { background: transparent; }
+.board-sec { background: transparent; }
+.reach { background: #b9bcd6; border: 0; }
+.fine { color: var(--ink-2); }
+
+/* ---- living scene: very slow, decorative only ---- */
+.scene svg .gt { transform-box: fill-box; transform-origin: center; animation: glint 9s ease-in-out infinite; }
+.scene svg .g2 { animation-delay: 1.5s; } .scene svg .g3 { animation-delay: 3s; } .scene svg .g4 { animation-delay: 4.5s; }
+.scene svg .ripple { animation: drift 28s ease-in-out infinite alternate; }
+.scene svg .ripple.r2 { animation-duration: 36s; animation-direction: alternate-reverse; }
+.scene svg .cloud { animation: drift 90s ease-in-out infinite alternate; }
+.scene svg .mist { animation: mist 30s ease-in-out infinite alternate; }
+.scene svg .reeds { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 9s ease-in-out infinite alternate; }
+.scene svg .reeds.r { animation-duration: 11s; animation-delay: -3s; }
+.scene svg .boat { transform-box: fill-box; transform-origin: 50% 90%; animation: bob 8s ease-in-out infinite; }
+.scene svg .bobber { transform-box: fill-box; transform-origin: center; animation: bobber 5s ease-in-out infinite; }
+@keyframes glint { 0%, 100% { transform: scaleX(1); opacity: .8; } 50% { transform: scaleX(.7); opacity: .5; } }
+@keyframes drift { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
+@keyframes mist { from { transform: translateX(-50px); opacity: .3; } to { transform: translateX(70px); opacity: .5; } }
+@keyframes sway { from { transform: rotate(-1.2deg); } to { transform: rotate(1.2deg); } }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(-.6deg); } 50% { transform: translateY(2.5px) rotate(.6deg); } }
+@keyframes bobber { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(1.5px); } }
+@media (prefers-reduced-motion: reduce) { .scene svg * { animation: none !important; } }
+@media (min-width: 1180px) { .places { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ---- sunset hero (from the owner's Highway 17 photo) ---- */
+.hero { background: linear-gradient(180deg, #3b3f50 0%, #54485c 35%, #8d3f4a 55%, #c8432a 72%, #ea6a24 88%, #f2a63a 100%); }
+.hero h1 { color: #f6efe9; }
+.hero h1 em { color: #f6c27a; }
+.hero .hero-sub { color: #ece6f0; }
+.hero .eyebrow { color: #dcdff0; }
+.hero .eyebrow::before { background: #f6c27a; }
+.hero .btn { background: #f6efe9; color: #141f3d; }
+.hero .btn:hover { background: #fff; }
+.hero .btn.ghost { background: transparent; color: #f6efe9; box-shadow: inset 0 0 0 1.5px rgba(246, 239, 233, .75); }
+.hero .btn.ghost:hover { background: rgba(246, 239, 233, .14); color: #fff; }
+.hero .trust li { background: rgba(246, 239, 233, .9); color: #141f3d; box-shadow: none; }
+.hero .trust li.plain { background: transparent; color: #f6efe9; box-shadow: inset 0 0 0 1px rgba(246, 239, 233, .6); }
+
+/* ---- real-photo place cards ---- */
+.place.photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #8d93b6; }
+.place .credit { margin-top: 10px; font-size: 12.5px; line-height: 1.4; color: var(--ink-2); }
+.place .credit a { color: var(--link); text-underline-offset: 2px; }
+.here-sec.history { background: linear-gradient(180deg, #aeb1cf, #b9bcd6); padding-top: 12px; }
+.here-sec .fine a { color: var(--link); }
+
+/* ---- the IBX CONNECT lettering, whispered into the sunset (brush IBX lifted from the owner's artwork) ---- */
+.whisper { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.whisper img { position: absolute; display: block; height: auto; user-select: none; }
+.w-ibx { left: 50%; top: 5%; width: min(92vw, 980px); transform: translateX(-50%); opacity: .13; }
+.w-connect { left: 50%; bottom: 2px; width: min(66vw, 460px); transform: translateX(-50%); opacity: .8; mix-blend-mode: screen; }
+@media (min-width: 980px) { .w-ibx { top: 3%; left: 54%; width: 880px; } .w-connect { bottom: 4px; left: 38%; width: 500px; } }
+
+/* ---- "Today on the Inner Banks": frosted glass. The sunset shows through softly; text stays AA (worst case 4.6:1 over the darkest silhouettes, 7+:1 elsewhere) ---- */
+.ledger.live { background: rgba(239, 237, 243, .7); border: 1px solid rgba(255, 255, 255, .45); box-shadow: 0 10px 36px rgba(10, 12, 28, .28), inset 0 1px 0 rgba(255, 255, 255, .5); -webkit-backdrop-filter: blur(14px) saturate(1.15); backdrop-filter: blur(14px) saturate(1.15); }
+.ledger.live .ledger-head { background: rgba(212, 214, 232, .6); border-bottom: 1px solid rgba(20, 31, 61, .14); }
+.ledger.live .lrow { border-bottom-color: rgba(20, 31, 61, .18); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .ledger.live { background: rgba(239, 237, 243, .95); } }
+
+/* ---- clearer glass (less frosted): lighter tint, much less blur; secondary text darkened so contrast stays AA (5.0:1 worst case, 6+:1 for main text) ---- */
+.ledger.live { background: rgba(239, 237, 243, .56); -webkit-backdrop-filter: blur(5px) saturate(1.1); backdrop-filter: blur(5px) saturate(1.1); border-color: rgba(255, 255, 255, .38); }
+.ledger.live .ledger-head { background: rgba(212, 214, 232, .5); }
+.ledger.live .lrow .lab, .ledger.live .badge { color: #1d2f5a; }
+.ledger.live .lrow .val, .ledger.live .tick-list a { color: #0f1a36; }
+.hero .btn { background: rgba(246, 239, 233, .9); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .5); }
+.hero .btn:hover { background: rgba(255, 255, 255, .92); }
+.hero .btn.ghost { background: rgba(246, 239, 233, .12); color: #fff; box-shadow: inset 0 0 0 1.5px rgba(246, 239, 233, .7); }
+.hero .btn.ghost:hover { background: rgba(246, 239, 233, .24); }
+.hero .trust li { background: rgba(246, 239, 233, .62); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.hero .trust li.plain { background: rgba(246, 239, 233, .08); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .ledger.live { background: rgba(239, 237, 243, .92); } .hero .btn { background: #f6efe9; } .hero .trust li { background: rgba(246, 239, 233, .9); } }
