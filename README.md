@@ -5,10 +5,11 @@ One Cloudflare Worker + D1 database. No Firebase.
 | Page | What it is |
 |---|---|
 | `/` | Landing page, 3 hero cards (Community, List an item, How it works) |
-| `/intake/` | Intake form: name, price, category, status, optional photo |
+| `/intake/` | Intake form: name, price, category, status, up to 6 photos |
+| `/item/<id>` | Public shareable card for one item (photo gallery + Facebook/X/WhatsApp/Copy link, rich social previews) |
 | `/shop/` | Shop back end, password protected: see items + photos, change status, delete |
 
-API: `POST /api/items` (public), `GET /api/items/:id/photo` (public), `GET /api/items`, `PATCH /api/items/:id`, `DELETE /api/items/:id` (admin password required).
+API: `POST /api/items` (public), `GET /api/items/:id/photos/:n` (public), `GET /api/items`, `PATCH /api/items/:id`, `DELETE /api/items/:id` (admin password required).
 
 ## Deploy from your phone (Cloudflare dashboard, no computer)
 
