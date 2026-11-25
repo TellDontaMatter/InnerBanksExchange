@@ -341,7 +341,19 @@ details.cm summary { cursor: pointer; font: 500 11.5px var(--f-mono); letter-spa
   --manila: #dcc98c; --manila-ink: #3a2e0e;
   --flaw-bg: #33250f; --flaw-ink: #f2cf8a;
 }
-.hero { background: radial-gradient(70% 90% at 88% 100%, rgba(242,182,50,.16), transparent 70%); }
+.hero { background: radial-gradient(70% 90% at 88% 100%, rgba(242,182,50,.22), transparent 68%); }
+/* --- Holiday 2025 ----------------------------------------- */
+.hero .wrap { position: relative; z-index: 2; }
+.hol-drape {
+  display: block; position: absolute; top: 0; left: 0;
+  width: 100%; height: 100px; pointer-events: none; z-index: 1;
+}
+:root[data-theme="dark"] .tile { border-color: var(--marker); }
+:root[data-theme="dark"] .tile:hover { box-shadow: 6px 6px 0 var(--marker); }
+:root[data-theme="dark"] .tile .k i {
+  background: var(--marker); border-color: var(--marker);
+  border-radius: 2px; transform: rotate(45deg);
+}
 
 /* ---------- Today panel (ticker / weather / announcements) ---------- */
 .ledger.live .ledger-body { padding-top: 4px; }
@@ -398,6 +410,21 @@ details.cm summary { cursor: pointer; font: 500 11.5px var(--f-mono); letter-spa
 
 <main id="top">
   <section class="hero">
+    <svg class="hol-drape" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true">
+      <!-- Pine rope outer -->
+      <path d="M0 5 C100 92,200 92,300 5 C400 92,500 92,600 5 C700 92,800 92,900 5 C1000 92,1100 92,1200 5" fill="none" stroke="#1a3015" stroke-width="10" stroke-linecap="round"/>
+      <!-- Pine rope highlight -->
+      <path d="M0 5 C100 92,200 92,300 5 C400 92,500 92,600 5 C700 92,800 92,900 5 C1000 92,1100 92,1200 5" fill="none" stroke="#3d6630" stroke-width="4.5" stroke-linecap="round" opacity=".8"/>
+      <!-- Attachment hooks (amber) -->
+      <circle cx="0" cy="5" r="8" fill="#f2b632"/><circle cx="300" cy="5" r="8" fill="#f2b632"/><circle cx="600" cy="5" r="8" fill="#f2b632"/><circle cx="900" cy="5" r="8" fill="#f2b632"/><circle cx="1200" cy="5" r="8" fill="#f2b632"/>
+      <!-- Hanging ornaments at garland nadir (teal balls with caps) -->
+      <rect x="147" y="65" width="6" height="4" rx="1" fill="#b9bc9f"/><line x1="150" y1="70" x2="150" y2="77" stroke="#b9bc9f" stroke-width="1.5"/><circle cx="150" cy="87" r="10" fill="#8fbfb6"/>
+      <rect x="447" y="65" width="6" height="4" rx="1" fill="#b9bc9f"/><line x1="450" y1="70" x2="450" y2="77" stroke="#b9bc9f" stroke-width="1.5"/><circle cx="450" cy="87" r="10" fill="#8fbfb6"/>
+      <rect x="747" y="65" width="6" height="4" rx="1" fill="#b9bc9f"/><line x1="750" y1="70" x2="750" y2="77" stroke="#b9bc9f" stroke-width="1.5"/><circle cx="750" cy="87" r="10" fill="#8fbfb6"/>
+      <rect x="1047" y="65" width="6" height="4" rx="1" fill="#b9bc9f"/><line x1="1050" y1="70" x2="1050" y2="77" stroke="#b9bc9f" stroke-width="1.5"/><circle cx="1050" cy="87" r="10" fill="#8fbfb6"/>
+      <!-- Amber accent beads at quarter-points -->
+      <circle cx="75" cy="54" r="5" fill="#f2b632" opacity=".85"/><circle cx="225" cy="54" r="5" fill="#f2b632" opacity=".85"/><circle cx="375" cy="54" r="5" fill="#f2b632" opacity=".85"/><circle cx="525" cy="54" r="5" fill="#f2b632" opacity=".85"/><circle cx="675" cy="54" r="5" fill="#f2b632" opacity=".85"/><circle cx="825" cy="54" r="5" fill="#f2b632" opacity=".85"/><circle cx="975" cy="54" r="5" fill="#f2b632" opacity=".85"/><circle cx="1125" cy="54" r="5" fill="#f2b632" opacity=".85"/>
+    </svg>
     <div class="wrap" style="">
       <div>
         <div class="eyebrow">North Carolina's Inner Banks</div>
