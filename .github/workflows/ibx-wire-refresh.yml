@@ -1,0 +1,186 @@
+# IBX Wire Refresh
+#
+# GitHub runs `schedule` and shows the Run workflow button only for workflow
+# files on the default branch (`main`). `main` does not have the current
+# Connect site or `wire-tools/`, so this file stays on `main` and every run
+# checks out `wire-cloud` before ingesting or deploying. Do not point the
+# checkout at `main`, and do not merge `wire-cloud` into `main` to "make the
+# schedule see the content."
+#
+# Same steps as wire-tools/refresh-and-deploy.ps1 on the owner's PC:
+#   1. node wire-tools/ingest.mjs
+#   2. refuse to deploy when sources_ok < 20 or stories_total < 50 (exit 2)
+#   3. firebase deploy --only hosting:connect
+# Generated stories.json / status.json are deployed with the site and are not
+# committed back. Setup notes: wire-tools/CLOUD.md on branch wire-cloud.
+
+name: IBX Wire Refresh
+
+on:
+  schedule:
+    # 10:30 UTC every day. That is 5:30 AM Eastern Standard Time and 6:30 AM
+    # Eastern Daylight Time. GitHub cron is UTC only and does not follow DST.
+    # :30 also avoids the top-of-hour window where GitHub is most likely to
+    # delay or drop a scheduled run.
+    - cron: "30 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: ibx-wire-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Ingest and deploy connect
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CONTENT_REF: wire-cloud
+      FIREBASE_PROJECT: thruket-site1
+      HOSTING_TARGET: connect
+    steps:
+      - name: Require Firebase service account
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_THRUKET_SITE1 }}
+        run: |
+          set -euo pipefail
+          if [ -z "${FIREBASE_SERVICE_ACCOUNT}" ]; then
+            echo "::error title=Missing Firebase credential::Repo secret FIREBASE_SERVICE_ACCOUNT_THRUKET_SITE1 is not set. Add the Google service-account JSON key. Steps are in wire-tools/CLOUD.md on branch wire-cloud. No feeds were fetched and nothing was deployed."
+            exit 1
+          fi
+          echo "Firebase credential secret is set. The JSON key is checked before ingest."
+
+      - name: Check out wire-cloud
+        uses: actions/checkout@v7
+        with:
+          ref: wire-cloud
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Confirm content commit
+        run: |
+          set -euo pipefail
+          sha="$(git rev-parse HEAD)"
+          echo "CONTENT_SHA=${sha}" >> "$GITHUB_ENV"
+          echo "Deploying hosting:${HOSTING_TARGET} for project ${FIREBASE_PROJECT} from ref ${CONTENT_REF} at ${sha}"
+          git log -1 --oneline
+          test -f wire-tools/ingest.mjs
+          test -f firebase.json
+          test -f .firebaserc
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Check Firebase service account JSON
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_THRUKET_SITE1 }}
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'EOF'
+          const raw = String(process.env.FIREBASE_SERVICE_ACCOUNT || "").replace(/^\uFEFF/, "").trim();
+          if (!raw) {
+            console.error("::error title=Missing Firebase credential::Repo secret FIREBASE_SERVICE_ACCOUNT_THRUKET_SITE1 is not set. Add the Google service-account JSON key. Steps are in wire-tools/CLOUD.md on branch wire-cloud. No feeds were fetched and nothing was deployed.");
+            process.exit(1);
+          }
+          let data;
+          try {
+            data = JSON.parse(raw);
+          } catch {
+            console.error("::error title=Invalid Firebase credential::FIREBASE_SERVICE_ACCOUNT_THRUKET_SITE1 is not valid JSON. Paste the entire service-account key file. Do not paste a path and do not base64-encode it. Nothing was fetched or deployed.");
+            process.exit(1);
+          }
+          const required = ["type", "project_id", "private_key", "client_email"];
+          const missing = required.filter((key) => !data || typeof data !== "object" || !data[key]);
+          if (!data || data.type !== "service_account" || missing.length) {
+            console.error("::error title=Invalid Firebase credential::FIREBASE_SERVICE_ACCOUNT_THRUKET_SITE1 must be a Google service-account JSON key (type=service_account, project_id, private_key, client_email). Nothing was fetched or deployed.");
+            process.exit(1);
+          }
+          if (data.project_id !== "thruket-site1") {
+            console.error(`::error title=Wrong Google project::Service account project_id is ${JSON.stringify(data.project_id)}, expected "thruket-site1". Create the key in that project. Nothing was fetched or deployed.`);
+            process.exit(1);
+          }
+          const email = String(data.client_email);
+          if (!email.endsWith(".iam.gserviceaccount.com")) {
+            console.error("::error title=Invalid Firebase credential::client_email is not a Google service account. Nothing was fetched or deployed.");
+            process.exit(1);
+          }
+          console.log(`Firebase credential present for ${email}`);
+          EOF
+
+      - name: Ingest feeds
+        id: ingest
+        run: |
+          set -euo pipefail
+          mkdir -p "${RUNNER_TEMP}/wire-artifact"
+          node wire-tools/ingest.mjs 2>&1 | tee "${RUNNER_TEMP}/wire-artifact/ingest.log"
+          cp connect/wire/status.json "${RUNNER_TEMP}/wire-artifact/status.json"
+
+      - name: Sanity check
+        id: sanity
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'EOF'
+          import { readFile } from "node:fs/promises";
+          import { appendFileSync } from "node:fs";
+
+          const status = JSON.parse(await readFile("connect/wire/status.json", "utf8"));
+          const sourcesOk = Number(status.sources_ok);
+          const sourcesTotal = Number(status.sources_total);
+          const storiesTotal = Number(status.stories_total);
+          const shown = Number(status.stories_shown_by_default);
+          const alerts = Number(status.alerts_now);
+          const line = `sanity: sources_ok=${sourcesOk}/${sourcesTotal}, stories_total=${storiesTotal}, stories_shown_by_default=${shown}, alerts_now=${alerts}`;
+          console.log(line);
+
+          const summaryPath = process.env.GITHUB_STEP_SUMMARY;
+          if (summaryPath) {
+            const sha = (process.env.CONTENT_SHA || "").trim();
+            const body = [
+              "### IBX wire ingest",
+              "",
+              `- Content ref: \`${process.env.CONTENT_REF || "wire-cloud"}\`${sha ? ` @ \`${sha}\`` : ""}`,
+              `- Sources ok: ${sourcesOk}/${sourcesTotal} (minimum 20)`,
+              `- Stories: ${storiesTotal} (minimum 50)`,
+              `- Shown by default: ${shown}`,
+              `- Alerts: ${alerts}`,
+              "",
+            ].join("\n");
+            appendFileSync(summaryPath, body);
+          }
+
+          if (!(sourcesOk >= 20) || !(storiesTotal >= 50)) {
+            console.error(
+              `::error title=Wire sanity check failed::sources_ok=${sourcesOk}, stories_total=${storiesTotal}. Need at least 20 sources ok and 50 stories. Not deploying.`
+            );
+            process.exit(2);
+          }
+          console.log("sanity ok");
+          EOF
+
+      # Deploy only after the sanity check passes. A failed check leaves the
+      # live site on its last good snapshot.
+      - name: Deploy Firebase Hosting target connect
+        if: ${{ steps.sanity.outcome == 'success' }}
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/firebase-sa.json
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_THRUKET_SITE1 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$GOOGLE_APPLICATION_CREDENTIALS"
+          npx --yes firebase-tools@15.40.0 deploy --only "hosting:${HOSTING_TARGET}" --project "$FIREBASE_PROJECT" --non-interactive
+
+      - name: Upload ingest log and status
+        if: ${{ always() && steps.ingest.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: ibx-wire-ingest
+          path: ${{ runner.temp }}/wire-artifact/
+          if-no-files-found: error
+          retention-days: 30
