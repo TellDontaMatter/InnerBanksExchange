@@ -4,7 +4,8 @@ service cloud.firestore {
 
     function isAdmin() {
       return request.auth != null
-          && request.auth.token.email == 'philctellsit@gmail.com';
+          && (request.auth.token.email == 'philctellsit@gmail.com'
+              || request.auth.token.email == 'sherridildy@gmail.com');
     }
 
     // Site-wide comments switch (settings/site.comments_enabled)
@@ -55,6 +56,12 @@ service cloud.firestore {
     match /inventoryItems/{itemId} {
       allow read: if true;
       allow write: if isAdmin();
+
+      // Back, tag, measurement and extra photos, one document each
+      match /photos/{photoId} {
+        allow read: if true;
+        allow write: if isAdmin();
+      }
     }
 
     match /settings/{docId} {

@@ -45,7 +45,9 @@ Login: the Firebase user YOU created (your own email). The old `thrktintk@gmail.
 - Intake writes one doc per item to Firestore collection `inventoryItems`
   (`brand, category, size, price, photo_url, payment_link, sold, created_at`).
 - Shop reads `inventoryItems` where `sold == false`. No sync step; it shows on next page load.
-- Photos are shrunk on-device and stored inside the item as a data URL.
+- Up to 10 photos per item: front, back, tag (style code, size, care), measurements, extras.
+  The front is stored in the item; the rest go in `inventoryItems/{id}/photos`.
+- Photos are shrunk on-device and stored as data URLs.
   There is **no Firebase Storage bucket** on this project (needs the paid plan), so don't
   paste `firebasestorage.googleapis.com` links; they will 404.
 - Stripe Buy links are still made by hand in Stripe and pasted into intake.

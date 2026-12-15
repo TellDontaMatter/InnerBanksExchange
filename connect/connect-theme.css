@@ -185,3 +185,12 @@ footer { background: #1b2748; border-top: 0; }
 .hero .trust li { background: rgba(246, 239, 233, .62); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
 .hero .trust li.plain { background: rgba(246, 239, 233, .08); }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .ledger.live { background: rgba(239, 237, 243, .92); } .hero .btn { background: #f6efe9; } .hero .trust li { background: rgba(246, 239, 233, .9); } }
+
+/* ---- Local Issues: Data Centers (hearing cards + empty outcome slot) ---- */
+.issues .cols article p + p { margin-top: 8px; }
+.di-outcome { margin-top: 14px; background: var(--card); border: 2px solid var(--ink); border-radius: 6px; padding: 16px 18px; }
+.di-outcome[hidden] { display: none; }
+.di-outcome h3 { font: 800 22px/1 var(--f-display); text-transform: uppercase; margin-bottom: 8px; }
+.di-outcome dl > div { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 8px; padding: 6px 0; border-top: 1px solid rgba(20, 31, 61, .25); }
+.di-outcome dt { font: 600 13px/1.5 var(--f-mono); color: var(--ink-2); }
+.di-outcome dd { margin: 0; }

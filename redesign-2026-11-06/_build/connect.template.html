@@ -204,6 +204,43 @@
     </div>
   </section>
 
+  <section class="band issues" id="local-issues" aria-labelledby="issuesHeading">
+    <div class="wrap">
+      <h2 id="issuesHeading">Local Issues: Data Centers</h2>
+      <p class="lede">Local governments in the Inner Banks are deciding how to handle data center proposals. This section lists the public hearings that have been reported, with the source and the date of each report. IBX Connect takes no position.</p>
+      <div class="cols">
+        <article>
+          <h3>Edenton Town Council public hearing</h3>
+          <p><strong>Tuesday, Nov 10, 6 p.m.</strong><br>Council Chambers, 504 S. Broad St., Edenton</p>
+          <p>The hearing is on a proposed 60-day moratorium on data centers. It would pause new zoning approvals, special use permits and site plan approvals for data centers. Ordinary businesses with their own servers are not covered. No complete application is shown as pending.</p>
+          <p class="meta">Watch by Zoom: meeting ID 252 482 2155, passcode 458434</p>
+        </article>
+        <article>
+          <h3>Chowan County Commissioners hearing</h3>
+          <p><strong>Monday, Nov 23, 5:30 p.m.</strong><br>Public Safety Center, 305 W. Freemason St., Edenton</p>
+          <p>A public hearing on a county pause on data centers. The reporting does not state how long the county pause would last.</p>
+        </article>
+        <article>
+          <h3>Earlier: Edenton zoning rules</h3>
+          <p><strong>Monday, Oct 26</strong></p>
+          <p>The Edenton Town Council voted unanimously to pull the proposed data center zoning rules.</p>
+        </article>
+      </div>
+      <!-- OUTCOME SLOT (empty structure only). Do not fill from memory or from social posts. Fill each field from
+           verified reporting, then remove the hidden attribute and set data-status="filled". -->
+      <div class="di-outcome" id="edenton-outcome" data-status="unfilled" hidden>
+        <h3>Edenton hearing outcome</h3>
+        <dl>
+          <div><dt>What happened</dt><dd data-field="result"></dd></div>
+          <div><dt>Vote</dt><dd data-field="vote"></dd></div>
+          <div><dt>Reported by</dt><dd data-field="source"></dd></div>
+          <div><dt>Date of report</dt><dd data-field="reported"></dd></div>
+        </dl>
+      </div>
+      <p class="fine">Source: Albemarle Observer, in reports dated Oct 25&ndash;26 and Nov 6, 2026. Times and places are as given in the town's legal notice and the Observer. Check with the town or county before you go.</p>
+    </div>
+  </section>
+
   <section id="wire"></section>
 
   <section class="board-sec" id="board" aria-labelledby="boardHeading">
@@ -322,6 +359,19 @@
 <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
 <script>
 @@SCRIPT@@
+;
+/* Daily rotation for the place-photo sections. Cards move whole (photo, caption and credit stay together);
+   without JavaScript the page keeps its fixed order. Offset changes once per local day. */
+(function () {
+  try {
+    var d = new Date(), day = Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000);
+    document.querySelectorAll('ul.places').forEach(function (ul) {
+      var k = [].slice.call(ul.children); if (k.length < 2) return;
+      var off = day % k.length;
+      k.slice(off).concat(k.slice(0, off)).forEach(function (li) { ul.appendChild(li); });
+    });
+  } catch (e) {}
+})();
   /* open the post form when someone follows a #post link */
   (function () { var f = document.getElementById('post'); function chk() { if (f && location.hash === '#post') f.open = true; } chk(); window.addEventListener('hashchange', chk); })();
 </script>

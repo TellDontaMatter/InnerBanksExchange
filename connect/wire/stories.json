@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-06T10:30:05.342Z",
+ "generated": "2026-12-14T10:30:04.174Z",
  "tiers": {
   "gov": "Government",
   "local-tv": "Local TV",
@@ -9,173 +9,169 @@
   "grassroots": "Community group",
   "wire": "Wire service"
  },
- "count": 133,
+ "count": 129,
  "stories": [
   {
-   "title": "Better Skills. Better Jobs.",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbFlqel9MVUoycS1Zc2JTUTVCQW9HZFBJdjBpM3VoMGhIX0c0b2J5emFSQ0t6NFBDSzRMeVRDTVdNOU0zZnVjakVFVEhaUDY3NHlkZ1R1ODdRQ2pKdDZMUDloN2lkV3paTGRwOG1Ea0R4SmZIa0hPZWJ3bTVFVGJNdm1rQXdVQ2tuTGNSeDlsTExQRzRNNS1fNjJueUw0VTRnNnNYclVNUHRhNmFpazBLSDlMdXZBV1B6Q3NoeTd2bFRlWDJkSndv?oc=5",
-   "published": "2026-11-01T07:00:00.000Z",
+   "title": "Donated Aircraft Carries Personal Legacy Into COA’s Aviation Systems Technology Program",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1I0dm9ha0ZKSTJFWGFvd3NwY1Q4UWdHaHZzTkoxWVhOM1ZQNUtLc3JiekJrNkRUd2MwQzEwbEZGcjdCMGFLWXFxaGVweW14UGJhM0VZZVFCc0ZmOHJPNE9GU29fR25kdzZ0bnBkT0E0Ylo3M3BLT19jZ1dJVEYyQW9ycl9ZbXRvZTRGdmxIYnlSUkQtOUcyVG9DVDZIWEM1Z2FraTl2TTVpcEp0Q3g3VkNPYTRkdXd5Mnc?oc=5",
+   "published": "2026-12-11T18:07:25.000Z",
    "source": "College of the Albemarle",
    "sourceId": "coa",
    "tier": "gov",
-   "category": "youth",
+   "category": "resources",
    "hidden": false,
    "places": [],
    "summary": "",
-   "score": 30.9
+   "score": 39.3
   },
   {
-   "title": "Beaufort County Board of Education seeks bids for John C. Tayloe Elementary property",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGFQOEtPaU9SbVRwVHkyMlpPNFFMTFlic0xRc2pGS3luME1uQzNZZkxRckhTZk9jamVLSkdqWjUyQUNhR1pEZU5qWFc0ZXFBS0NMbURLM0JkSXpscVFnU0ZndHgxODZzQ0tkYnlrcDhnQ3lYM2lvZ0VkSDBvc3lwd3RuWll5azdhYXhXMzg3UU54RDFsM3oyVEhXbGtSUmRCd0NZUDQ1b19LVlJnaGJqQmJ6bw?oc=5",
-   "published": "2026-11-05T20:25:44.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-beaufort",
-   "tier": "independent",
-   "category": "youth",
+   "title": "Holiday movie IDs Elizabeth City as 'Hot Cocoa Capital'",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSENhYjFxdk5GZk0weTg1X0hPbG5Pak5QenB0cmowOC1WbWRKRWIwTk5mdnUwT1Npem12UkNLemRuaVJfQnBWNGdhLTItSjZnNloyaUxCSHVhc2MyNENUM0pTV281WEhhbzI1b29mTHl4dTFQTDFCQlBlRjJFb1p1Z2pLSGw3U2FtVEdDUENzYzZKUWV0WFF3czNpeVRqZExNUnFYSDc5VXM0UWViWGtTOFNBYmtYSlJRZFBFMjZuTG1oYmVPZmJnQTJFTDlOUmx1Mm5sSUFSb21od2c?oc=5",
+   "published": "2026-12-10T12:45:00.000Z",
+   "source": "The Daily Advance (Elizabeth City)",
+   "sourceId": "dailyadvance",
+   "tier": "local-print",
+   "category": "events",
+   "hidden": false,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 31.1
+  },
+  {
+   "title": "Christmas ornament supports free adult tutoring in Beaufort County",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeUM3bE5UQUZyRk40ZVROTjlZeG80a1BOT3YxNVBjME5OcTlxTTNTbEVsNzNyVjVjYU5MMkYxbmhCVzNlaVFDS1V3RVd0OTczZzZpNTFmQlhHSWNJc2dNUkpVdzRKNHdNTWowZ05MS0VTNUxPYVk4Zm1sSjVjb1lOa3JWa1hZRUx6aHRGSlNVVUl0WW1oemRyRkNMVWhhaU0tQnVMZWFsZ0c4ZHFsRXc0NkVwdWhvbEtoSU9J?oc=5",
+   "published": "2026-12-09T21:56:52.000Z",
+   "source": "The Washington Daily News",
+   "sourceId": "sw-wdn",
+   "tier": "local-print",
+   "category": "events",
    "hidden": false,
    "places": [
     "Beaufort"
    ],
    "summary": "",
-   "score": 29.4
+   "score": 30.5
   },
   {
-   "title": "Martin County reelects sheriff, commissioners",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVHF3ck9MZVhvV0pXSF9RUVk2aU9ZTVRIM0ZRTGFMYnkybHpOUG5VZzIwUDBlUEVPWjI2X1E0WjhLRjQxRVBWYjJJbjExc0FGbjg3TzRMUEJDTjJlOGVLVl93dWJDMVRBVjE5UjhwRkFiUzZGYlRKZDczNTM4M2MxM3pwRHBGalptd0JSaWdvc1FVYVdtMHN5Wnhobk9lSGFLeWdPRk1ab0lXeEpUekUzckREMU5xemVwd1lfZjVLd1d4cDRTVWxBMmY0Tjk4ZDJWN2JOVFA2bjE5dw?oc=5",
-   "published": "2026-11-04T14:00:00.000Z",
-   "source": "reflector.com",
-   "sourceId": "sw-martin",
-   "tier": "independent",
+   "title": "Pasquotank commissioners move toward regulating kratom sales",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWG15bFpfZ2xucWs5Q0hwOWxJSWZ1aUk4MzFLSFRRaXIxVGx3b3l1NGtHOHFQaVhaaTNVT015dExrRkMwcGR1YnpPT294OVk0czNYYmIxclN3d2E2QUprUGx5VndKRk9kUEdLU1dSU0xuMVowY2tWV0pfd0d4SVI5eVZxSlJ6MWZZU25TdU5KbWl1WGU2d2xWUExWYnpYZFdBdS02ek54M2kyTDNYdDZERTdVU2p3TWhPRTJDT1cxbjFoUGZwT0R1UXk5eW9IRUJhMlU1VDNBYlBObjJDeDF6MHMxaG0?oc=5",
+   "published": "2026-12-11T17:45:00.000Z",
+   "source": "The Daily Advance (Elizabeth City)",
+   "sourceId": "dailyadvance",
+   "tier": "local-print",
    "category": "government",
    "hidden": false,
    "places": [
-    "Martin"
+    "Pasquotank"
    ],
    "summary": "",
-   "score": 28.1
+   "score": 29.3
   },
   {
-   "title": "Bertie County Election Results - Roanoke-Chowan News-Herald",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2Q1Umg2VEFHSUdjSk0tSzlZWmJ3ZjZhTkVkRTRwRS1TYmgzdFd2QWtObngzbUthcHVhck5NeC1OcVFnVWRiTW1CN3BoM3NTX1ExbXRhZUs0TmJzRzNIcEJESm4tQmNfWjRWTmpyc3pEZnUyM1dGN0lnaW9QTDFhSVU0TE9rbmRYS1BJVnZR?oc=5",
-   "published": "2026-11-04T04:08:18.000Z",
+   "title": "Cooperative Extension launches BRIDGE Workforce Initiative - Roanoke-Chowan News-Herald",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGw0NFFIN0ZsM2dLckcwUmN1WTJWQl9OR2dweUtscUJzWmJPMjVWdE82eXh4UENJNzJXVE4xSjd1ODBfUWJmSTFxUnpRLVhiWEk2NUZzY0JIbDRhUWFRMS1yRDl4QnRqR1RZYXRSR2xnQ1V4ai05d2RjM3dMMHMtNnZoLWxvX09kcExVQU43YndmS3g2eU5IdDlhZUI0a0dQSzkweUVqdTk2bXJlR280b0VZUQ?oc=5",
+   "published": "2026-12-11T20:35:30.000Z",
    "source": "Roanoke-Chowan News-Herald",
    "sourceId": "sw-bertie",
    "tier": "independent",
-   "category": "government",
+   "category": "jobs",
    "hidden": false,
-   "places": [
-    "Bertie"
-   ],
+   "places": [],
    "summary": "",
-   "score": 27.7
+   "score": 27.4
   },
   {
-   "title": "Hertford County Election Results - Roanoke-Chowan News-Herald",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmMzOEF3ZG1KZHVROVpfM3pGdGpnNFpZYTRWT19EVDRuYmU1Q3lCUFRYN3haZXJKOTFyeHJwcUNrX05xVDdqaHpzOUdKNjhweTdFekIzUkZXSWVtUVN1c0M2NGhQSy04Sk9wN2YyN0dWODlZZlQwTDBkNGwtbUVBVnZmSVhaSm1TUVotbjM1WFo?oc=5",
-   "published": "2026-11-04T04:00:47.000Z",
-   "source": "Roanoke-Chowan News-Herald",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "government",
-   "hidden": false,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 27.7
-  },
-  {
-   "title": "Martin County Elections Results - All Precincts Reporting",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaW1iMmcxdzNKU1Uzc2JfaThoejB1WUM1TnF0bGFJalNwc1FkRjZ3aTJTSzhneVhnSG9fMWJBclg0S0dzMjEteGhVOHJXVF9vdTBGaVdjM0dRalVLck5RTW9hVGNybTRxNjVMUG0yR0J3bWRxZEpGZVlqRE81dE40Qlk2VWdhbmFEeGIxMjc4Z29xZWl6V0xzUnhHWU5yeDdneGl2ejJTcFo1RE9CVTFWZG1XQVpHRi04emxRbGV4ZGRZREF3cHVtNG03bnZsVWFXZWpsalBOaE1HR0ZKR2JlNk55WTgtN01XWDUw?oc=5",
-   "published": "2026-11-04T01:23:00.000Z",
-   "source": "reflector.com",
+   "title": "Gov. Josh Stein announces a $500K grant that is expected to create 80 jobs in Martin County",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR1YxOVV3WTQ1SERxdVZWeHU4dVNzS2JiV2lyQlBoWlF2MnBwVjNNTnNPNUQtTk1xM1NxOFBGUGJydXdYTnVFWGowVU5MMVRvNjQ0SEREdDZWRjd1R1Q2TWhOOXVrTkhDYXJtbXRDLWdlbkFjTU9DbFA0S29VTnBPeUlZQ29LWW1MM1AySV92QTY5a0pZQzg1ckZjZWE2TmN1QWxQWHRHVkVLRFhPS0pWcVNpUm96bmNpM2xiV2dEZTVrWkNIU2w4TmZDT2ZtOVVrek5IQXQtUG5jUQ?oc=5",
+   "published": "2026-12-11T01:41:51.000Z",
+   "source": "NewsBreak: Local News & Alerts",
    "sourceId": "sw-martin",
    "tier": "independent",
-   "category": "government",
+   "category": "jobs",
    "hidden": false,
    "places": [
     "Martin"
    ],
    "summary": "",
-   "score": 27.6
+   "score": 26.6
   },
   {
-   "title": "Supporting Pasquotank County Nonprofits Through the Power of Community",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OYzJlNFRtTVV5NmgzNGNGZ1dHS1dEZ1M3YXMxaTBwd3NZT1RMem5pYUlwdDU3QlpJSFNJVXZ6eEVBaHJIUFlOdzFzQzVMNVl1ZDRXWTdpbElad2dKMVBTWjR2NmtRUQ?oc=5",
-   "published": "2026-10-20T22:32:46.000Z",
+   "title": "Giving Tuesday & Holiday Giving",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmR0QVppcFJXYVNIYkRKVS1zT1lxZHVza1p3TlJIVUJodWxld2gxeDFXaXA5amJyVm1QQ1dkVXFRU2tIS1JjeGF5WFM1ZktYd0VXYWI2bEg2ZEdpWTRCb3Z5SkU3RHQyM0JweDBmR1FmbWdFeWVqcHBVLW9TWUxMN052RWs?oc=5",
+   "published": "2026-11-25T08:00:00.000Z",
    "source": "Albemarle Area United Way",
    "sourceId": "unitedway",
    "tier": "grassroots",
+   "category": "resources",
+   "hidden": false,
+   "places": [],
+   "summary": "",
+   "score": 24
+  },
+  {
+   "title": "Halifax event marks 250 years since North Carolina constitution",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQODZfLU9OZHFhRnFRY1QyaTdjX2JZSTY4Vk96VThMdElCbGEzRTZkaTV6NEZwOGlCWjlRMk5LLW91T2pkSThZVzNRN1ZlWGJ4N0I3WDBMQWlMV2lLR1Y4QmpkMVcyNFZHS08tdHFxZUFNY3JJYUc1NjV5dW14SlB0bjhqU1dDOHg5Y1lHR2pIVHV6WGJJcEk4TnlQRXE0MjJOclc0bENiYV9wYW83ZlkwN3dnQlotemF0dVBTOU83a3pjMU12Ykp3MVl1QkJNRnFNTkFIY1VKMXF0c2FuaWt6cjdXdTU1czlHUGtsbjFB?oc=5",
+   "published": "2026-12-13T18:30:00.000Z",
+   "source": "The Daily Advance (Elizabeth City)",
+   "sourceId": "dailyadvance",
+   "tier": "local-print",
+   "category": "other",
+   "hidden": true,
+   "places": [],
+   "summary": "",
+   "score": 22.3
+  },
+  {
+   "title": "Inscribed MLK Jr. book found in NC donation box; Pasquotank County returning it to secretary’s family for $1",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOXVrRElpaGo1bVRjNkRtbWt0Qlk5OUZhLWpBdmNuZV9DTGItMEQxeUl1SmtnV2YyRVZ5bURSTGJUQlV3RGtwNlFDSkRRcjd6c1E0ZS1CelhvT1Rtc1pwZzEtZGxVM2tZVmpVUjViWHpxbzVleTUwU1BpQVhzVktlYmtqVWJJRGNQZ01XQ0xuRUFEaDY4c3NIMnZUYnRnb3p4eDZGZi1DN2Z3TlZpcXMtUExxbjJISlFzb1JiVkJOYTFGbGRXVTlINFNrb1cxQXdxbXVUOF84cjU0SGtXR0hvbk41OTdKYk3SAewBQVVfeXFMUE5PYVZvVFNGazFMN3gtWENoR3V5YlU0ZlhoU19jVWFUZ3k2U3YzWnVnQ0MzSnFwRnRxdGl2Ty1iOFoydk5KTVFQWHJrVXBzSFQyTEkwSE85V2pmNFo5NXNBZF9rbHdFY3pVUzBtdUhkaUNWY2h4ZDZZZ19yNkRCVHdBV1dDM3pIYmtzYjhkYW9xMVpGemRmX0RBTThBQXVFcEhsWTBUOTVDMEwweHlFaU50VXZSOG5mNFVQYm15Qm9wNk9nM0MxWkxZZWZYOVNUMllHanpXYzdHSnMxcmk5bGdXYXU5aHA4YkpPX0k?oc=5",
+   "published": "2026-11-22T08:00:00.000Z",
+   "source": "CBS17.com",
+   "sourceId": "sw-pasq",
+   "tier": "independent",
    "category": "resources",
    "hidden": false,
    "places": [
     "Pasquotank"
    ],
    "summary": "",
-   "score": 24
-  },
-  {
-   "title": "Taste of the Inner Banks returns to Chowan, raises funds for food bank",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSGt5eEhqMEx6NlNfb1UwbFh5eE1MTnhsR0ZoRHpnZzFfZ2FzcWxlWmJ0bjNNVkI5TW5vUFU2T0RJR1h1Q0dzSHFvLVg5Tm9rUk1VODFNYXNPOEVzYTRVM3RCU3V0UlItQklrQkVnRFQtdDA0c2ZPVGp3dFNXeVJ2YzhkcGRESmFTU05tWUw1UjU5X2VvR0ZjX2ZrU3FjemppelNINkN3UnVEWnk1N0k5am9tZ3FzdkhqWENnZ21IMHZqRk56dzk3LWo2NWdJLWgydjdXOWI0WGl1RTlMN2FMTWFidmRoYW03WklPZ2RIa096T3haa2c?oc=5",
-   "published": "2026-10-24T19:00:00.000Z",
-   "source": "dailyadvance.com",
-   "sourceId": "sw-albemarle",
-   "tier": "independent",
-   "category": "resources",
-   "hidden": false,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 23.4
-  },
-  {
-   "title": "2026 General Election November 3, 2026 Voter Information",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVW00OGxEM2laNzZseDNDdV90ZzJqMng3QWtLVTk0TU1hTjgwTWJnVm52Z3d1ZkpQUUNkVXJCdHpOWEpDV1dVVVVUQ05sYWc1dXdxbTlFaVVXaEpuZTBlWEUyR0E2ejgyOUM2UVJyUlVPM3E5Vm56ZXU3UWpLblc3VWp3S1BWbVpyMzFjM05jQTZfM3pNYjJZcE1QNXk2Zm5Eb1RBTUdVNVctV1NyZ2ptWXlfUUFGbU0zanZqZWgtQVFEX2xxaGxLaVdtZ19xdFNqRnAwLW1NNl8yUlZfSzNvMGNHSQ?oc=5",
-   "published": "2026-10-08T14:43:54.000Z",
-   "source": "Chowan County government",
-   "sourceId": "chowan-gov",
-   "tier": "gov",
-   "category": "government",
-   "hidden": false,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
    "score": 22
   },
   {
-   "title": "Chowan County Board of Commissioners",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVlxVWhkWkI0SGU1dXJQU3ppMkJUWnREQzgtcURUVXVSc21qVVNxR0tHZ1VWV0xfbUlwN01XY3I4T0E1Wm5KUWtqdEt0UUxBcTh6eUlUMl9PMXliVXQzRlU3dWlTcEdRQTExUXhiV0k2OFJ2WXl4eG5kWGw0SlUxVkJ2T0JBUG11el81emUwZkllN0ZNUmVvZFZCcUE3dTdlNG5LMjV1T0FNWDZYUm9HZGR3?oc=5",
-   "published": "2026-10-19T00:10:02.000Z",
-   "source": "Chowan County government",
-   "sourceId": "chowan-gov",
-   "tier": "gov",
-   "category": "government",
-   "hidden": false,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 22
-  },
-  {
-   "title": "125-acre artificial reef planned for Albemarle Sound",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEp4WUIzek10d1pRWVBUSG1waV9HYTZUZmdmZjJlWmJDcE1ic2ZCV2xDbXZFcVY1TnRDckFwdFJTTHNkby05blhReTJndzFQcXdtR2ZBM2daX2tEQ2hYUlNzTkIwRkNidGZhSkpqRTV1Q2czREJaZ2hjeUNkeHdEc0hLMUxPT0pyTmNWSDVzS04?oc=5",
-   "published": "2026-11-05T21:47:30.000Z",
-   "source": "Coastal Review",
-   "sourceId": "coastalreview",
+   "title": "Applications open for Beaufort County s 2027 Citizens Academy starting Jan. 28",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS0p0Wl9IY2dMVkNkTnRsdFdUVzQxRVdQX3l1RUdIY292QzduUV9Bc3lFRjVudXhZYXBJdS1ZNTBEVjBmOXgtTEI0bDZLQjBRdUJpVVh0ZHR1c1M2NEEwQmkxV0h0dU04Q1pUWXhJcnVKVl9FdXR4amNVWkhuSm00ZDYxWGM5VEl0d1c0NkNkV3R1T0JMX2xVdzdybVI5bXlISldxb3FVaDVEY1NLWHdSMHJFRVVfaTJGR3phc3U5WUo3ajZJQjdR?oc=5",
+   "published": "2026-12-14T08:04:02.000Z",
+   "source": "WCTI",
+   "sourceId": "sw-beaufort",
    "tier": "independent",
    "category": "other",
    "hidden": true,
-   "places": [],
+   "places": [
+    "Beaufort"
+   ],
+   "summary": "",
+   "score": 20.9
+  },
+  {
+   "title": "Detours around Bertie County road caused by large object: Sheriff",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGVudzlMblB0U1FSQVJnYnVyT2VJWEJETEpUd1I1Mkp2b2I4UWwwd0ZLQXgydjdxVUJab3V6eHljcGV5TDBSZlBCSXB5bVBBZE9tbkNoR1BhZ256Y21FaFlPREVjLVVleHFFSjZic0pYaEVGRDgza25KNm11a3Z3T3VRNUdEYTNYMnFLdA?oc=5",
+   "published": "2026-12-13T21:39:55.000Z",
+   "source": "Yahoo",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
    "summary": "",
    "score": 20.5
   },
   {
-   "title": "Bertie County man under $500K bond for drug charges",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQi1QM2VyMGEteWoxdW1jdm5URXNUYjJmZlJYdy14dDRveHMxMzlPLWd0Q1ZMTExDenBRZ1lITGxoUmF2U09iTkxPZ1UtLUQzSHlIVWhpQUozVms3XzEyamZmQnphYXBEOG5MclJDemJEc0FDTTVyX1FkaEVwYVFpZnlucTNMUdIBmgFBVV95cUxOdnlUd09vZTRJd21iRlNzVldOazJLalpyZzV5YkhjWkEwN2tndWJTSm03VUk2ZEJmSDV0UGo1Z21FQURvVHNzRm00U193NG54YzBsN1ZrVkY1U2VxNUJoSnc3RTJUY05HdEpkdTZFSGROWUpRR1kwM2lvOUNqQ3B0d056ZXY1MUQzNVVlOFk0RTdWSFRVV2NOYUtR?oc=5",
-   "published": "2026-11-05T16:25:00.000Z",
+   "title": "UPDATE: Bertie County intersection reopens after trailer stuck in road",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkdxRzdtdjlQR1d6dkxKNnN1dzdDbW16ZTZlbWkyazUxZEE3OTBqTEUyTDBSdXVmTDBDMDRwN0p4MWpPNExELUJOLXNwNm56YnNEUWM3S1FvRFJBWWdBajZHQ1ZhUmtkbE10cVRjcUJKRHJtWWZsbXpKRjZKams5YUNZamEzUUZ4cGpUbzdfc2VFTjRuNTJWa1RrdVJTYlHSAbMBQVVfeXFMTU5ZLWJZRmhJc0Z5LWdZOFJNNlpsS3RCVlpiLTdkbTFHa0Z5WDFmb1FCQVhyNlc3VWktR2dmeFV2NWNYQ2k2VDVoc1RXRFdKRlFDV2toaE9MeE16TW5KQnVxTm1zM2dZSF8zWkQwbFlENnpRWUFzQkdsUTRVYXJwa3ZhM3ZlbkdyM1F5MUVtb2hsRF82d1hIVVNNSHpsdUNiQ0lQZHNGN045MUpIWUlINHA2bmc?oc=5",
+   "published": "2026-12-13T21:10:00.000Z",
    "source": "WITN",
    "sourceId": "sw-bertie",
    "tier": "independent",
@@ -185,74 +181,72 @@
     "Bertie"
    ],
    "summary": "",
-   "score": 20.2
+   "score": 20.4
   },
   {
-   "title": "Williamston man wins $1 million top prize from a scratch off",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcV9WaU5vdDR5RTlQbHFEZjBlNXpYUERPaWQtSXN0c0JRZHZOdjFualJNSnVJam1Gc1FxQmdiRlRnQnVzVWptZEp1bXM4dGxSMkEwZnY5cm9oWG83VDJSWjRqbE1QNF9oNmlRSnkxSXJKTjJQNlBHN0czbm5qRHNORTlPY041VlJhV01scmE1Y9IBlAFBVV95cUxOdFJ3TTU2cTUxTGhoQzZZaTBhejRaUlRvT2lUTlVpamxoLXNOU25BeXBic0RzV1BFb2lnYkZPLW93VlNFeWNldF80V2VaWUtqbG9XQjdvZmprNHBhbjN4SGxLWHdqN3Z6RmRkVVBCSFpTZ2dyd0dyVmdlNU9wZG11VHY1MjVoSDJvVDZ5aUpZMTZJYlk4?oc=5",
-   "published": "2026-11-05T20:18:34.000Z",
-   "source": "WNCT (Greenville, NC)",
-   "sourceId": "wnct",
-   "tier": "local-tv",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
+   "title": "Rivers East Workforce Development Board announces updated sc... - Roanoke-Chowan News-Herald",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVzFuMGxGY1I4Tmxxem90cnpuejhTTVFVaC1FTDdOdlpYMjZjYzlrNWtzY1NFM1dVOVlhbTF2ajdQb3BnVERleUdRNW96M29talp0Sm9wQzJPcG4yRU9uUF80ZjdrSEhMbGlpU1YzVGI5bnh4clpuRnhkQi1BYXN3YUdyZHdvd0F3Sk5TajVJSGpBUUFZaXBBSXQ4Y2xYclVJeWl3bENMWm5ySFFyTUhOd1hNLUpWS2V3OXkyYXN0cjVSNFRJVkpJYkxOcmFCd3hlLUQ4MnFNQi1mWEEtZDdOVXJsTQ?oc=5",
+   "published": "2026-12-04T20:05:36.000Z",
+   "source": "Roanoke-Chowan News-Herald",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "jobs",
+   "hidden": false,
+   "places": [],
    "summary": "",
-   "score": 19.4
+   "score": 20.4
   },
   {
-   "title": "North Carolina voters approve tax limits on income and property as cost of living tops voters’ worries",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUxja1A5N1Y5b2RZMEk3M1lZMlpyTnpsRERyajBqY2pPYXpZQ19ZVzd4TUx3Z0wyWm56UmtTLTE5ajhWVk9WRXJ1MkZpQm42YTBPcUNPbWExZmRuaS14blBHNGsxTFdEQ1p2MzhGTUxGNXZ3S3FDWDRiSGtidlNqTW0zNWVGZ083MC1GYXhfV3ZXUQ?oc=5",
-   "published": "2026-11-04T04:21:00.000Z",
-   "source": "Fortune",
-   "sourceId": "sw-tyrrell",
+   "title": "‘Inner Banks Santa’ Gary Lico dies at 72",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWWp3bDh0czdodU1hWG5ZdVhYZVI4VW5nSnVSdDNmZG1IcHRBN255dVhGcDkxOFFVSy1YajFwVGVEQ0NFYnNkWFVlYUw0bDBzcEg0U1lrT1U5dkpJLVNmU3RsdTg4eFNDSElVSFlqY0tWQzhkOWEyQWFPS3cyS0Q5MUpxR1ZGVnI1NHU0TTVTNXRNVmVjaDRkZEdTYjFQUXNsamg1NU1pT0lreFBBVVNGeTV0OVItRUFJdHI2Xy04cmE?oc=5",
+   "published": "2026-12-13T20:10:00.000Z",
+   "source": "The Daily Reflector",
+   "sourceId": "sw-albemarle",
    "tier": "independent",
    "category": "other",
    "hidden": true,
    "places": [],
    "summary": "",
-   "score": 18.7
+   "score": 20.4
   },
   {
-   "title": "State extends voting hours at two Hertford County precincts - Roanoke-Chowan News-Herald",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm5kbkJpWFc3d09Qb3VqMG1pUkdQblh1V1V1WktlWmxiclQyXzlWQlh6bmZEUnFmWHV6LTFlUEFmQnpBQ1BYRkNGRVVRX2s4UWdwSFZhbTVtSUxkLTVxU2dYLUhMdVA4bzQ4Nk5LQm1uSmMwMHVCcHEzdVZ5WXNDZXRvZzlwNE9LNUlLZmsya1FJTEZmMzdEanAzWXFzRzZwdGNXS0Z6N0diV0RuMElvT1dPQlc?oc=5",
-   "published": "2026-11-03T22:18:18.000Z",
-   "source": "Roanoke-Chowan News-Herald",
-   "sourceId": "sw-hertford",
+   "title": "Elizabeth City police plan update on death investigation Friday",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUZZVWVSOTdEbEJWZ3NWd05TQUM2anZtM1hCWjJmOWhnNHU1YUQxNEFfNGd1aFhYRVB6elBBbHRuYjNnZXpLcjY1MldDX2ZYcHZTdkNUMDFncHhSWENiNDN1TUIxN2I0dW9JNV9TQ19iZWNKV2RaWG5LSW42d0hxaUswS25fZmZuMVZYMUNwQjNsVWxsaDNrcA?oc=5",
+   "published": "2026-12-11T01:30:00.000Z",
+   "source": "WITN (Washington, NC)",
+   "sourceId": "witn",
+   "tier": "local-tv",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 19.6
+  },
+  {
+   "title": "Santa literally flies into Chowan County",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWFpTG1yTW9YX3RNVHhDSFZaS1Exa2xpTjF4QWE2VTdPU2c0dXdfT1JCdFZOTmtRSnRKZGNUQVRpM1J0Y01rVFFXY0c5QjRtV0JGM2Z4MjVfaU1KWnpSNkxOOXJLRDNYTzc3d2ExZndaUFdjSnMtNVAydERxYVB6S3I0NmFPSVhISkEzcGg4ck9Hb2s0V0poRHdVb1VYalZmeTAwM2NFcGktbVV0QmJzWHYyUXpMOVlxQ1JSN05OOW1nczA?oc=5",
+   "published": "2026-12-12T09:00:00.000Z",
+   "source": "The Daily Reflector",
+   "sourceId": "sw-albemarle",
    "tier": "independent",
    "category": "other",
    "hidden": true,
    "places": [
-    "Hertford"
+    "Chowan"
    ],
    "summary": "",
-   "score": 18.5
+   "score": 18.9
   },
   {
-   "title": "Ahoskie man killed in single vehicle wreck - Roanoke-Chowan News-Herald",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGhCcU5uYUhWY3hwd3huNXNjQkRJUVJyQld6NTc0a2xNc2dMWGIwbVFyZmdvdXNGWElBc2IyLUdRSEdhcV8yMk9HR1NKOHIzZnBpTGY5bENHY0F1SEpiMW5ZUWJkWTFPNmVhNElJX0tPbVpmWDVqclRSd3ZraEk4eVltb0xPeURtak9FZ1FvbGI3SUtBQnJ3YW9oUUtGQQ?oc=5",
-   "published": "2026-11-03T13:33:02.000Z",
-   "source": "Roanoke-Chowan News-Herald",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 18.1
-  },
-  {
-   "title": "Williamston man turns a $10 scratch-off into a $1 million win",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmpSQThqQ0hsSktkajhRNlk5bEgyLUppanItM1VybmtHR25QQktoNVFrTVRKTDQtZWQwWjdDU2hpR0MwUDRfc1lyNXA4RGRnNDBWRGtVMXdTYnVvMlRYNGRNeE1QakJLQkpuWklVbzdiRmxMb2FabUQwZ2FJVlhSYS1tY29aMTFjQk44SkxjV082OVE?oc=5",
-   "published": "2026-11-06T08:36:25.000Z",
-   "source": "WCTI",
+   "title": "Two people charged with disorderly conduct in Williamston",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZk5vRWppLTJuY0VVWTJhRG1UVEV5X0RLT1VET0ZqVHh1c095SDN2Q0wyWWlTeHItenBIdHhVWHBXWTRuaXZ0amotNjM5S1ljSm1UeWJEWDhEbXZrUDJpcVlnY2hyTGQ5dm1ZLTI1V0hpZDktMkplTUFBUkdOQU9OOTVhX1l5SHhJT0ZNWmdsbU5QUmVrUkdNa1RXZXpQakVXR0RMTEx5Z0RfWTc4MzVjeXJydlVoazZUOG9jS1ZBb0FCZXh0cXVJUHdkVExKMUlxanpKV3RMZjR1aTQzMUpsV2NWYXU1dTByaFJn?oc=5",
+   "published": "2026-12-14T07:00:00.000Z",
+   "source": "The Daily Reflector",
    "sourceId": "sw-martin",
    "tier": "independent",
-   "category": "sports",
+   "category": "crime",
    "hidden": true,
    "places": [
     "Martin"
@@ -261,25 +255,131 @@
    "score": 17.9
   },
   {
-   "title": "Embezzlement, a New Beaufort County Fad",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGR3clRxYkZlTU5fQl9lRk1wa2JTcnZvTG1IUzE0ZXl3TS0taF8wNk9MMHVCQlpzNWFXbVlVa08zcm53UkpPa1dwUTlXQUcwQ1hBLXg1ZU5xN3YzOGxrck5yRDV3YnNNNXU5NEdjcDNWZDNNRVNPNy1KcHlHR05kLWFKM1pEX2Zqck80WWxOeGtsdw?oc=5",
-   "published": "2026-11-02T22:34:06.000Z",
-   "source": "Eastern NC Now",
-   "sourceId": "sw-beaufort",
+   "title": "Elizabeth City Police Department investigate death on Farm Drive",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3lfc1lqRFpjbkM2MENUVG1UWXZfNXFEdGhpNWJqUjhVOGt0aTNyd3JQR241Z3B5QmhZRjBpS1l4U01sWUFMQnZ2eXNkLVNEcVlCMTFKTUtFc3p0Ti03T1V4RUQ3dVZGc3JxSERWVTFBSVg1WW01MU1LMUFDRDBOX19GLV9hNWh4Q1VhRV9laGlPcVhfX3ktcUdUMmFmaW14akhlWXFaTnVyUdIBrwFBVV95cUxPVlZXajNJcXJwYWZSOGVKTm5rSlB1TlRPclRDemd3SExIUjRaMG8zajU4VWZ0UUVZOG0tbGp3TUtfN3hLZ2RYaU56RFBDeUE3Y3YyVkNUX2F2ZXVwOW82dFlNMXQyd3Q1WmlXdmpmOUcyMS1VZjFHb3lJR2JIcVRDRFBpT215dkp6Nnd3U1dwOW9HQ2pBSkJQSUp4c3FSMV8ydkJubzJMZHRuZ0VRdXA0?oc=5",
+   "published": "2026-12-09T04:28:56.000Z",
+   "source": "WAVY (Hampton Roads)",
+   "sourceId": "wavy",
+   "tier": "local-tv",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 17.7
+  },
+  {
+   "title": "Police: Investigation underway after man found dead in Elizabeth City",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcjNkdlY3eWdyZU9vOG9ZTDFGaEkwdWstWWkzQ2lnbUZEcGdSUkdkOS0yS05jUWxHd3A1WFliVTc2bktXNUx3TlN4WkFaRHNGVjZHLWlncXFNOGJteE5URjJDNTZFMTF2aWZnT0pwWDVoOThYVEx0NVltX1hCUDFDelRmbWZhQS0wMUQ5em1sOHR4R1Faa096RGpsVdIBoAFBVV95cUxQXzJiaVZaSFhFSzlEOEI5QlRleElHT3NCellpTnNYWlZ5b2ZTY1Job0htcHh4ZDRwYUtjTTU4WGZPbGdiX3ZFYmFUbW1WQ0dyaE9IODZZdzVSbjBhcTc4bFdvR1IwekNuSlpQN3hUOVNSOEctdXlxM2pVVnhjYWwtOWFRMkNzc3FhcDg5SVRjWm10bm8xNVZHdkZkYkF1ZHBk?oc=5",
+   "published": "2026-12-09T04:22:09.000Z",
+   "source": "WNCT (Greenville, NC)",
+   "sourceId": "wnct",
+   "tier": "local-tv",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 17.7
+  },
+  {
+   "title": "Edenton, NC Extended Weather Radar Map",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fZmp2QkJ3MC0tbHFaNFJCTWJUZmlsYlE2TFl5NnBHenBuOXF2QWhrZ0ZPaHRsUE5uN2NSMVhxd1V5c0V1Tk5qOWJyNVZPVEV0TjJub0JCVG5YQmY4TXl2T1poX19hcGRWSFFpRGN3aXdQWVIzTGhUcnp3?oc=5",
+   "published": "2026-12-11T01:45:00.000Z",
+   "source": "WeatherBug",
+   "sourceId": "sw-chowan",
    "tier": "independent",
    "category": "other",
    "hidden": true,
    "places": [
-    "Beaufort"
+    "Chowan"
+   ],
+   "summary": "",
+   "score": 17.6
+  },
+  {
+   "title": "Two dead following murder-suicide in Elizabeth City",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjd0VzRsLXRSdU9ZMHlYZnlRLVBPZVlyRG9FdG1kNmNRb1p3elk3aWJ2WDdPUkc5YmV3TVNmSFMwaFpJbHVxUW43WW5ndm4xMDRPRDY2andaZ3M4TTdDUkNWVXdZb0JsZGpXSklsUW1JNWd6VEhtTF9sWTFrRndHZTlTNzNJRUxo?oc=5",
+   "published": "2026-12-11T21:39:00.000Z",
+   "source": "WITN (Washington, NC)",
+   "sourceId": "witn",
+   "tier": "local-tv",
+   "category": "crime",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
    ],
    "summary": "",
    "score": 17.5
   },
   {
-   "title": "Martin County man wins the $1 million top prize from $10 lottery ticket",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZUo5U1JHbEtBZElER0ZUMVVnb3hZZ0dJR2tFNEFZNk81TnFpVkZBQkVET1dSLWo0ODRWaDBkWnpqNEk2bXRKalFOZFBGWF83ZklUZFg2bGFDRzQwN0VRQWtDaTdDUU5nUnpkSDB5a2xMaXQ1TFAyWFQ5dlByQ3l2VG5RZ3ZZenVMMVlkSS1BYktha3pLZkpMZA?oc=5",
-   "published": "2026-11-05T22:48:00.000Z",
-   "source": "WITN",
+   "title": "Murder-suicide under investigation in Elizabeth City",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOG9Semdta25aWmZST0dhNlNOYlJ5bTdtTVN4OVdSYWQ4cVg5RTJwVTRUdTA1TmFvekc1NGZZVTVwNDJvUVVra3RsUE5RVUp2S2ZfMC01c05BUWV1QUpwQ2Y4azk1YmxhcnZQMlluWXlyNFdmcHpZWi1zaWlrSzcwbjVpX2x3QdIBiwFBVV95cUxNQ2JVSVhyRU1oR01MWTg4T0ZzdzJUeUE0dVpxREhrQUJNUzJoR2I4M2pkNkJ5bXlnMmxhOEdQVkFjdmU3eUo0ZU9aZGQtWUZ4eVJic3JRdXpnLS11Rkl2TmZQNXdHUjctRG9sSEZOc21rRzZKOGE2akhWaC11eXFiMWU3ZmpKaFVEUWFB?oc=5",
+   "published": "2026-12-11T23:03:35.000Z",
+   "source": "WNCT (Greenville, NC)",
+   "sourceId": "wnct",
+   "tier": "local-tv",
+   "category": "crime",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 17.5
+  },
+  {
+   "title": "Little Caesars expected to open Sunday in Edenton",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmFhemNjaUx1Wll6Mmd6WmJmQjJFMk12UFpjd2VodWU5TWc4NXhYRFctQWktZEJwTGJac2lYU3pFeTh2Y1pfeDF5LUp4SEM4RE9yNm9GOGRQWnloelRtQklTSVctRXl2UndSbjlPNTM3R3UwNW1WTlRrblM3M1J0V2dzc2twc282dDF6MUdLVGl0bjlmd2NB?oc=5",
+   "published": "2026-12-10T23:26:32.000Z",
+   "source": "Albemarle Observer",
+   "sourceId": "sw-chowan",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Chowan"
+   ],
+   "summary": "",
+   "score": 17.5
+  },
+  {
+   "title": "Ruffin begins second term as Bertie Co. Sheriff",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXZRaVM2bElUTE5zN2hRa0JVM3ktVEdFakl4YVFJSVlLQXJjbHpQakpubWpiZ3N3bnBlUEIwZW9IQWkyZnRNX0NveWl5TjAzUE94RVFfb014UmZiYmh2RW02MEFEYmdoZU9EdkxnSGVkdUpnOHFnc2pyYzkxakJyR1dwSS1SR2hjVXQtYUlyMGpRRC1IT3hJZGpmOFRmd1pTVmpKb3JoS3BfLUNrYTFPSkQxbUxsS0E?oc=5",
+   "published": "2026-12-10T09:22:27.000Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 17
+  },
+  {
+   "title": "Hertford County vs Martin County - Boys Varsity Wrestling 01/26/2027 | Watch Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1pVM2pNNHgzUnFhbWw0S25VZ0c0alpWcU50UVhyYVNPRmY2VFMyczloaXJwSFNTcmhlX01TSlRTeEN6UmZvUUdPbUdRMUdTcC1VNWdpN1FudHNFOGhubjNORjgyazc2WjFKNkY0MmVGNGNxeDFVcnJ2T0VuaDBmc1RTeU14MXRCQnRqUDRGaWY?oc=5",
+   "published": "2026-12-13T03:39:34.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Hertford",
+    "Martin"
+   ],
+   "summary": "",
+   "score": 16.7
+  },
+  {
+   "title": "J.H. Rose vs Martin County - Girls Varsity Basketball 12/12/2026 | Watch Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamdvV2FETVJ2N2VxeVFRQkQ4YXpUNk5qOG1CVmE4Rk5FcnotdUJabDM1UU1jSVJ5MVFRajQ4YTlaclFlM1d5M1RPNk9IS0hnb3VMZDZtNV81eUllUHBEcDFGWk5oZEtDdGtIb1Y4TTlmNnpHM2tuQy04cmxvNFdYQXI1T3pfOU9yRFZ3?oc=5",
+   "published": "2026-12-12T17:52:56.000Z",
+   "source": "NFHS Network",
    "sourceId": "sw-martin",
    "tier": "independent",
    "category": "sports",
@@ -288,192 +388,193 @@
     "Martin"
    ],
    "summary": "",
-   "score": 17.5
+   "score": 16.3
   },
   {
-   "title": "Windsor drug dealer arrested in Greenville",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWcyX1JvdVZld0M0NEZSR3ZXYW5icUdDTXdsRHZkX24yQXV4Vk9LV1NOWGRwdkhaVTdZMTViQTJSVDR5NHlMZ2RWWlltWmdHVU4wQ3YwQVlINEhwd2Z0N0hSeE9wbzlXQXJHa2QzczQ5ZmlNaFlsVVRZaVNRQ1V2SkdINFFfcnU2YlRyYWhfeFBnanJBR0HSAZsBQVVfeXFMUEpNdGF6R1BLUmd2WHM1WXBtXzJnbmFlTktDUjJVQzE5QTQ1clhXYzRrN2lkbnBOWURVeVBIOUJ1WXBIaC1CTmx0dkZ5TE5ZaDlOcHdwal9wMURGUEcybk50LWs2X25teEdadlFDSEpWV3YwY2FXc1l6WFVxYlU4Z2V2djhpYVc1M1FWQU04cUM0OWVZT1hKMjl4OUE?oc=5",
-   "published": "2026-11-05T14:51:30.000Z",
-   "source": "WNCT",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 17.2
-  },
-  {
-   "title": "Bertie County deputies seek man wanted on break-in warrants",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONVI4ZnV2NkdnTHhYR3hiaTZpRjVjVTN4S3NBTXBlWHRXWmUyUVdjWG5HWUpUbFVsT3hjaHB3bUk3aTNnOGNHM3QzMl9jcUx3RHV4MVpnWDB2bUJNdW02Z19venVnVlN6U2IyQi1qdTZCem1CYmlEaFhpRlBkZlZ2N0MtV0kxQTJLbkJHMVYtZGNzSm8?oc=5",
-   "published": "2026-11-02T06:17:18.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 16.8
-  },
-  {
-   "title": "DEPUTIES: Bertie County searching for man wanted for break-ins",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZXdjZzZtLWtQUHY3N2FDd1JSWFBCLUFPRnM0NnBLZjVDbXVjZzlEUDlSQUZOUVJjTFVnU1hsc2c2MnVWcHVhdkJoS2RlYlB1cmhvY3ZIbXZxTkM2eTJaVWJIX2ZGSDVKWG5HVElIbHFHa1BmWnNEWUJNaXBqMUU4eXhFMFdaSUh0R0tlRHBhc9IBowFBVV95cUxPRGdtWUQzaHp0ZUd3bnJzNnNWLThMU2ZGNk9WdEdMMF8wNjZHaWM4aVp2X28zUnRJc1hSTEpKMU5QNlIyQUUweS1pd1dValJKRXVHYklpRWhIZ0w4c1VxWGhRaWQweC1hVUpqQkU0WExtOTJjUG1lWDhydFE5OUhhWExPa2dkZWQwb3RHMDRyQXhnQnFnZzhFVW51b2FwVXpwYU84?oc=5",
-   "published": "2026-11-02T01:47:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 16.6
-  },
-  {
-   "title": "VIDEO: Bertie County breaking and entering suspect arrested after calling WITN newsroom",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTzFxeHdrMnN2MHlRRl9oTHh4Vl9xVVFiazl1c0xVdGRpZnVURFJ3TUxpeXE1X3lOdTdreWJ4MHZNWkEyenN6YkdIbDAzWWdEZUViUURWNUhFU3Fyd01FdEhQcXUtbWRac1hZOGRzeU82S1VfbFBoMFc1NlBsNmR6NDVMT1p4am00b01QdWxvTlpnVjZiQm9XRHdlN2FTaFRuaXMzYXZ6SlVPRWJVd0JyaFNNOGZFUdIBygFBVV95cUxOYXVHWnBzVDJodU80c1JibXFRdVVEMFVhZUZJcjNfNU9KRkY2WVpXTk9sX3hOR3F4b0pscmVQaXpMaW1VLWJQUHRIN1U3NlBna2VsTjFGcWd1b0dCRE9nZVc3WHBSc0ZCZ09IdzdieGpOejRMUjN6bWpGSVpDdS1FcjVWNWhURkxPN2pYY1NHVWhLYXVoNWpLT0JMeXpvZmRPVHVEWVVMMkFFV2RaRXM1cWlTYTA2UHRtWWVFYlpSemFQcDRLZ3RpYXNR?oc=5",
-   "published": "2026-11-04T19:29:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 16.4
-  },
-  {
-   "title": "Bertie County arrest",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtYThBR2JWckg5RnZ0TUVMRGRjSHAtdnVrNkh3SjVpbzFXZzhOdm05OGFHVlhfMVBSUEcyRTJTLVpzUVRCdExTX0tJeHl3N0p5bE9nS09xa296RWI3aEV2NGhQaUlfY05MSnBVQWQzTU91aHF2OTZjbEQ1S0pYZGc?oc=5",
-   "published": "2026-11-04T19:28:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 16.4
-  },
-  {
-   "title": "Beaufort County Board of Elections talks final preparations as early voting kicks off",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTNVQ2hGX3ZXUDhqWGdjLWVYQ3NJRmE2dWFHNVVUZDRReXJWMlMtNjVMVzBYc2UyRWdhMHRHLXFlTEtUQVZEVzY0dXE1bVNpNE1MNEp5WlNzb255cW9CSG5zZnFHbWVOSmkzRVNmVzRwVEtPbWFiZTBzaFVZNk5ETXlSR19NWGNQZkJ0dzFtSVp5bVA4TVNuNmJuS1FnbzRtLU0zeTA5QllhOUlpcHlZWHNn0gHGAUFVX3lxTE5ydmdTYlZkV3k2WmQ4LVFLMmdoaUt1VVpGS0RmSTZCajRqbW9NQXBxNHp1RmpUdHhOSnBMb2dSLWM5Yzh0VlhFeTdqa0tMSnEzVkZlcnI0Y1dhdEZYejRUc0JSNzVfQW9hSE13MmRzNkF3SjRxWHJoY0dxQUZrLTNpY0xYM004LWZwc3RYY3FGSXhtdlhJcnNPY2hLbDFmY1BJaFNwLXZyRnRCR3FORDVxOEl1bW1VbmhMX3JtVWVIWFdweHpqZw?oc=5",
-   "published": "2026-10-15T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-beaufort",
-   "tier": "independent",
-   "category": "government",
-   "hidden": false,
-   "places": [
-    "Beaufort"
-   ],
-   "summary": "",
-   "score": 16
-  },
-  {
-   "title": "Pasquotank early voting moves to elections office",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcDZ4NVNSVFM4VlZKT1Q4Mk14dkNkM0dmSTc2WEljcExnNDdMLUx1N1Nmc1lndGJpSUdBY0NtZUt1Q0F5ajFacGt0bUdFeUdwTkx6UzI4M2o4V2U4MzczRXpYU0JfRlUyV2JMdkNrek5aU3I3NnE0MklRTE9OUXNKb3NHXzc0ZkNrVjUtcF9YYjRzaXRyWUF2RG16RWVGZXdpUmNXbWdweUY5WDh5RHNvc1pEVkxPV0R2MXFjeGYyVklFazVKMjFnNENXb1pIRGFsRjJNRkhB?oc=5",
-   "published": "2026-10-13T07:00:00.000Z",
-   "source": "dailyadvance.com",
+   "title": "Man Found Dead on Elizabeth City's Farm Drive, Identity Still Withheld",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWZIeUQ1ZU0wb0hhUHRQcUE1djFtXzdFOWNuY21WQ3pBaDYwb2Q5T2JFNng3Vl9fZnFjeXhpTWdJQnJPTDZLcGw1cmQwMmd2OE92eWJzRUN3NjlUTW1ZTkI4UDM3NHF3QW1QYUxFNjk1OFotcmo4bllWaDZGak5yS1k4ZHpTelRlWm5xSlpJRjkyTWM3RkVzUll6MUpPWUJM?oc=5",
+   "published": "2026-12-09T16:35:56.000Z",
+   "source": "Hoodline",
    "sourceId": "sw-pasq",
    "tier": "independent",
-   "category": "government",
-   "hidden": false,
+   "category": "other",
+   "hidden": true,
    "places": [
     "Pasquotank"
    ],
    "summary": "",
+   "score": 16.3
+  },
+  {
+   "title": "North Carolina homeowner finds human remains on property, investigators say",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOampmRGxoMlMzWThZWG5ibUV4MlFfRnUwemM1RmduMkNJQ1luMVB1Z1F4UmhpaVhnMmJtNElzLUQ0RGE2U2FtbHVUQk5MREJEM1NIamdYbmtBRF9RTktZdXJaWkZ5RFA5QTVlNTc3aDZDdEx4TVM4RFRJYTV2ajdFY3gxcm40WldQS2dpTTlhNV8xZ3RKVG5sbF9xZmJTQ3FPaER4QVUyV1NSZw?oc=5",
+   "published": "2026-12-09T14:22:09.000Z",
+   "source": "WTKR",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [],
+   "summary": "",
+   "score": 16.2
+  },
+  {
+   "title": "Hertford County Boys Varsity Basketball @ South Central",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQ0JHc0hFTFhsamlobWpTSXVObDFWYjF0YWpTYThWWXU1TWIwb2FmbjVfNzNILU5VTG0ycEZuLU9vTTRqTFVXal9qSWJka3QwZGxzTHVVOGpqbmNvLThrN1ZSaXlvZWEwblFRbWwxaktZRVd4SmFMRVpmNHc1dnZNakRWRmRzYWI5cXdqdzBPUFppOXVmOXVWU3VsaWY3QWZ2VmdBNF9la2JmR0ZhT3hWX1JsYV9jeWlNa240bDB4TzRiYXBMdFYxRE83QWNUaFJ6aC0tOGNISmd1T0VXOUQzRw?oc=5",
+   "published": "2026-12-12T14:13:30.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 16.2
+  },
+  {
+   "title": "Bertie County School system gets $42m in state funding",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakJFcHk5UXkwZVgyTFBCX0lPYUlENGJZN0xOM2xqX21MSjM1a3RnNG9zMmtHRld4dFRMVk5ZOU84Z0gwNTRZRy1KV28tMFpZazN6dEpjM0J2VWN1a2RJTHp6VWR5RzZGeHRYSHRGeWpuWE43cWNYMmRaUTV3M1I1b1JXSHRLOHV2cnlv0gGfAUFVX3lxTE5OT3hXR2xkbXhKVzNUQ3FzaGRCMTNyYWxDM2QtTzhzdlU5YzRiYmI4SXoyMmpyLXhnMkdOV3BaSzZXMm8tRWJUNU9mR2ZqdGczRW9yLU9reTJBd1Z3VGVNOG1NQTVheFpxVzNGdTU2aFlPaldnSzNEa3d1OGdLcUJydlQtN3RpWUR5VUZvV0l0dU5qSG92clk1c05YOGNTNA?oc=5",
+   "published": "2026-11-17T08:00:00.000Z",
+   "source": "WITN",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "youth",
+   "hidden": false,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
    "score": 16
   },
   {
-   "title": "Hiring event for correctional officer candidates in Pasquotank County, NC",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNDF3RDBSR2ZNNm1xQ2xKZzZYX0l5TWotNXU3V2xuSUZOZldVaEpITkl5N1VlemNtdkNTZi1KbXJyLTV6cUZOdzVZNEpGaXRGaWF2cnZqU1A4TlU3alFLeklYX2lVWW9ZQkRhVkM2RzcyZ29rS0tNdjdROXllck5JT2dsV1ZLcUpiX2hLNTlwMmtxZTNSbkFXRDZRdGlxUlFjOVhQZ0lPNngyb1JhbzN5S0lPWmQ1bGEzX0tkbFFQVlBUVFoxQ2dNTdIBzgFBVV95cUxOa0hScGMyVzhvVTdMcnpYWi1lRmlkS1NabW1VY0dTTFNWSlFlek9VWGYzUUQ2ZnJNd2xEMTRvTWtZd2xNWmVwQXR5MENwbUFDR01RV3VlYURJaHIxX2hvelU5RkI0V1NEdlBjOTBrbTJOTkFZY3FhcndsZHdQNEdPUzZadEJBbTFRQ3kxU3pKY19GeWRjMHE5RFBlQmt4NXlKT1RFcFBvNTBkVW5rZUxiQmNxa0VvdjFITDIwbE05RFB2X2ZaRTZCS2dza2hqQQ?oc=5",
-   "published": "2026-10-13T07:00:00.000Z",
-   "source": "WAVY.com",
-   "sourceId": "sw-pasq",
+   "title": "Bertie County Schools receives funds for new school",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOEY2eGdwdE5nMHRwMEUxTDE4VTJMOFh3bWRZV1lWWkRQd1FROUdicVUwRk05dTJkVE1hbk1obHJsbzBMaEIxSG9USzM4LU02QjAwQXM4SFZtWVFjVGlaeGVwNDFLMC1yZlRadEdNcjlFbWpsbHhfMEZ3elVqSlpJQWVNYzl3Q3RFUEtoVmhvWVB3RDAtMm5DUmJUN3ZTSXpLaWVwNzRLeUkxUE1kSTkxRWI0bHFPbkQ3ZTRPTUZKSHc5dWlRQ0JHa3Bwa0poQ2FNNzNzYXVBeXJpNVduaDk3RGUtQk90ZTBVOS1zOXdzSQ?oc=5",
+   "published": "2026-11-19T07:00:00.000Z",
+   "source": "dailyadvance.com",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "youth",
+   "hidden": false,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 16
+  },
+  {
+   "title": "Videos - Perquimans County Pirates (Hertford, NC) Girls Basketball",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVU94TzM4RWRnZno3NzJOMjhhYXRLRnp1ZnZMZF9vYVpheHJIRWhVcU9oU2ZqMDhUMDFVSDVKQm94SkpjeC1jb1U2bDJlN1JJZGR1VHBNNi0xSllzeVY2NVlEdHFSSkdqZmJUZWFSM05WSkxaY2Jsc2NvMExBRlV3STdDTGNrc2o3cDFCUzRMazkxdEx6Q3RTVXpWYnZpUnZEUV9BQllzRnB3TmY0aG5xYnI1WHBvUDdIeVppY2ZlNGkxQWlNcDk4dXlQWTZ6TG01LWNCYw?oc=5",
+   "published": "2026-12-12T10:06:03.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans",
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 16
+  },
+  {
+   "title": "Williamston starts process of hiring paramedics",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUWNuVW5BWFlGY3hxUnpsRjZHeFFlcW42dTJ3V0JNbzdpaC01T1l5UXhMNUFMQWMyQVNGdEtzTmc5RjlBZWVGOG1ZUmtwWlRBRkQ5cDZIcjNMU1A4UUpkS2FTdTh2cDA3NDEwS1JKblJOdnY3OFBYWl9QX1VCZDVPc3FUaDMwZHg4V1lsMjdNa1Q5UTVyX3VCYUpQNnlISkd1cHlJdWlnVWtBQ0NBTkVSRnB3VmhMTl94RkwxeXdZT1YxSmhid3VrOXJuelFDVkFmYWR2LUpyMDNjUEVNRXc?oc=5",
+   "published": "2026-11-26T07:00:00.000Z",
+   "source": "The Daily Reflector",
+   "sourceId": "sw-martin",
    "tier": "independent",
    "category": "jobs",
    "hidden": false,
    "places": [
-    "Pasquotank"
+    "Martin"
    ],
    "summary": "",
    "score": 16
   },
   {
-   "title": "Bullet Hits Columbia High School, Tyrrell County NC",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjhxUmRVSklnOXg3ZnF1WmN0RnJuYVNOb2pfX1VIUFhsYXN3NkgyQXF1NUNKTUdrcGNhNFZ5R2tvdWY4MWVyazFqay1qd0EydGJXVTJFUUVJWjA5X3VQSGhWel81ekNsbDFYdWg4b25iSWNXRlFrelY1RmxPR0hxbS03M0VHWEdCVy1mWnZCWDBDYVRUbngxOEROaw?oc=5",
-   "published": "2026-10-17T07:00:00.000Z",
-   "source": "Hoodline",
-   "sourceId": "sw-tyrrell",
-   "tier": "independent",
-   "category": "youth",
-   "hidden": false,
-   "places": [
-    "Tyrrell"
-   ],
-   "summary": "",
-   "score": 16
-  },
-  {
-   "title": "Eno River Academy vs. Perquimans High School",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTk1LbEJ1VUlHOFhIZDQxakFRWlNSVjgtc3FWcGJ3V2hMVHZmeEtNaDduMFhHSEgwMWFUeWZXWVI2SDJNRUk4VDcxcDk4NHE2dDN0djhHZ3IzYWRRNTExSVBwX2YyQmo0SHdmZmctZXg3OG5qaVpSSzRvXy1uQWRvNnpiaEhFSFE4TU5Z?oc=5",
-   "published": "2026-10-20T07:00:00.000Z",
-   "source": "NFHS Network",
+   "title": "Videos - Perquimans County Pirates (Hertford, NC) Basketball",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMWlKQVo5WVZab0N4R1FKRTJEMkVVbVpXR2lydEJ2anVLUy1FMlRDSlRxanp1ZzZDU01aX2s1N3pmOHk2V01VQjQ1MmZURmdReVd6d19mbEdWMFF0VFB3ak9oLTlLd0RMZjlySS1RYS1vVlNORkEtR0JsRkdJZXhoY1l3eU5yVU9KZDdqaGhWREdvSXp4MnNWNEF3OGZPdjMxcWFEc1RwbU40LUFMVkZEd05vcWpVQ1ZfWHlUTXg0bkpibURHN20wLU1hQWM?oc=5",
+   "published": "2026-12-12T10:06:03.000Z",
+   "source": "MaxPreps",
    "sourceId": "sw-perq",
    "tier": "independent",
-   "category": "youth",
-   "hidden": false,
+   "category": "sports",
+   "hidden": true,
    "places": [
-    "Perquimans"
+    "Perquimans",
+    "Hertford"
    ],
    "summary": "",
    "score": 16
   },
   {
-   "title": "Northeastern High School (Elizabeth City, NC) Basketball",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QVDdvNDRvS0NyV2E5SDMwUENRVFBVUERjcGdLcEw1bE5rZlBxbTJYQjRvUVFzSngyaVZBMEprMUUyVElLdkV0emxxZE1kbUp5VHhWTm9Wb2kxdHBzajN0blk5UVFTYnYySnhhb2JnV0FiSjMxRFh1RmJjTXVCQ0k?oc=5",
-   "published": "2026-11-03T18:14:56.000Z",
-   "source": "MaxPreps",
+   "title": "Gates County EMS shortage gets relief through $400K boost from the county budget",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGdCWjBVeFZ5TXBqLUpCZFBibURUVERWc0o5VFctUEJCUlpWenVlODktbENyMEhWeEk0QWxDV0tFZms0cjluZFpqbG9JYVUzS1RvWF9LQXhNWHlodzhmQ1pLOG1iYXBPRTZvVG9FLXVLcDVMY0RpSFB1SC1tWW1HcGhsV05NblJubFpnZF9kdzRrM09RSFdiRjJQYUJzMHpPU0QwNHNXSTRDSkxXT3NlWjc1cG9BU2FWdmNaZTFhVnNEeFhZTHc?oc=5",
+   "published": "2026-11-25T08:00:00.000Z",
+   "source": "WTKR",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "government",
+   "hidden": false,
+   "places": [
+    "Gates"
+   ],
+   "summary": "",
+   "score": 16
+  },
+  {
+   "title": "Elizabeth City police rule man's death a murder-suicide involving friend",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY2pJZ3VINjBQSVdQLXhsYU1mZWNscVBRWEhUeWVmUDlYbGhtdkw5Tk9KaEVKbFhROUZDTFVzenNYc2M5X1hvZUR3a2E3NU81THZHUnhTa291dDRMSEtXeERqaXU0QlQ5UXhVZ2JjLTVacldCZ2otRTVZSEJTS1hjTWx6MUNmem5Na2NvbW5LU0FXSldOOUppS05mT0haOGVla2otVjhFMnVYYXRwdDVXeDg1UGxoeThRYXplYkZMQUxnMWNTX2dfUGxUcjg2R1dpbC1wVTBzWGQxUQ?oc=5",
+   "published": "2026-12-12T10:15:44.000Z",
+   "source": "WTKR",
    "sourceId": "sw-pasq",
    "tier": "independent",
-   "category": "sports",
+   "category": "crime",
    "hidden": true,
    "places": [
     "Pasquotank"
    ],
    "summary": "",
-   "score": 15.3
+   "score": 16
   },
   {
-   "title": "Holmes High School (Edenton, NC) Volleyball",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15a3FHQUhpYVo0UGo0dFNOOG14YWVWNThhaEw2R2NuMzVadzZzem1QQ2l5TUJNUy1zUFdubmVkWkU4ZmxGaVpEY3h1THducVlTRjZSamN0V0d4MVRHYVpfUzFFd2lpTjRvYm5ibFFlTUlSdVZB?oc=5",
-   "published": "2026-11-03T14:35:27.000Z",
+   "title": "Pasquotank County neighbors weigh data center concerns ahead of public hearing",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ2cxamVrQTQ1NXYzcDNyRzJJNE9ieFNfaWlIUUxzZFBWRWgyaFZjdVNUeE5FVVVCR2padEhETnZyU19rVjJKbFNORlRFZk01emdzRzJEX3FCT1NWZktaMmJiZTh2VmYycHhLWU5UcTNpNjgwOTNFX3pBdTJsaFZIX3U0T19RU09Bbjl5dk41T0NJWVBRckpfVGt0QVVTSHU4SXBUaTdlYXVFMFhDWTE5ejhSMXFRWGVsdFE4N0Njd1gySU5qMjUtYXJlcm8yVGlhTTdlMUVrTGp6RlQtOHZjZXA4VQ?oc=5",
+   "published": "2026-11-16T08:00:00.000Z",
+   "source": "WTKR",
+   "sourceId": "sw-pasq",
+   "tier": "independent",
+   "category": "government",
+   "hidden": false,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 16
+  },
+  {
+   "title": "Perquimans County High School (Hertford, NC) Basketball",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44Nmd1VVo4aS00dTNmWUg5dl9SLUhpM3RvREtyQ2hlQ2tYa05MeXd5Nl95VzZfOHB4R0NLcUNRaDN1TXQ0bDctSWdrTk1LQUxWZk5fZUNuRllia21tc3A4bElrRWxHaGp1SUJBSUZEU2FuX2xQYXBjcEdmUkN3bEU?oc=5",
+   "published": "2026-12-12T05:18:24.000Z",
    "source": "MaxPreps",
-   "sourceId": "sw-chowan",
+   "sourceId": "sw-hertford",
    "tier": "independent",
    "category": "sports",
    "hidden": true,
    "places": [
-    "Chowan"
+    "Perquimans",
+    "Hertford"
    ],
    "summary": "",
-   "score": 15.2
+   "score": 15.8
   },
   {
-   "title": "Schedule - Gates County Red Barons (Gatesville, NC) Volleyball 26-27",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYmM2NXNwVmFBQ2xDLXBZZ09jZWVLTEVmWi1odDNfUUZ2Zm1CMTllMVlOdnFqb0xnNEw0Ylk1MmlHcS15YU9aZGVodmFqNE1jcF9Yd0tpUjZySkF4NlJnVnJrZHAybl9aRGE4cm1YeTR4b2FOQXFnQlFwODROTGN5UU13eUZNRlRyMFZv?oc=5",
-   "published": "2026-11-03T14:33:23.000Z",
+   "title": "Videos - Gates County Red Barons (Gatesville, NC) Basketball",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNelQ5clBiNXVfbW1aMzM5ZWhCVEF5NzNJYnFxMjVnY0pWaEl6Nmt4R2hFVTF5WlpyYWhoaTR2ZHJVWVFoRjZQSXd2MHRtV1FIVDZxQjRyVkxrMlJkeXdja09lV2JYYXl0aUVsSGt3VU9uY0FhcmVvRTkwWlVvLS1OU1ZhRnBUamYtRjBROUhOSkFteXNGeVJYUXV3VE52YVdjNkoybG5JdE5HMDY4NmFpVXVuSlBCZjJoNDZoU3lzMWI0M2lPaWhJdWlrLS0?oc=5",
+   "published": "2026-12-12T06:20:30.000Z",
    "source": "MaxPreps",
    "sourceId": "sw-perq",
    "tier": "independent",
@@ -483,28 +584,202 @@
     "Gates"
    ],
    "summary": "",
-   "score": 15.2
+   "score": 15.8
   },
   {
-   "title": "Historic Edenton State Historic Sites Harvest of Dissent",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmNPU3llZGlOUU1SREF5bFJ5aVhPNnJsX3BKU0hpZDZBZFhhWVVyYW9RZGJ0a0pjMkJIMTRhM1R2TzJnOXF3QThCd1hMS2dDV1NEWmdiUjVkdGZjYzZIbDU1OE5xZi01UUhRZVBzV240MDh5SjUxd25sY3pWN3c3cEN4ZW1sOU1G?oc=5",
-   "published": "2026-10-29T03:38:36.000Z",
-   "source": "Edenton This Week",
-   "sourceId": "edentonthisweek",
-   "tier": "grassroots",
+   "title": "Former Bertie County Sheriff’s Office major facing SBI charges employed at a community college BLET program",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMEIzamFOREIwd0syNFNnOGwyMzdMeVAyY1RGZFotUFlVYm9KRFpIOS1LYlJ1N2tkei1EZHYzMVo3RG1kS0gtN1NSb1NTbzVwcTRpZGcwTERCRFVTbG53dnprSTJkVWZpNmZkYzJxM1NYem0wVFJGSVBHT3ZvNENKOHhaSGlLSk1GVGVlN2R5azBXVGNkb0pHYVFzQlpOMVJNb1hMWV9FX3V6LTMxN2hOUDQ1VDEwV2k0ZVdhT284eThPN3J2cWRTZG5EUXhCWHfSAeMBQVVfeXFMTzVBcU1lZUJKRXI0OURpTkZmQmlyWWJrb0FVTGcwN0h6Z2RUNlR3RWdHR1F2cjd1eU9kT29leUhYU1JpaVFSYTl4ZF91Wk1oTmxjTm5fT3AyVm1DUUowakE0QllLRlZLUnNWQzhhZlZqbHRUZVYwdEdvcjJZTmJlSERUbHlKWnVUemRZSXFTdGFXVzNuamlyeVlRQlVTaHZvbGw0eVJRX1NPdVQ4SGtJNjlsdm9jUVNZLWlEVlpIRVd5Smx0UE1yOFl2ck90ek1zeWJqWXRJeU9OcTAzM2NibTJGU1E?oc=5",
+   "published": "2026-12-09T01:32:00.000Z",
+   "source": "WITN",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
    "category": "other",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 15.6
+  },
+  {
+   "title": "Man discovered dead in Elizabeth City",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaV8tWXhONUxHMklwU1VwSzlOX3NFZFhSc1d5NVFYcDdZUFY5MHpuNGNsTDdNcWN1bkRiMTdzT3A2SE9NNlNyWHd5VGpvVGo3ZkJ5T0NxZ29XNzZWMUM4c2ZwU1l6LUUzaU5mTktmR2pJNVlKU2R2SnJ6RXducWFVYkRHMlBaZjJRdElSWnVNcXdSbDVNdUV1djdDMGdzcDBmMW9mZzUtWVpjdGI1ZVpJN21nLXFLemd3ZE5EWWFHN3N2U1BoZGlxSE5DNXpVTGZSQzVrRw?oc=5",
+   "published": "2026-12-09T01:04:00.000Z",
+   "source": "13newsnow.com",
+   "sourceId": "sw-pasq",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 15.6
+  },
+  {
+   "title": "Police identify two men in Elizabeth City, Currituck County murder-suicide investigation",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZjFEckMzbGZvejc4N0JqRjk5a0JTUU4yRjNjd3lubVpRYWhCNVdiMXpCdnhvckhJRl9TTWV6VXpQdE84a0J6Wm9zalZfTUhrU2ZZZDltZk5HZkFHQnZVUXNqRUd1ZG00T1EwT3BRdzZLLTg1QkwycGhuVFZ4eG1abGwyRFdSd2ZkZWVsRmhtZEo3RGd5SzFaQzZLN0FsQngxNlRpOFVzVDQ1NThUaWFJeFk2c2JzQ3pFM3J1bE1WYXpFbXRpVEsxdjFtQWFZYjVTQlY4X1lidWVPRl92WC1JY2w2RG10Qm9Lb0lSc2F5akgtcWVoVmUycU1KSnh6TWp2Y0xR?oc=5",
+   "published": "2026-12-11T23:53:00.000Z",
+   "source": "13newsnow.com",
+   "sourceId": "sw-pasq",
+   "tier": "independent",
+   "category": "crime",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 15.6
+  },
+  {
+   "title": "Schedule - Holmes Aces (Edenton, NC) Football 26-27",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UM1lQZEptOXhMYWVTaHBkeUhTV2REM2M5S1M4ZGF5bnpNOXZLYWdOM3JOalVkaGR3YVg2WmVNeVBwNm9WUDMydmp2YmRVNk1zdjhpTEwxLTRMcnh5SmIyN3ZONjJmVEFlYVowRl84cWZGYnBUQVI0N29XTGtodw?oc=5",
+   "published": "2026-12-11T21:50:23.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-chowan",
+   "tier": "independent",
+   "category": "sports",
    "hidden": true,
    "places": [
     "Chowan"
    ],
    "summary": "",
-   "score": 14.7
+   "score": 15.5
   },
   {
-   "title": "Bertie County opens new animal shelter months after state shutdown",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR0h0RDZiUVBLakYzNlVKMnpNaDBxaEZ4QU5QNnZydTJnZ0RWTE9LS2Q3LXZkQVlEYmJNTUxfZmVsanhnaXpsU3ZycTZzY0NCZlZ5NlhsNVJIS1dNMWVudXVnaUYxY1ZFbGF2blYwTDM2MmE2aWZvZ2lIRjdwNnBLVTNPaHo1R0dTMlppZXowRlpCeDd2azZDYzRuT1dkSWli0gG0AUFVX3lxTFBsRXl5cGxwVE0ySUVwVUJ2RW5FMVlWWGNxSlctM1Y4ZDY1dEQtLWRrRFFhdVowSmZZVnVYRmJGdjRfS3lvOXhhYmdQZHJsQmRJcUE5OVR2dzUwUVhISUZ2dGFNZlN5OEctRjhZUEZHR1ItanAzU1h6cEVFMlNZakZfN3gwX3E4QWJwOFFPRk9LQ3pKaHMwdnRlVV9ZRTZKM2RXYU5XUkVfZS1IZ2JWdnZLeHFrLQ?oc=5",
-   "published": "2026-10-30T23:42:00.000Z",
-   "source": "WITN",
+   "title": "Black bear poaching investigation underway in eastern ‘Carol... - Roanoke-Chowan News-Herald",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTdWai1aend5dEtBemk5Z0kteURzemVmVS1uWkJBUDJvMm5BNEhZZm5NQmwtY3hiQkFFOVBFZGdSaW9VV0pOM1paTWVfQXI4RUVzUkpRSXlnQmw0RDFCNzhRV240d2hJMXJPMDhMSGV3OG1oUHhZVjBaQWs3WlM5Rlh0X1dIZkNiSGxNcElCS0ZMNkdRcE9JbWg4N2RCOVRzWFlNaXNRTE1hVUdOVHo2WnZQWFVGUzg0?oc=5",
+   "published": "2026-12-08T21:25:03.000Z",
+   "source": "Roanoke-Chowan News-Herald",
+   "sourceId": "sw-chowan",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [],
+   "summary": "",
+   "score": 15.5
+  },
+  {
+   "title": "Team Highlights: Varsity Girls Basketball Perquimans High School vs. Northwest Halifax High School - Perquimans",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UNzhTSGY1VXNySVFiQzdCMlg1NXBjSnNiNGd3ZHA0bHhDLXgxVk1nMTFWd21tMEhkTEZhWXJfemM3RERNeEJmQzgyT1U3NTltcTZicU1TQy1ySzNscVJ6elRB?oc=5",
+   "published": "2026-12-11T23:00:00.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans"
+   ],
+   "summary": "",
+   "score": 15.5
+  },
+  {
+   "title": "Black bear poaching investigation underway in eastern ‘Carolina - Roanoke-Chowan News-Herald",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTdWai1aend5dEtBemk5Z0kteURzemVmVS1uWkJBUDJvMm5BNEhZZm5NQmwtY3hiQkFFOVBFZGdSaW9VV0pOM1paTWVfQXI4RUVzUkpRSXlnQmw0RDFCNzhRV240d2hJMXJPMDhMSGV3OG1oUHhZVjBaQWs3WlM5Rlh0X1dIZkNiSGxNcElCS0ZMNkdRcE9JbWg4N2RCOVRzWFlNaXNRTE1hVUdOVHo2WnZQWFVGUzg0?oc=5",
+   "published": "2026-12-08T21:25:03.000Z",
+   "source": "Roanoke-Chowan News-Herald",
+   "sourceId": "sw-pasq",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [],
+   "summary": "",
+   "score": 15.5
+  },
+  {
+   "title": "Human remains found in Hertford County",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN0pzSXBVdG14XzZySnFOWWtHT0RDMVQ3a1R0ek9EenpkY0YxeFJDQlZsNlRxbmx1Wl9SMUdYd19xNFR2bjFMWmFVRmFfZng4SkVOQWJQWTh4SnctZlhHVDRKTDcyMmFvTmI3d2xQZS1qNVFXSHFjVEJSaDFPa0dpb1RLZzBYaXFpMWFFLVFBd290dDRNSGg0dUNBR1RkMDN1bVN0eFlieVJYdUdpaGk1R1g2dnNOcEo0VF9nc0RVQnF4TjBxbFUzQlVPLXlQeFFsOXJ0NU5B?oc=5",
+   "published": "2026-12-08T21:18:00.000Z",
+   "source": "13newsnow.com",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 15.4
+  },
+  {
+   "title": "Videos - Bertie Falcons (Windsor, NC) Basketball",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUm9NYlZhNlBQWFpxZzJ3TnI2dFJUdEc3THNNV3MyQ3hWZGN0aDNtRnlOZXg2UjFOUW5fQnBFSC0tclpZM00zZ1BMMExCcUZsWnYtczB6UmhpSEJxcFNTUjl0c1lDajc4YW9Cblo0MVh6cWpEcGM0LW9FN3VmdGlZejJ3QmNlYksyNXpoMld2cDRhUXc5eW9xTTRpbF9iSTFYVzQ1TjhYZGJwSUhubUdETlgtcnQ4Ymd1LUdpZA?oc=5",
+   "published": "2026-12-11T14:24:37.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 15.2
+  },
+  {
+   "title": "Inner Banks Media’s Operation Santa Claus Raises $88K in NC",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazdoa1l2VktQTnk1MHJBc1NORmxxYVk2Q0dtOWw1Ujc3T2xMdDc0ZHJZM3FKbTNrU0dTbmVodmFBUHRRUVA2NmxlNlRpYlBlb2xBSUt4MFZlaWNwS0hJRW1kQXVoMzg1X3BiYVRiWjg2SVFBMzhydjFCbXBKYnlqSnBFNDhjZGI5WlBwSg?oc=5",
+   "published": "2026-12-08T10:19:03.000Z",
+   "source": "Radio Ink",
+   "sourceId": "sw-albemarle",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [],
+   "summary": "",
+   "score": 15
+  },
+  {
+   "title": "Gates County High School (Gatesville, NC) Girls Basketball",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZU12RC1kWEtMZGptQ1JDWjBzOEZBY2t1SzlBZFFSaTlaWjRmek1rQ2FZcWFQRmFwcDJjY1FWTmNSU05ZeDhIYmM0RWZtMUVPcVB4OWlVYXRyM3Y2UE9tNzkxNUdhc0ZPRG5Ob0dZNkJjcmNMVmRjenpfdVpENEJnSkp5MGNtUE0?oc=5",
+   "published": "2026-12-11T08:00:00.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Gates"
+   ],
+   "summary": "",
+   "score": 14.9
+  },
+  {
+   "title": "22-year-old arrested in Bertie fatal shooting",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0ZNdWxXbEpKTEZwcEYtdFdfeWQ4bmhVQ2I2YV9jSEMwYXlhLW5rTi1BUlJvRVU2TUN3MGdtM1lFZ1ZhV1JOdjJwa3JLVDFxc0tiXzJVLWUzOUFTYnVWTE1JaVJSWjVrZXpkU2Joa1IydFNFNHQ2Q0ZCSnVfQ1NOSHlBSXFhdnRCUlA1Y1ptOGYtMVRNTzBQOUtmUXhncWVsNW9VZDFyWi1MZDJOLWo3Wg?oc=5",
+   "published": "2026-12-11T05:14:10.000Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "crime",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 14.8
+  },
+  {
+   "title": "Gates County vs Away - Girls Junior Varsity Basketball 12/11/2026 | Watch Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUtFSHh4VUpjcFdUYmEwcjFvb1hXNmVRV0traVRMN04xMU1EektoaURvczdWd1A3M3lGYWVKYnktWVhWdWpZWkRrcmprampueDZmSFVRWGo5aWpzRnlqaEdlbEY2REh3REdMTlFJdzRBTmp3a19OMjlabC1peTlPRUFSX2pYZnExZUlhbmlBRGg?oc=5",
+   "published": "2026-12-11T06:21:48.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Gates"
+   ],
+   "summary": "",
+   "score": 14.8
+  },
+  {
+   "title": "Sheriff Ruffin sworn in to serve Bertie County for a second term",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU3FJOXhkOGFZSmNrMXM3SFNFMlRWUUREdGdiVHd4RG81am5NLTkwdl9WRDl0Q2RVUHEySkNwWUhVZlJ4OEhEZXBzWDJ0SE5iUkE4ZWV6cWFiV2JER1AydjhJRlVPdDVSa2xwNmw1TU8tSmFOUkQzNkhmV2lGZ0h0U3JPZldPRllvNXd2YQ?oc=5",
+   "published": "2026-12-07T23:24:20.000Z",
+   "source": "Yahoo",
    "sourceId": "sw-bertie",
    "tier": "independent",
    "category": "other",
@@ -516,9 +791,434 @@
    "score": 14.5
   },
   {
-   "title": "Update: Sheriff’s Office reports internet is restored in Beaufort County",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3R5aW1iY3ZmWlhXMjNzR1lVVnJzZ0Y4cFFQZU90MjdHcjctVGtRS0pmOVkyOF9GQ2xLanhhVHdtZ1N5VTk0bzJnUHdCc2JZNWtsM2pGU0xaOThXUEN0VDVSSGFBSnBMOXdnZzIyVzY0SlFjcWR6Y1NpeDZWV3pMNzF2bE9RTDBaTnFpS2g0RlRBcUU?oc=5",
-   "published": "2026-10-30T19:19:24.000Z",
+   "title": "Team Highlights: Varsity Girls Basketball Pasquotank County High School vs. Perquimans High School - Perquimans",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOc3dncUc3d05ESEpnUWlSUUZlVFFPNWktU2EtRWhGc2M1UDlTT1JlU0pWNWpoanA5THpiV3M0NjQ3SVNFQ3cxcXd6S2luZXg2NUVJUFVoWkV0bWJ6dWs2SWZR?oc=5",
+   "published": "2026-12-10T22:30:00.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Pasquotank",
+    "Perquimans"
+   ],
+   "summary": "",
+   "score": 14.5
+  },
+  {
+   "title": "Northeastern High School (Elizabeth City, NC) Basketball",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QVDdvNDRvS0NyV2E5SDMwUENRVFBVUERjcGdLcEw1bE5rZlBxbTJYQjRvUVFzSngyaVZBMEprMUUyVElLdkV0emxxZE1kbUp5VHhWTm9Wb2kxdHBzajN0blk5UVFTYnYySnhhb2JnV0FiSjMxRFh1RmJjTXVCQ0k?oc=5",
+   "published": "2026-12-10T20:08:07.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 14.4
+  },
+  {
+   "title": "Columbia vs Gates County - Boys Junior Varsity Basketball Invalid DateTime | Watch Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdXdRUE9ISVBJVkk2YjJSb252UzVmWldDWl9WMEJmeVVEZ1pCcG9iVmlRM0pDeC1YVEV4QmxHSzhJZDFhd1ZrcHNJQnlEMDB0VHZtR1k1SzlhT1dFcXozM3NiVUhPc05ySDAtcnBManJ5c2F5Tk13NTB1ZEFNNnVDR3ZWck9ISXlt?oc=5",
+   "published": "2026-12-10T17:00:36.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Gates",
+    "Tyrrell"
+   ],
+   "summary": "",
+   "score": 14.3
+  },
+  {
+   "title": "Schedule - Gates County Red Barons (Gatesville, NC) Girls Basketball 26-27",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1gwZFIwWG5WR2dBbjJySDVWVUxyTnFUUi0yc1ZIZEplYlRob0lPY1RIaXRfODdxM0RqZHhGV09YZUtfbDVUWmEyd21kQTZIek5DdW0xRFhkUDZORzZxSFYyQ0JiZTBuekpPQk5xTVNqVF9EdDNsMmdGRk5wei1sZjdVTXNsM1VvS2ZCN0tHSzhQcDg?oc=5",
+   "published": "2026-12-10T15:53:24.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Gates"
+   ],
+   "summary": "",
+   "score": 14.2
+  },
+  {
+   "title": "Videos - Hertford County Bears (Ahoskie, NC) Basketball",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSk9mOXByYjJhZ1JTT1pQY2RJbUFKNUZQVkVCb0s3cnFnR2lQOHNVV0RIOUJqN1hTSTA2NWg3U203UmZUTnhXLTZYUTdaOUFaSmlONWRzTVpHNjBHWkNJcUZ6Q2NvS3g3WlBCMDIxZGQxNHdMMlBCQm9laUo3cWRGdzJTTDIyU21VdFJkbkxoSVZwRFlQZHFkZFJZNXBGSTRjUlI2TDBQX0J3VzFrMkxGTUZwZzMtSS12V1JvazU5WmdKVVBRWFE?oc=5",
+   "published": "2026-12-10T13:58:25.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 14.1
+  },
+  {
+   "title": "Currituck County vs Perquimans Boys Basketball - Nov 23, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZElxbk5ENGU0NEFDUC1HRUNSclo0SUZPZFNka3hsLWNTOVJka0wtLU9hd2M2YWpkek1HekxDVGEybmpkMDFaWDRwOFhOZkM0Y1RLMHhwSDd3UUFRNUNVYTZERFd4dFdwVTFDVTZpV0tsajdOMDR0em9FVF9LdHZ0VEUyTDFmczFtNS1TekdvNE0tNU83cGNmTWlrT0RqTGNfWkYwVmZwSnRnR1E?oc=5",
+   "published": "2026-12-10T10:50:49.000Z",
+   "source": "Sports Illustrated",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans"
+   ],
+   "summary": "",
+   "score": 14
+  },
+  {
+   "title": "Bertie County Sheriff: Sexual assault suspect found dead from apparent self-inflicted gunshot wound",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFVoX19HYmNCZDZBNzBOZ1NleGdlNHpmZUpVN050STM4WndxTXczam9qWGFfX3M3YlduLUJXNHJaa3NDRFd2aTNaSFh0U0VNR2JOSDYxejExWUdmYS1xM0kycHZvTi1HY1NJUG80elhkS0JVeUIwMmQxZzlZSlFpYlBXNTA2X2xFT1NJVnUtbXFoUmJmVEstcUxjMjN3REVhNEhwbm5NS1lnYUFXVmRLODZ1a0xVcnFTa3JkRWxvYTZkVGZW?oc=5",
+   "published": "2026-12-10T02:53:00.000Z",
+   "source": "WITN",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "crime",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 13.7
+  },
+  {
+   "title": "Schedule - Perquimans County Pirates (Hertford, NC) Volleyball 26-27",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVm9kWk1XQjk4c2RGMW1NNkZjSnlKZVluN1VWaEE2dzkwT09rd2RpenRHRTNiekJwYlpDT3MtWnNjMzg2eW00dlZfTlBVbXUxNEZfZFIxbjZJd1FjdnphRjE2cUdPdC1JeGR1d2tDdWRDZHdNZjRQaXR4cTBPUmpOQlhtbXZZOXNtUnQw?oc=5",
+   "published": "2026-12-09T18:18:09.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans",
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 13.3
+  },
+  {
+   "title": "NCTHS Boys Varsity Basketball @ Hertford County",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaG1HdG50emNSdHpNTzVKZFNxZmVYNEhNemFpdDFad05YSUowaTIwN0U4NDRrckpnby1PYmpKS193S2FwdkJWWS02bmFaQlprQk52NHQ4ZFNZY3lVWC13M3hVWnpfNl9VUmVrYUNmV0lVS2h4bkZ6WlAydFVqaldFQndFblE2aGg3cmNPQTN5d21YVWk2Smo2Nkd5NEpnU210dW9OUkxWdU5tazk4MGVLanptLXJuNElpZXFMMGNZZVVFUWM4RlFpTkxabklpRTlsaVRfSktxSlhpeFl6cXMwSVRZRjVTUFF1eW1wYzIxWVg3bTFsUXY4RA?oc=5",
+   "published": "2026-12-09T13:04:52.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 13.1
+  },
+  {
+   "title": "Videos - Gates County Red Barons (Gatesville, NC) Girls Basketball",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUUtGcGRQRDNVWTFGZUJWbGp0Q2NmZmIwUXMybHNZR182cFh6Z2pHdTZQbVliV3RuVkVvYW5zTWc4QTRkWmVqMXVqbEFtRDA4ck1CRjJCQm5IajI5M0RmZHJISTRIRG50ZVZBNnV6a1EwcVV2eW1PSjByOVB4UTJxREZpZGZwS3VIbWtOVHZwaGdTT0lVdnQ2a20zWnN4UEY3YzJwa2JmblFPRi1WTHU2WWhfd0J4Y01HYnVMYTFzUExEMkNZZzRHeWkwcnp2SDRycEcwRw?oc=5",
+   "published": "2026-12-09T08:00:00.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Gates"
+   ],
+   "summary": "",
+   "score": 12.9
+  },
+  {
+   "title": "Pasquotank County Girls Varsity Basketball @ Holmes",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOalhocUt3NjNOTHRBT2drdm5ZVHZCcVdtVWhwd2xHQ2FITmVUelFMT3k2aGtUTUxaUnRSeWszRy1VeHVHRzJ2TV9aaGVjY1VOVF9jU1k5NTJFSkV4UDRqQjhPdkhfQlc5OFlSRGZZMG1rcE5kQ2M5SGRhYTBkYU4zQW04ZGVkNVdnajZFX3pkaUpLSkk5b00wV3lxZTZrdmFGNXJmRkpjSFJXWGdjN2h5eHdCMU11OW40RmRsaDU0akdpTDlqakIwRUhaNnpNckk4U2d5T2FaR2xYRjEyMlVrYVlwdnFwa0JNMnhCbi10SjIyT1MtckE?oc=5",
+   "published": "2026-12-09T00:21:27.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-chowan",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 12.6
+  },
+  {
+   "title": "Hertford County vs Washington - Boys Varsity Basketball 12/08/2026 | Watch Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZTZNYWdVRU82aWFVYmZDX3VfX1N1SVZHZ2VpaGY1TDlOVnpGT2pqOGJPcWVlaFhhUTJKUXBIc2R6WE96LXNCQVNmOUVGeGNyYXpJbU1BSUhhVWlGcVRkYkVJanI5MlR3ZjZfX2UzalhjTjExMWJISFcwNWN3TG9ESXV4ZTdjSnIxMGNGQ0pGSGY?oc=5",
+   "published": "2026-12-09T00:30:00.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Hertford",
+    "Beaufort"
+   ],
+   "summary": "",
+   "score": 12.6
+  },
+  {
+   "title": "Gates County vs Pasquotank Co. - Boys Varsity Basketball 12/08/2026 | Watch Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMkd3dUpYb0d6MFBHRjdkR3lIVk4zQVVOMXVIX1RFek5MY0w1VmxLQUExNGxyTGhMbzl1M3lYSmhSS0NHVzFLNUxVeld5SUNLVmJoUW9jTGVYbV8xY3J5QnRjS1dMeWJvb0FiNFk0R0ZBSC1kNWJMVXphb0E3WFRhbEJKYUh1R2NTWWlaNnVEU2Q?oc=5",
+   "published": "2026-12-09T00:30:00.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Pasquotank",
+    "Gates"
+   ],
+   "summary": "",
+   "score": 12.6
+  },
+  {
+   "title": "Team Highlights: Varsity Boys Basketball Bear Grass High School vs. Perquimans High School - Perquimans",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85MS1GZzJiV2x5dVNtNFpwNjRoeEllREVuZzc4OW1QWFdFRS03OGFRdFJYUS1xMjhXcEVIR3BPNXJ4dDIxUGxGQ1RTSTRTdUlxSjMxbU5GVTBxemU1SUp5a2xn?oc=5",
+   "published": "2026-12-09T00:30:00.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans"
+   ],
+   "summary": "",
+   "score": 12.6
+  },
+  {
+   "title": "Hertford County vs Washington - Boys Junior Varsity Basketball 12/08/2026 | Watch Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVZNU1NUdUtZTkhBUFNDdjVOQlFWNFFaQmc3bzVIZzBMQWxIdVYyUi1JWWd0aFhYNXFGZlhLejBZMlJVeUhZMjd1TWFqUm1PZU56ZFNLX1pmWFRrNllpbk1ReXlJT1ZGMnp5VnQtOUg1S0J0d2Q3NDBOdGJNSmVlTTdWUFduWENSQ2I1OFE0Qlo?oc=5",
+   "published": "2026-12-08T21:30:00.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Hertford",
+    "Beaufort"
+   ],
+   "summary": "",
+   "score": 12.5
+  },
+  {
+   "title": "Farmville C. vs Martin County - Girls Varsity Basketball 12/16/2026 | Watch Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcnpzRVRqWlN0ZXNNRHlOclNVV2lwOW9OMmRXNjlWSVZfV3dTM3dFTVdfQm0tV3hqR2xhSk1fSl9UcWxDUmNuNVA5M194OXEySkFtTVd3TGpvSmZ6MkdpamItYUVHRllVT1ZMNUtBWjNjMnFMT2dDVFRjVElFNDhkVjMxYjZ0TzJBT3NKZUoxT2xvdUVoZXc?oc=5",
+   "published": "2026-12-08T22:50:31.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-martin",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Martin"
+   ],
+   "summary": "",
+   "score": 12.5
+  },
+  {
+   "title": "Gates County vs Pasquotank Co. - Boys Junior Varsity Basketball 12/08/2026 | Watch Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZjMwSXFEaVVod0pCeDBEWkphWWEyWjlCRzRBUGg1T3YxallEa0lJTU00THkzdHNZWjd6NU5MRm1TdnItS3cyUXA1RXdiV2FhbmcyaHktR003dnFJN3FnZkI1aXVoS3pReXk1ZGpMRkxXajZ1S0JqN3NQRVc4eW1fcnNCUFR0bDdoNng3b3Q3bEo?oc=5",
+   "published": "2026-12-08T21:30:00.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Pasquotank",
+    "Gates"
+   ],
+   "summary": "",
+   "score": 12.5
+  },
+  {
+   "title": "Videos - Hertford County Bears (Ahoskie, NC) Girls Basketball",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTNqZ2E0Q3YzYnBPSHpTME1VZ3d4QlFrTlJ5TmNLOVVaVUU0Z3Z6R0dPQW1Mdnl1U3hRUkxmUVpESEFpOHc3YWFfVFZTU1NleDQ2aVJtNVBJcGZWTHNiTWZvMlBWT0lqRlQwalZoRndBcHdkMGZpWnhNSktUUnRFcGtWb3lwWW1lRTlvMkRZNklFb2FHWjJHU1hKZDd3cFY3RzNWNVhjVk1QSWdiV3g3aWN2bGhHSnlHakI1eWdwZkJIRVFXb191YTRWYmVkdw?oc=5",
+   "published": "2026-12-08T08:00:00.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-hertford",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 11.9
+  },
+  {
+   "title": "Martin County Sheriff’s Office responds to subject barricaded inside home",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnhMc0tvcXREWkRNeFRGTGxXSTVrWTRSQjctVnlBRjE1RlozOHhkN2IzaVJFamh4a2lNWFpqem91bXBaTDMxY3VKMmdpWlZreUxFRDZ2TFBfWTJYV3FkaGFBMWlLbU1tcldfbWlfN2tRS2FQU05vVkhibEFqcGRRWDJxdTRFYnlDZnlyQVRuaTU4WkJJb2JkODlfQWpZYl9fc2EwUdIBuAFBVV95cUxNc2kwWVhTX29xU09FZTVDZ1g4dHhHeDdGeWE5WU5QNW1uWlV4NHg5ZURxMlVid0sxQzhHOUdwV0dsdjdCTG1TVUlacmR1R09uczlvdHZIVHVqUHpHcDgzUDlMZS05R2E2c2prVXYyckJZZG82R3V2WnVwX1plYWRlUWxfMFd1WlpQNXc0U0RMbWZYZzBzNENCUzBmeWJSSFktd0ZJeTlQY2NVZjhTVzlrdlctSDc0em5Q?oc=5",
+   "published": "2026-12-05T08:00:00.000Z",
+   "source": "WITN",
+   "sourceId": "sw-martin",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Martin"
+   ],
+   "summary": "",
+   "score": 11.9
+  },
+  {
+   "title": "Victim identified as Windsor man, 33, in Kelford shooting; suspect held without bond",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWDRwVEQ0bEx3VFNBaUtTQUVtZWJQdFp1S0pNanBvbDRjd0s2YmxrUnVMUjFiUFFyeTI1c3hNd1U5a01jOS1OeDJmeHhwRDVlYkVVdkFGc1dDbWtiYXprNnVKNnRTa1FlcFFTaTNMVDlTREVnaTJyOGdIR2M0N0lsQ3JnSVk?oc=5",
+   "published": "2026-12-08T02:02:24.000Z",
+   "source": "WCTI",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "crime",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 11.6
+  },
+  {
+   "title": "NC News Roundup: ICE detention center in Winton; NC Senate's new leader; remembering Maceo Parker",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVGstanJ4UF9OMFNCZmpCcGxkTTducWlyRkNnUFpFZmVGcjcwNkdFdGlJbmM2OERtSndNT2hNdkthX2VnazVLaUdhWHRnOU1uWG1hajI3Y0tnbFIzWXBxNjMwc2hOeTRXcENNaC1oNy1rU21qTjI3a1BjNEp2enR2TmpsM2tCMUNTVTZVcW1oQnFyN2htVTdDVUI1VFk5eGVrNFRYclNta2NnWEg3dEVQeDlVaWpiLWMyN3d3VnlyNE01NWZHZmhKMDFoM05GLWRVZ2RGZjZVaw?oc=5",
+   "published": "2026-12-04T18:51:00.000Z",
+   "source": "WUNC",
+   "sourceId": "wunc",
+   "tier": "state-newsroom",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 11.3
+  },
+  {
+   "title": "Mitchell St, Ahoskie, NC 27910 [Updated 12/4]",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTS01dm1YWDlyOTZMNzdlLUZOVHFVTlVwalRqSmo5anE1MS1Kc1FDNWE5T2ZIZ0hHZjZJaE1ReHN5aU0xZXAxQ3Q0RzN1Sy16YTJNcTB4MlRZZUhRd3lSWkUtcWJzTFZJc1RKME1YQlFJODdlcUhWR3ZfM2tBSUZTVUs5RUtzeHRrZkVpa1hWa25KS0dZX2c?oc=5",
+   "published": "2026-12-04T17:18:00.000Z",
+   "source": "Realtor.com",
+   "sourceId": "sw-chowan",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 11.3
+  },
+  {
+   "title": "NEW INFO: Man charged with murder in Bertie County",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40NWpzVmhHUEVUTUZRZlJRUFZCYktGX3JxNklyUHVhWWJZM3FOQ2s2NG9MczRHVEY5cFBUbWJaY09jTlVvYVZ1S3VZemxWZU9fLXFJYXI3N25OLW00bDBZOUxrVk9MVnRuOEFTN21vemkyZjBkS285NGJn0gGOAUFVX3lxTE92U0oya3k2ODNMVk9mUG1EVDZCWlkySE9Oamhnd3RxTXljeW9KSXFNckJnOVJRY3RyUnhfWldJejVGVHg0NEF0cGpxQTZaN0Q5TUI0NHNCN3VVZGt5OHlHZHRDS01YRHM1X3otV2tKdGRlRmpua3k4WmxqWlVCRXB6aW1TdlZCUjhhV3BoeGc?oc=5",
+   "published": "2026-12-07T14:44:00.000Z",
+   "source": "WITN",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "crime",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 11.2
+  },
+  {
+   "title": "Jordan Matthewson, Martin County , Linebacker",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91Vm1YUEZpR1g5a3hFWV9QR1BMTmNhOUhsanpGb1BCWEU5OXhoaWViM1N0SzlER1NPLWY4QzUtT1RQaGsyQWxJS0JUNE51ZHBZU1kwMS1fN3FlM2NZX1FhcDh5cldONGs?oc=5",
+   "published": "2026-12-04T08:00:00.000Z",
+   "source": "247Sports",
+   "sourceId": "sw-martin",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Martin"
+   ],
+   "summary": "",
+   "score": 10.9
+  },
+  {
+   "title": "Bertie County deputies investigating homicide in Kelford; one person in custody",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaFdVVDRUQXVFazNNRmw4a1ZWdDRlX2ptaGtOMTNhYmdfQUxtdnIxei1vb3AycUNHdkRRbGVRM2phMFY2ZFpVX0t5dDc1UlI0bEF1cmtCM0pBbnRDVXRMT0gyVmpCLVFoWkFGaXF2clh3MnpLSWlmVmJYbHdLNEoxZGR6cnhxT3pQYVVBVlVpbl9JblB0S3ZtVE56US1zX0ZNWndtaXplSDNrd3dqbDFUTjdsUFUyblpPRVVOeFcxZ3I3RUdzOHhhVXRaVWJibmg2X1FhN0szaGNVdjJfZFVfeTdDQQ?oc=5",
+   "published": "2026-12-07T01:02:33.000Z",
+   "source": "WTKR",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "crime",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 10.6
+  },
+  {
+   "title": "Suspect identified and charged in Bertie County homicide",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdXU1UHI0OExmQ1ZHME1NOTZxT3JkVTFreFBQOU1mOWVhX2h4YzVESmZSLVA0Qk1aUzhGZFN5ZHVlWDJjWlF5ei1DVFlDSHVsRXRyaHNZM1VEbWNUWk9fUlRFTUxIRnFzcmVPa0MzQkNWX3BjZ2M2aGYwZU5NUUtVYWdxVjRtTHZfTTdKVkd0YXVlLXFHdTRkOFdkOVBEb2NXSkFpclhhMHplNFY5cWRB0gG0AUFVX3lxTE03T28yTWdqazR3eW9yV0Vod0R6YUY4UFBPVGJ0ckVLbWg2MUZkdTVERjNUUzl6VV9GOEdRSzU0OG9XUi02S1ZKWGVzRUVPNTktd0Z2SGlqMjVaZXQ1V2dFU3dVU2JucUVhM1dtNVlETHNpdUUzUUU4TkZ4cTRoYmhxU2g1V3FpX2JaMVp3VHBuYTFrQk5taGhLaDFEOUVZLTdOOXhnOTJadUpiT1NhbFJ0Wm9WTw?oc=5",
+   "published": "2026-12-07T00:54:42.000Z",
+   "source": "WNCT",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "crime",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 10.6
+  },
+  {
+   "title": "West Craven Boys JV Basketball @ Perquimans County",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZmppTVEtc2V5M082dGpQT2loMEZ4QTNMN0ZqemhJRnZ4eVh4S051Z3FvZW9rMWdpSWd0VHVvN2h4SEtpZHRIakVHUVo3d1pydkwwRzg5OTZ5MFB3c3daLWRkZzMyZ3dnU09pUlA0bC1OQW1TMzg1SWREZ2Y4cGpjVWFad090c1F2bUFQVnR3X2xWVDR5TkpnSDRfZUhRcXctbXpGcGoyRDhxTEwxMk1WcmtDemFNdnFkZElRZEFmZS05akRvTWM1TlRyLUd3TUJTblBkMDNGbEVUUllOeTlaSQ?oc=5",
+   "published": "2026-12-06T20:00:35.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans"
+   ],
+   "summary": "",
+   "score": 10.4
+  },
+  {
+   "title": "Property damage crash at Farm Road and Valley Drive, Winterville NC",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ2VXRWVaQ0lUTk1aR2taMXpNdENvcnRtYm9rU0VCSXkzejFoNUdLQk0zb0FDbXZRUXppS2htSXRtYXlGVzZXdURSMThia2FNNUwySnBFV2xfeVJuZG12cHd3RTUtcTBRS1F4UFNUeWk3VWJZZkJCQWpkMDdqVmo0MGR4VTZoMEpkYUxSN3c4d0RWU09Bc0xoNWFTUlhyY3dmZHFsZzdQcjFqTmppYnlZTTZuNEZHLVpQdHIwUHl1MlVLTzlhZG9ocg?oc=5",
+   "published": "2026-12-03T12:21:10.000Z",
+   "source": "NewsBreak: Local News & Alerts",
+   "sourceId": "sw-beaufort",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [],
+   "summary": "",
+   "score": 10.1
+  },
+  {
+   "title": "NC National Guard team trained for emergency support at Beaufort County Community College",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdk1ET3pLc3dtYzUwMDJ6bkxoRnRpR1o5dlU3VE9ETlU1X0t4SS1MUmtpLWFaUHloWko5TTJVVGhUakhPd2NKOFJXYjRLc21lc1N5dlFyQmNKTGFDU2tiUGkzWHRaM3ZrVXJQY3ZKMXJhX2VMVS0tYnZ6cG5yM29JeGp1OUpnSmdh?oc=5",
+   "published": "2026-12-03T08:00:00.000Z",
    "source": "Yahoo",
    "sourceId": "sw-beaufort",
    "tier": "independent",
@@ -528,13 +1228,26 @@
     "Beaufort"
    ],
    "summary": "",
-   "score": 14.4
+   "score": 9.9
   },
   {
-   "title": "Albemarle School (Elizabeth City, NC) Basketball",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDYzOUpfTktzbTJCSmFnRk9qNFk4d3lUZTZLczBfMEZYdjEyczBOYkpHeWZ1bnI3eXlMNHMta1NFbjhTY3N0VDhUZjQxcTk0NmQtYV9SdllNTmFhSWNqUXkwSTRxLUZYX2NvbG9PZ0thVmxFVGZWMldscHBFQXp6MlozRQ?oc=5",
-   "published": "2026-11-02T20:32:57.000Z",
-   "source": "MaxPreps",
+   "title": "Inner Banks Media radiothon raises over $45,000, hundreds of toys on Day 1",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSnRUS3FlbDAyWWczdEVCbFMyQ1VoNWJFTE9wM3hYQjZYamFyNWtmVFA2NjZEdFVpZjY0cmNGNUFpeWd2cG95UkVRem5YUU5YTGI3T0pPMzNtNjBKYnB2dGZJUUFGcjZzQlVKXzVlOWpjWkxLS1AyZy1Dcy13Y0dKRTV6MTJseDdfam4xTXFB?oc=5",
+   "published": "2026-12-03T08:00:00.000Z",
+   "source": "Yahoo",
+   "sourceId": "sw-albemarle",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [],
+   "summary": "",
+   "score": 9.9
+  },
+  {
+   "title": "NW Halifax vs Pasquotank Co. - Boys Junior Varsity Basketball 01/04/2027 | Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0JuV0R4aWx6Y1NJREwxaW13VHBORXgtdVZZR2tVUmVXUUlWV1JUY2RLaWp0OHBuRXZzSGdqVUJRcWlhak1nOEhMcjhBeXV2RWpUUXZLUy1lbU5tVTlTX2VRUW5wbElUZGxCV2VFcW5ydGFZdGxKUzNOQlZrTVNCcUVUV2J1ZFFoeHZ0MkhrUnZURGZoMlE?oc=5",
+   "published": "2026-12-05T18:58:47.000Z",
+   "source": "NFHS Network",
    "sourceId": "sw-pasq",
    "tier": "independent",
    "category": "sports",
@@ -543,899 +1256,541 @@
     "Pasquotank"
    ],
    "summary": "",
-   "score": 14.4
+   "score": 9.4
   },
   {
-   "title": "Perquimans' Sheriff White named 'PZ River City Hero'",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeVdlWlhIYlFxWTFERldHM2ZOdkdMRXpTQ2xXLUZNbHR2RDlsV19IVkhOVkR3TnB1a2tzdXgzUXhRUGUzU3F6SmN0M0phckRFRVBEZGhFY01sRlhNaVJVemRlZmc2cWphSFg4TmREU3J5WGl1MWNXZ3RNdkhVQmdlWHZfc2FkVGQybmhodzRsSFhqV2cxYUhTTjBTTWtEVnZIeXAyOWhicEI3dWRNb01kdzV2UExsVHlPV2J2OVhnLUdZZGtLSDVYY3daZVRWNXE3S1lCWmlB?oc=5",
-   "published": "2026-10-28T18:15:00.000Z",
-   "source": "The Daily Advance (Elizabeth City)",
-   "sourceId": "dailyadvance",
+   "title": "Williamston Fire and Rescue starts Martin County’s first paramedic program",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVV9waUN0OXJrcUpuejM4LV9IVGVCU1JSTjdFMFZzNGhwQXN2aVJkc0NZNFhoTkJDSURwWDBBd1J0N3piWGZTVml5dWRoeXZVS2E1T0g2ZTZKTjV0Y0dmc2FKbWN1S1ZkWXJudkMxVDFkdUJRLVRRSnp1d21FU3ljQWNaOWFfcUpBMlQ5YXBwZzl1WDNpdlkteFpwTzA2ZDREUDZlRtIBuAFBVV95cUxNS0VVREg3enJkcWI3REU4Q3REU1NmaGd5LVAtRlktSDNaTGxyZUlZc2tTejRmbUlHTDVKNmV6VFRFd3JJY0RmaFVfak1UeVBqdFJFbDZncURCcnp4NlBpWDJZYTJvZDJQZG0zc3hpM2FrS1JkUWoxeGRuNkpjakJESVRLXzhHNWlEV0tfZDF4Z0N1eGU4VUwzTGs5NUpsZ3pEaXg2bFFqZjIwc0RGX3JFZkFzR1I1LTZo?oc=5",
+   "published": "2026-11-24T08:00:00.000Z",
+   "source": "WITN (Washington, NC)",
+   "sourceId": "witn",
+   "tier": "local-tv",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Martin"
+   ],
+   "summary": "",
+   "score": 9
+  },
+  {
+   "title": "Perquimans County Varsity Baseball @ Gates County",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU0lpYmxPZUNKMHJtazdKR3VSeldBRXR5Q1FQRG80M0UyNWVMUGxxZ3dFSm5KNVZuMFpoWVBWZ0tWTmE0SFpHczFYd3ZmQlgyRDY4d084YjB2MDVkWjRmOFRrMHB4VnppOF9DMkQyVFBkdkI3cVRxME1SNTFGUEY1dTdvanItRTRXUjZ4cC1idVNKQXJaamgzd1d1ZS1lUWtwRjFOUkJqUDJ0ZHdvNmswYm5MeTdqUFN6aWsyU2J0c0lVdGJ0ZFFDdnNxejNTOU55Rm16a0swd3pzeVh3?oc=5",
+   "published": "2026-12-05T10:36:11.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans",
+    "Gates"
+   ],
+   "summary": "",
+   "score": 9
+  },
+  {
+   "title": "My Turn: Preparing for data centers in Beaufort County, part three",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVRoVElZZXp2dHB5bmhDa3VWYzZocnRtZ21PTG5BTERxUFB1RDl5YWpzTmJ2N2ZhS19GQ0JpTlBRX18yVU5GYWlIYmZfbnpmSVdtbzl6NmItV2xLZzZkSkxldU8tZW5nSG4yVVhIR2owV2tCQVRNcENuZWp5T1UtTVZoMko2OXAtbXV2UHR2RUN6bXBoWUFaNXpHazJsZjFJZzlpd21lNm5CLUlseHQtZjFYTGgxeFZ5NWs1Qg?oc=5",
+   "published": "2026-11-18T08:00:00.000Z",
+   "source": "The Washington Daily News",
+   "sourceId": "sw-wdn",
    "tier": "local-print",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Beaufort"
+   ],
+   "summary": "",
+   "score": 9
+  },
+  {
+   "title": "Team Highlights: Varsity Boys Basketball Columbia Middle and High School vs. Perquimans High School - Perquimans",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwMWZjb0ozSm0tZXlxTlk4SG5rZ3hJVnhtLXBqdS1OT1Vmc0JLYWM3eGlucll1ZWQ2VnZJcGtsNGxsalRRT3VScFRGUm9iWmhMUTFqZjRyMFNlNmlua2tBRm53?oc=5",
+   "published": "2026-12-05T00:30:00.000Z",
+   "source": "NFHS Network",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans",
+    "Tyrrell"
+   ],
+   "summary": "",
+   "score": 8.6
+  },
+  {
+   "title": "Debris, local flooding dampen Thanksgiving in Beaufort County",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ1NSUG0zTzdST3dGdnU2UXJPWlNvV2tsVUZHOE53QThybTBxd1JMZjN4eEZSSFl0NFBKOGVXUkhxbUdsX2RQZTNWN0dPQ3YxVUh1dmNzdF9XbnBvTGhzYmE5N3NVT1ZYM2hZLWJOc0VfUVMzeVg2aEgwcGlJajROMXdqR1VDbUlkM2J2WHdZTmJxbFk3eXVTeUpDbEVQUFNidDVibmptaTJCMlI0VUYzcVhOTDQ?oc=5",
+   "published": "2026-12-01T22:12:17.000Z",
+   "source": "The Washington Daily News",
+   "sourceId": "sw-beaufort",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Beaufort"
+   ],
+   "summary": "",
+   "score": 8.5
+  },
+  {
+   "title": "GITS: Gates County bus line connects residents",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTWpHR29oQUd0YWJCSi1NNlhYZnZUUGdWRVJMdF8yOW9nUXJIZGFNTTJYeEE2YU91ek5VTV9OV3cwTWR6NzZVM2E3bV9NN1gyQWtZY09FbFRad3ZfOElxdktYNElwRjNob1h2NkJTUFRlT1g5V2llNUZ6bmt5M1pUZXRULXFuLU54bk14VnR2aVB3X2ZmVmxJeUZNN1N2ZGpVVXRrN0E1b3FYcjlSU1E?oc=5",
+   "published": "2026-12-01T23:24:00.000Z",
+   "source": "WTKR",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Gates"
+   ],
+   "summary": "",
+   "score": 8.5
+  },
+  {
+   "title": "Former Bertie County deputy accused of obtaining property by false pretenses",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2tSOUtzWHVKZHZ6ZEs4OVAxaTM4OUw0TTMwaFVTMWJCM1FpMk92V0ZvQU02Z0NTSXVDUjE4VmFSTmhpVWlFSTlLS2FTcFR6aHZ6Z3BFdXVJRXlzQkQwWnVuMFdiTWlYUmRhU182QnFWNGl1Y0NSN1h5YjltU2pESnRBTUQ2aUhPcVI4S052d0lJQU1PaU5MVExkb1Z5d2F2WW9TZjYwa2pQWFVyQXfSAbMBQVVfeXFMTkR2TzNtb0xsXzNlOHhJdDFZRnFodkdXX0FBQjJ4NkV3MkFnUW11V1NYcmdqLVpaMTktYmtYWDJGZHE5M01DellWZ29sNXFLdDFDTXM4VUljVWJ4TWs4N2l3RzV4MmFTZkpNd3BQS1BFVnExM1JSc2FyMDRRT2p2LTdBUEtlUmdTUmtfMnlHTTRiTjZPOE0yVDRNTUVGbFY4T1RWRG00NHFnQi1VWlAtYjFvMms?oc=5",
+   "published": "2026-12-01T08:00:00.000Z",
+   "source": "WAVY.com",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 7.9
+  },
+  {
+   "title": "Fatal crash claims life of Williamston man on bike",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSTRIblREbEdGSkh2a052bC1vY20zRExMTm90VVVpSW1rdHRQMmdBeDdkc1NDMHhUUkVrRWlVbkhwdFVhZ0NEMGU2cWFJTEY2aGZpbC1JVXRhbG16SDc3aGUzTWt1cGlUNDduZkppQUZGX0VldEpsNHBicnFob2dPYndVTUFQQS1xcS1UTVItYw?oc=5",
+   "published": "2026-12-01T08:00:00.000Z",
+   "source": "Yahoo",
+   "sourceId": "sw-martin",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Martin"
+   ],
+   "summary": "",
+   "score": 7.9
+  },
+  {
+   "title": "Boil water advisory in effect for part of Martin County Water District Two",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVUxUlhIMkhyZXY0ajJaamxrQkFUQmNYVWpJTU1velRDWmFXYXBlMVBvNWNKMUctWEt0RXYtX2l2SXpVUGhKUUtxbGlZSlZXNUVlWnRZcGtxSGFtTWMxUDlPZE53WjhUSExxSjRHSzhRbWlmQ21QOGdFanhlWGRreno2M3l3Ykd1cERURGRYOG5wNmlsSHpVbHZZMGlrQQ?oc=5",
+   "published": "2026-11-30T22:08:00.000Z",
+   "source": "WITN",
+   "sourceId": "sw-martin",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Martin"
+   ],
+   "summary": "",
+   "score": 7.5
+  },
+  {
+   "title": "Edenton businesses find success by keeping small-town charm alive",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS2V2QlZVMm9mbkNsUGx5NFd3T1N5anZQRVZhNzk2eDVkb1pkeFVnWXpuRkhsZjFrakw3elpxTHhISmI5U3NtdlhaN0g4YlY5WW9jSEF5NWMwOVVDTmJiNjdSejRoM3dLVDluTmgwVEdhTE8wZU94WThjT0d6N0RHdl9mdWo2M19Rc29sMTBHbmh1dENyX2pwNEs4dHJ2NG1qNjVHUEZDV2RQOUt3Vy0xTEczNl8xLV9Zd3RqVWRBelNoVnBub2pMQlhEaGs1QXcwakE?oc=5",
+   "published": "2026-11-27T08:00:00.000Z",
+   "source": "WTKR",
+   "sourceId": "sw-chowan",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Chowan"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "Chowan Senior Center helps Edenton seniors stay active, connected and on the move",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjFYd2hSRzFmdWxuX25zVVlGbkh0Z0Q2RFlMSlc4b3ZsMjVfWGlEMlc1Unpoc3pLY0ZEY1NmX3I4Wl9WNG1MNEQtMV9sUFZxWG1RRHA4R09qc3B1V3ZjamJkR0hiejQxYl9tenF4NUkyazhZQWliSE9vZFdTZFRDWXdCZGtkSzU2X1hXRkxLeUxZREpxeWhOOENtdTdxYlplQmFTeHE1R01aanlRZUZFa2k3SlhjNWttWGhmR0hzNFRQRHJ3UUU5UU1sX3l3RXczSVlHMS1hYjJYSHE5ZGdhM1hseFJtdw?oc=5",
+   "published": "2026-11-26T08:00:00.000Z",
+   "source": "WTKR",
+   "sourceId": "sw-chowan",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Chowan"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "Ralph’s Pizza arson left burned flooring, debris; co-owner vows to stay in Edenton",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTlEVExOc0syYWR4ek0xYTR5ZUdoaHVKb2ZJdHVzalpiUlBSYWlHazA5dURVYmNaVW5mUkJqOXlfTS0wckNURy1ySDRoMWR6c2RxUkxUV1RDbW5TQWxmMWpVZmtiSldEWkhjY1Z5T3N2NU1rcUVwR3gtT1E0WHlKT1RVSzFxOEthVFFZOGRpclQ4YnIxUFVCLW5DdzVSWExYTUhQdUtsTmF4YkNfa2FKb1pncHFubFNCQ0xaRDVmSQ?oc=5",
+   "published": "2026-11-15T08:00:00.000Z",
+   "source": "Albemarle Observer",
+   "sourceId": "sw-chowan",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Chowan"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "UPDATE: Flood warning in place for Bertie County until 3 a.m. Saturday",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QTS12Znl1ai1jNi1XamREYmlyNmcwRjdNVzV1QllJYWhZZ0o0aXJDQzlFTFJEUjdGRTZzTU9xWUE1anpTOEJGTHVlNDMxbW1MTTBramJveEU5SnB0Smt5eUFVTXoweFN1dV9KUG9rbXdBbHFCRTh0dTA4LUlmQQ?oc=5",
+   "published": "2026-11-27T08:00:00.000Z",
+   "source": "Charlotte Observer",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "$650,000 in grants awarded by the Bertie-Hertford Community Foundation",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGFXOGJnRmVGVEdQaWs4cUlXWC12VlRiaHhya2pFUjdBZFRCY181SHZVYzFHbTZ3cHU0MWJMREFkbXZNOFI1dDYyaS03VTFxRWMzMFpHOEFVamR1eWZVR1FGcjNtQjNheHNNdmFCM3BPWGRzb1RhTGtUOTFnck1EY2pJMDZ4LU5hZkdzb1dvVTZuakp1RU1jOV9UVmU0NFJGMDhYWVo3R3Excm9xbjByNQ?oc=5",
+   "published": "2026-11-20T11:48:48.000Z",
+   "source": "Albemarle Observer",
+   "sourceId": "sw-bertie",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Hertford",
+    "Bertie"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "8 nabbed on drug-related charges in Beaufort County",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcVVQN096MXV5UlZvMmVWODlxYkxPd0RZcmZ0ZjM4NU9DSkxyRWhOOUN4TEQzdVVUcUptNW94NGFpeVZra0ljN1NISWZTT3ZDNURrM0NncnZDT1ZUc0ZHMmg2My1mcmp4cVhsenNQQ3FMamxVVUdQWWxzYUgtdmpoUnE1VEzSAZgBQVVfeXFMTTh0Y3JEN1J5NVhZQzhaNlBZckVSaVhkYWYyaWVrRnpWbWItT2lOMlhDdlJzNHBIa0Ixb0ZtTmdxdmdydFJRRWQ0eGx1QkhvVngwSTBkNkZDeTdCbll2ekozVDNYcUpvNnJZT3hxM3dGYzI4MVdEc0FpeEI3YTI0QTdYZlc0Z0lNc0lwRmM3YUVtWU1VUzQxSzE?oc=5",
+   "published": "2026-11-24T08:00:00.000Z",
+   "source": "WITN",
+   "sourceId": "sw-beaufort",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Beaufort"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "Martin County Sheriff's Office launches free program to help drivers with special needs",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUtwdms1OVQ0aDVDbnhrdU9LVGNOM1FaX21XbU4xMnNMTlVLN1ZaYThtRHgySHVLVGhIM21WRDFTT1VTd0RHM1RYejdURHo3UjBXb2ZRU3l0UnE2YVVkU0RfSWVSODNRWjh5dHpZdlBFc01zenZQcVVaeXJxN3VRZU1reVh3WkpJTUZhanZGcW13TGRsdWhvY2J3elZLVURqTm5JMkJKbTRKUjAzbTJwXzRSU2RpdEE?oc=5",
+   "published": "2026-11-23T08:00:00.000Z",
+   "source": "WCTI",
+   "sourceId": "sw-martin",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Martin"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "Williamston to launch Martin County s first paramedic program",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZHFyRTk4SWNYYjZHekZUOEM2bU9LTmNmZDlsbDFhaDFhMldCbEo5OUlUZ0NoUWVBVGNUckY5YUpLWGVyeTFzWnU3emxrMDBKSWdYQmhZT0tKb2ptZzRqWVFmbUVianV5bWEzMlY3RVZNV3ZlN3RfTzVJdVNUVWpPaHc3eHFLMkk0VnR1VFBsdnJXSmZo?oc=5",
+   "published": "2026-11-23T08:00:00.000Z",
+   "source": "WCTI",
+   "sourceId": "sw-martin",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Martin"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "Martin County Sheriff’s Office offering free service for drivers with special needs",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjBGSmdoN0VwNlQwUDc0SFlLRVhnd05KNDRyQTEybmxhX2dQbnhEMUE1Wk1McnduM29PT1FJQ2hCMFAwem1yU1BQZmZra043UFRwMHNGbm1SbVh3NmZDSktJdENtT2JldzJvek1xTDNObTBTQ0VtY2ZPQnZXemt1MmwwRFdCclZRWjdDVVZkTjVLaVhVaUhyVzdoNEJCVDFVNkdyaUVIUXZ1TGlTV0JTVNIBxAFBVV95cUxORDhTM2s0TUowU25qazBIZ3ZIUV85WDQ2VjBVR2Z5X01lc1ozaGprOThTcTJqOEJTbTBnR1dwS3dkSHZLYXIybEI5TUN0LWJGaGkzdy1iMktQczZxYlIxc1lxb0xyaXhxUUxUSzdkcWp4aWFLYWxSdjZfdG9JLWZPUlNFMG9XcGVyQVExUVp5cnBCd2RIMldBQmd1cUVpaERMNVBfVC12SlN5c3d5RkNHS2JETG16Vmp6VElJWGtVMW1WVVNR?oc=5",
+   "published": "2026-11-24T08:00:00.000Z",
+   "source": "WITN",
+   "sourceId": "sw-martin",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Martin"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "360 Owens Ln Lot 6, Columbia, NC 27925 [Updated 11/17]",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREF5STFIa1FqZzVoZkc2Tm1DazBWYVIyb29JMnJPQmFRYXpCTjlMeVgyNGl2UTFBdF8yOWF2WmZ6bVJSY19SZkZSR0JaZDh0RkdKa1BsWU9nTU5TV1RYNV85eGt1S1NpY2xGLU9qNmtrZkFJTHYwS0paU2Rmb0RzYUNLYWJUbHkwcy1sNjZ5anY0cGhVZnVoSThnZw?oc=5",
+   "published": "2026-11-17T08:00:00.000Z",
+   "source": "Realtor.com",
+   "sourceId": "sw-tyrrell",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Tyrrell"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "Proposed 133-lot development sparks debate over growth in Perquimans County",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObms5MG41Tk5tdXRmRWhGaEhnWWJtQzU4ZEtvS1RsVVpRWENReWtUaUUyMUQ5TmRXWnpNaXlTczZZZjNUR0R0Vjl1VDBFSFBRVzJRakxMUmFIVXZEWlctTHRKRzFNVlFpZS12Z3FpV2x5ZzQ2ekZRNWp2cHJDZUg0c05XYmF4YmZweXJLbkVTNW10QWZxSGNja0NBNkJrQVRWVjQwMTE5bTNfYnZUYjE2dm1NOEVyREdCQkpwQk83bDJqT0EyNC1temY5MTRFZWYwaFVRTk5nNnhBbWZPenF3?oc=5",
+   "published": "2026-11-19T08:00:00.000Z",
+   "source": "WTKR",
+   "sourceId": "sw-perq",
+   "tier": "independent",
    "category": "other",
    "hidden": true,
    "places": [
     "Perquimans"
    ],
    "summary": "",
-   "score": 14.3
+   "score": 7
   },
   {
-   "title": "Time to Decide! - Roanoke-Chowan News-Herald",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Wdm1iZ0ZxOC1nLU5wVGR2anhwQzhVMUFFVWJJa2dIcXdHQU1VTVA0SU9DZFN4NHQzUWMtUjRnZE0wYjBKQWhMVENJRUc0TWlPcDgtX0pmZDFTcFpHTW9TdmxOQ3dqVGxSbVNMRWN5SkNITDBaaERXMA?oc=5",
-   "published": "2026-10-30T18:46:03.000Z",
-   "source": "Roanoke-Chowan News-Herald",
-   "sourceId": "sw-bertie",
+   "title": "Elizabeth City man killed in boating incident on Pasquotank River",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRHF1TFhIN2pZVjJlOEF5dHNHcUpDOHh1TXZhckk1eHJ0elhZbXBJUmZmQlpvcEFXSG53OW16M3FBcnVkclZwRkphdEQ4alYwRklnSXpVQ28yZ3pOOVJwX2FMaVJ2VEtOTElkVjVSSGpNX3ZGZU1FYXh0LTF1VzJkRDM1VWhmWDVJWXZKelBId2x1WFcxQ3hBbmtNUmQ3NGRkWi0tM2lYZFNMZ3F2dDhXN3BxSXFzNk9XdW5mV09ELUVSVlVPc0t3Mm03WnBsWm5DNFdKYXFrZXBPREdEY21jR0s3Z3hBNzJ4WkhkRjJoX01kQQ?oc=5",
+   "published": "2026-11-24T08:00:00.000Z",
+   "source": "13newsnow.com",
+   "sourceId": "sw-pasq",
    "tier": "independent",
    "category": "other",
    "hidden": true,
-   "places": [],
+   "places": [
+    "Pasquotank"
+   ],
    "summary": "",
-   "score": 14.3
+   "score": 7
   },
   {
-   "title": "POLICE: Elizabeth City car crash victim stabbed several times prior",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZUNjallHa1k0eVVCN01JNkJ5b09JdExNVTE2dzFMQlZlYmdPeHA4SGdVSDRWSmwzX1hXME41eDFDdnRZbjVZQmFKYjdkTE5ZQzhNYURoN1lxejY4UVI1QXVJeUJBWjMyRDJiYkV4cmdST01aTlZDd0lDakVZaTRkU2xMa0lqRnJGeTlZUDFoSHpTY2lrMjgtNXBlaWROSC1P0gG0AUFVX3lxTFAtUmttYWVwYjZzUjRfcDdfZnlqeWEzV0xJc1hLNmo3ajhrd2tBOWFLZXRTZkdkR3NIMk01UTJkVWhVYllzWm9LOERCV25ENG9uY1U5NUJfWE1DWHU2SDJJQUdBMXdaY01wMlladW40VjRYOTh3WlNkVmliYWVjWnU1Zks5aFRuSFlndW13WEN0OElBc0xjakNOclVrV2xXSFdUMFFiYUlrY3gwUkY0Z2FHWEp5Tg?oc=5",
-   "published": "2026-11-02T17:57:00.000Z",
+   "title": "Elizabeth City man dies in Pasquotank River boating incident",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmhqZ21NZEFKNUJnZVpkOERmemhob3p0SV9RWVBDdVpZQjVVcklwMEd6aWxsYkNvd3BGX1NPcTU0OWJISEI3UnNUcTBwZlNrdnhGcmYtbnd1dk5KWkZVMjA5V19xRWRGc0JJWFJfcmt3V005T2FDMHQ1M0ExOHFOWlhSYVNhTUNVUmZ1djh5d2RsXzVz?oc=5",
+   "published": "2026-11-25T08:00:00.000Z",
+   "source": "WCTI",
+   "sourceId": "sw-pasq",
+   "tier": "independent",
+   "category": "other",
+   "hidden": true,
+   "places": [
+    "Pasquotank"
+   ],
+   "summary": "",
+   "score": 7
+  },
+  {
+   "title": "Elizabeth City man dies in Monday boating accident on Pasquotank River",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXZnbFRSNHh5ak1tMUJhbXcxM1RUQjFEUGdPbExjdFRFRjdMQXFwNEY4Nl93WUR1bWZMNnl6U1VQUFpfOU41b3Y4eFBGZmdMSWhCNkd0OGo5R2NnMF9Dcy1LUU9iWkkyVzdDcjk4ekU4SUY3ZHBmQkhoYlhPYTM5cTRRUF9pdm9hZlZxNWNZZ3VHV29qM1RvU0dpWm1xQdIBsgFBVV95cUxOYTFLaXRjTllrWG8xRW9vZ1V0TTNnQldCeFVZaEhpMEQ2RWRubXlqYVM4dkNqTW0zREJ1RV9RZzhSN1FLLTI1a0xEbUg3bG1JU0t0dmY5a1JhLXFtQWVKSHNDVzVNS1ZOU0NEc3JReExKVjY5TDNZdEVSc1QxMl9kSkh3Z2M0SEFLUUJ4R1VTYzFxeHF1QW5vVkNaZDNveFhVTGNwM2VvNU5MaHFvWlI5UlFR?oc=5",
+   "published": "2026-11-24T08:00:00.000Z",
    "source": "WITN",
    "sourceId": "sw-pasq",
    "tier": "independent",
-   "category": "crime",
+   "category": "other",
    "hidden": true,
    "places": [
     "Pasquotank"
    ],
    "summary": "",
-   "score": 14.3
+   "score": 7
   },
   {
-   "title": "New Life Academy (Elizabeth City, NC) Girls Basketball",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2ozMTVydGt0WFZUeUhSTHVWZUpUbVVQWXhISzVvZmhOc2ZzRTlvV3o5ZFhFMjZZb1dJYXVHdlRxX3c2NTN5dVNnV0RfSUx3UVFJR3VuZGNaMUhHMmRqeHI3VmNaeEpZaDBQVUlFOWp2NS1ORGE2emhWS0RSRFo0QjlfanR4U2N1Vi01azFn?oc=5",
-   "published": "2026-11-02T16:27:43.000Z",
-   "source": "MaxPreps",
+   "title": "Man dies in damaged boat found partially submerged on Pasquotank River",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjBiQ2JpcEg0V3BkZ25qZ2h5bms2dW1ETGY1MUsxeWdTSE9UZlNHOEZVTUNnaHVScTBOWEtSQ014VVZ2NmtrYzNGeEFOMUpXRUk4T3FmeHhLLUJCZ3ZiMkZLYTFIRkNvUHp6QlR2eEU0dWxibG5XTUFhTEthTUFhYTZvM0xlVURQNXFsUVZiaEM0b2lOV0xLZ05DdnlqZy1sZmJ1Y1NWWUc1Y1By0gGyAUFVX3lxTE1jYWFrbzdVQlhPcjN6YUxaajZLeHVXeWJkYzhiZGlaTkp5Y0JfOHRsMUE4YlhDcFF6ejc1MWJkRkFwenRldnpRYm5NVXI2RloyeGU0aHRfLUFLcVRTUGxfN2tSRmE4T3VPaVNIaEgtTl9XWmpWWEdoRjBHbWs1Mmw2MWFfV19kNE00Nk93Y0s1NnY4MUs1MU83WFAyUU1uUjNXOXc4M00yZG5UbzhvVnhpYVE?oc=5",
+   "published": "2026-11-24T08:00:00.000Z",
+   "source": "WAVY.com",
    "sourceId": "sw-pasq",
    "tier": "independent",
-   "category": "sports",
+   "category": "other",
    "hidden": true,
    "places": [
     "Pasquotank"
    ],
    "summary": "",
-   "score": 14.2
+   "score": 7
   },
   {
-   "title": "Schedule - Pasquotank County Panthers (Elizabeth City, NC) Football 26-27",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVk0Q2c2akNfanNEbzlzT3dCU21nSVlOU3Z5VDJjcUxyeUJWQmNUYU1LZ3h6aVRNV2ZRNXZMYXlhVTZlUFZzbnVkQk80VEFNMkg0bWxwNkJjTVkwb2c3a1ZrMmtCWDF2SGFoclJudGNMUmxDT05XZm1selFlRDJhOFA0UDFjRE9HME5OVHJvX1hUQQ?oc=5",
-   "published": "2026-11-02T01:27:40.000Z",
-   "source": "MaxPreps",
+   "title": "WTKR's \"Let's Talk\" visits Elizabeth City to hear residents' priorities",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeV9mTGxSMmo2U0ZCV3c4SjdacXh4Q0dnR0hxN0hHc081M1FxeUNoY0hvV3pOQl9YajdhQWRPeTlHQzVLYWpxeFlXYlY1Z2IzRFd2Nmw1Z2p5QmxrYnBTNllwYWJkWXFudDdVZW85eG1iQko5WlZySkNLSml4dXFyQmxPNkFZUzZBUjB5R3ZQTEFHT3VEcjkteWRyUUgybUx6Rm5ZUDRJQW82c0hLcmxOYUdRQVdJSVpNbGxpREdWSGZBMmhabTc3MnNPYmlkSE9RcUFr?oc=5",
+   "published": "2026-11-18T08:00:00.000Z",
+   "source": "WTKR",
    "sourceId": "sw-pasq",
    "tier": "independent",
-   "category": "sports",
+   "category": "other",
    "hidden": true,
    "places": [
     "Pasquotank"
    ],
    "summary": "",
-   "score": 13.6
+   "score": 7
   },
   {
-   "title": "Hertford County vs South Central - Boys Junior Varsity Basketball 11/24/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnR6dDVIWVhLWVc5TGFfaUc3a2RrbWZKbTlTaFpQWnc2WmpyQmtJakZBcnJQcnVySzdvbVFJWG1lWUdaRTVZWWFvTlluVEFldDNXTTYtWlV3V0dfX2RVUE8wRzZPVkdDc3lpQ09qNXJ2R19kMHA5ZzdvVnVGOHRHbHFVTmZ4aDZHUlh1Ti1Edks?oc=5",
-   "published": "2026-11-01T19:16:01.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
+   "title": "Suffolk treasurer, Va. Department of the Treasury host 2 unclaimed property events",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWc5UmtxRS13NFQ3MjVfbEhRckZyWmVSUkpzTnV5ZXoxbDJic085bWZpdVJSZHc0Q08xZzVOeFFId2FfelpmNlpuZjNHdldlNVREYllyblhEZ1FuTEd4bkRiSWpJendtYmcza3YyQ0JRSjBoLTlzUGFmdXkyUHl5Sl9lX0ZhWHJzV3hyNFZISThMMGNXQzROVlJmM1lmRjdoUV9KUFRqMWwzbzVHMVHSAbMBQVVfeXFMTmVtcmVEOTQ3RElOZUd1TVVSNUdQSGg5MlNRd05DektyWDZoQzlsZ2kwc0Y2VldnTVBVNTVqZ0NLQy1iRTNnRDFHNlVVZEFXdzcyN3NZOEl0b3p5T2htNFFrU3c1OXZ3bnVfY0tTLWYxTGlRbjg0REUwQVYwdU8zcGc4MHo0ekt1NU5TWERlZXZiMjFUTU1XNnFjMEFfXy1MUlNoNkZsa0Z1amhLZG8yV2FOMmM?oc=5",
+   "published": "2026-11-18T08:00:00.000Z",
+   "source": "WAVY.com",
+   "sourceId": "sw-gateway",
    "tier": "independent",
-   "category": "sports",
+   "category": "other",
    "hidden": true,
    "places": [
-    "Hertford"
+    "Gateway"
    ],
    "summary": "",
-   "score": 13.4
+   "score": 7
   },
   {
-   "title": "Roxobel man arrested after 2025 Bertie County drive-by shooting",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb19OYTFac0dSaXFnTTJlZ202VWhwbUdwR3VZd1c2VndhX2NiRklkcnNvM1BJeXV4WG5kdlZGYlI0Vnk5Y0RkQnNwQ2tySnEyUFNEUkdYODE3b1RhYTFLTFBuU3JLekNkb0k5UjQzaXdUbVRZZHM3UE50QVRGa2lndHVfby1XeXBKeF8xY3hQZ1pJZC1RLUozMVBrMkrSAbABQVVfeXFMTkNiYnhvMlZuT2pXZkJldFR1cms1WndSLVFfT2l1dVRUZFVpY083NE5vb2NFbEdLT1VWSlZDM2RaNHkzQWZrS0lZUlN6Yk5FZXJmN3prQnA2YzlTcC1oN0VKR2I4T0VUZ284dGU2RlBpUXM5ckxDcVVBdlQxR1B1Q1VjOHF0LUlRZjNac3lvTUNGaktLT0R3TUZPLTJsNFZ5MUFBR2paODlKM1NlSDZYQUI?oc=5",
-   "published": "2026-11-01T14:54:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-bertie",
+   "title": "Suffolk hosts free events to help residents find unclaimed property",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTnJtMUt2OVdKZEZvNXVMNGwwV2FoZm5HamNmY1BDVTBneHdoa2ZRNzREOE1tQmttSERERXhuVDV6ZDdlXzJYellZM1ZqWGZvdmRNb0pVZlZkVFBuSE8zbnRMSmpHMEhaa2hlbEgxazVLTVJaMFFOVGhZSTRiWm85YkZmWTBWSVgwSGhuLXNiSHJtajVsOHo3dW5OTXZRcUc1VXJKVzJJMy1BWVl3SnhQSzY3NS1POU5VeVEydEdGLXFxOUpQbHA2MC1NT3ZwSG1GaElaclY3WmlhblRURDBVQ3E0dEVQcTFta2NfeU5GREJPaUVuTmV4SXA5VXE?oc=5",
+   "published": "2026-11-18T08:00:00.000Z",
+   "source": "13newsnow.com",
+   "sourceId": "sw-gateway",
    "tier": "independent",
-   "category": "crime",
+   "category": "other",
    "hidden": true,
    "places": [
-    "Bertie"
+    "Gateway"
    ],
    "summary": "",
-   "score": 13.2
+   "score": 7
   },
   {
-   "title": "Gates County vs North Duplin - Boys Varsity Football 11/13/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2RjRGc4TEI3RXV4Tld2RkRxTy1HeTZIQ05nTVpTRzV2VkhZSENGNV82NUkzRzBZVWxfYk1lOThjd3BzdjRidDlxUExkQnh0emg1V1lIQVRLdjA4VVhEVlRWd2tQUUdEeFFHZFQtZjd0LUlhVjJtemlDSVJKd1dSdTdZcHFSYUlidU81WDJKOGo?oc=5",
-   "published": "2026-11-01T13:46:40.000Z",
-   "source": "NFHS Network",
+   "title": "Gates County Basketball Roster (2026-27)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSm0tU3Y3Q3hKVjdSQjBQOU04aXAtU2JPLXFTZXVtN3BJc0haaGFaSDZqbXo4TjRxZ09jNDkyWGlsSWRKM0prRnRrMFVpWDN1UV9jMDRuZUNPcDI5TjVudUdMSkFPMVF1bHN6WkhZbzRIYjdIendFcTlUQnJqUGp3SVozNzdxbmM3?oc=5",
+   "published": "2026-12-03T08:00:00.000Z",
+   "source": "MaxPreps",
    "sourceId": "sw-perq",
    "tier": "independent",
    "category": "sports",
    "hidden": true,
    "places": [
     "Gates"
-   ],
-   "summary": "",
-   "score": 13.1
-  },
-  {
-   "title": "Hertford County vs Away - Boys Varsity Football 11/13/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVZEcEduNHlOemJ1SU5KMTZGLWw1TWt6clJhZm85eGZlbjl0aGNJR3dsNlRxeGw1TFNyTU5fc2FJcUZVZUo3T18xVHZKbVh0MEd5cGVrMzlMUzNDUDYwdEYzalJ6ZGxnVUQxYnhWN3N5dkpRLW9FUGZMU2lyYlkxS0dvSW1DUFJkWEZYZFd6Mno?oc=5",
-   "published": "2026-10-31T22:41:31.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 12.5
-  },
-  {
-   "title": "Martin County vs Away - Boys Varsity Football 11/06/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1lZR1BldEtWem1zbGZMRHlYdGVvMFpISE9pY0Z4VGdNbnM3OHhUSVZCZHFHZF9ydWk3VTAzVTJRUm1SS3BSOTFSdklnaXJLX1daZkJXMk0yemFKUzJCMU81RjRZRlBYTTZTSzZuLWVyTmVVSms4VmFtVUVOM0lNdHl3a0NmdHpoSVpqSms4cjdHams?oc=5",
-   "published": "2026-10-31T17:34:52.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 12.3
-  },
-  {
-   "title": "Duo facing fentanyl charges in Beaufort County",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFlwbXZONHhlb1d6dHl1Vm1QZTNudE9kRk1NSllsRjhiZjZhRUxNZThPZkJicWI1OFEyQ2JuU0RkV0czWmlrREY0N3JENHVOTkd2MU9DX084aGNIeVpwdGRaemJGRU92cVVpWVJVMWVwRkZDOWE5UXk3TjQ5SjhzOUlR0gGWAUFVX3lxTFBPZUJYbnh5Z0YtSmhPMGgtY3ZNUW9xaE9oalZWUV9VeG1sYUw0VEFnSEtpTzJBd3ZUQnp4eVhRWEVsNGZCOWFNaVN3OXIxZnNRWmdnOEE1SVl6NG5DS1VXMWZkRV9JLUlfSjBBU1B5SWNfal80OEo5czh3Um5jbHA3clFyT2c3T1N3N3dUWnU5VFh4OGE3Zw?oc=5",
-   "published": "2026-10-28T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-beaufort",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Beaufort"
-   ],
-   "summary": "",
-   "score": 11.9
-  },
-  {
-   "title": "Schedule - Perquimans County Pirates (Hertford, NC) Football 26-27",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcGNwZ0NfMi1Pd0pOV1RaX04wR0l0eEpTcFNTSWpmaGFWNmJlS0pjaGdmMDZQbkQ1SW9iVnFqbVNwRFh0emZiVnZieFBVbjc3bmdRZ0tuRXU3ZHpfWm4tS0ZNZ3VTaElaNVhiSGhnU0hhdTIyQ2NYWWNnMFJYNk9BRFI5cHdodUJf?oc=5",
-   "published": "2026-10-31T02:06:38.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-perq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Perquimans",
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 11.7
-  },
-  {
-   "title": "Edenton Town Councilor Coston arrested for second time",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVFM1eGlaQWJXVUltNXdBQTJVeDdXQjdHVjNUQlUySVhPMk1qM0NEaWowTnQzVDJFTTVIOGYwX2JqenJTdTZScE12VXFnTFFYcmJTU0lQc1JDRm1IRjRKc3ZLbE5GckwyYmtuMVQwamdodUlpTmVKSnhwX1d5dlp1TTlXYXVHTXJfeENKOS14SXdiSUlEWmNGdWlkOUNSQ0VPS2h0Q1F6SDRiOVRXQVhmSGxpYko3NFlyYW5IOTJjWnNGUTNWSE83elkxUTFqOExUUDVZS1pPWFZ3djB1?oc=5",
-   "published": "2026-10-28T19:45:00.000Z",
-   "source": "The Daily Advance (Elizabeth City)",
-   "sourceId": "dailyadvance",
-   "tier": "local-print",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 11.4
-  },
-  {
-   "title": "John Hood: North Carolina should challenge the Imperial City",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPS29GSExDSk02SHRRY3lRUGZweXpnekVBdHhqbVd1MlJ0OG1yZ09IZmluc01MVzhyYnc5dlB4Z3c3ZW5TZ1YzNUNFU1NEQXJ2OW11MWN1MkFwU0N5RGdzZDNBVnVQTVlMdUVib1FGdVRZdDJ1UzNpN3V3VkR2ZkxxaXZOeWx0VkxyRzhoXzJLdXQ0X1gxUXdWbUZ3eTBzZVQxaUZSZFNNcnU0Q29DVDE5X05kdDJJMmtkdGxhWjlZVDlaZ3UxMjlWVnRoZmJBZ21xVUZxdnhlUkJDOVNnLWpkbzhReWEtQ3JEUHRPdlFDM0hxdzRMN2ZYZzcxTQ?oc=5",
-   "published": "2026-10-25T07:00:00.000Z",
-   "source": "The Daily Advance (Elizabeth City)",
-   "sourceId": "dailyadvance",
-   "tier": "local-print",
-   "category": "other",
-   "hidden": true,
-   "places": [],
-   "summary": "",
-   "score": 10.9
-  },
-  {
-   "title": "Videos - Bertie Falcons (Windsor, NC) Football",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmNRdkdHaGx3T2hzZ2dsY0hUaUVYb2UzVmZfNkJOdWJ3WHVZTWJaMExqWEZOYUEyVk92cEpFaVZfd0JsQkgyVGNzbV9wVG90WG1VVWJwU0JNRmVhZXFjY3hJam5JdDdKNzVxdDJNVzRkRFYyeHlnd2EyUzk3bERpWVNmVjZwT2dnZmZUdGRDX3hVdmJlWFA0TEtITHZjN1R6MHltZTVUUkVUbHRpY2ZMa3Z4R2dMNUl3LUE?oc=5",
-   "published": "2026-10-30T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 10.9
-  },
-  {
-   "title": "Perquimans County High School (Hertford, NC) Football",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvSkVwUzk5TnpIdjZndWVLSjZkTXZlckc1YzFEY2hVclJnRDBRQm1jWENXTE5ySEpHOGd6R0hGMVE0d0dSaDZRWno0R21fWV9xdGtBdEc4TXdMTTRVLVJKTXZyb0diTHU2TjVySURkVXpDQlh0Q25QNmxUV1M?oc=5",
-   "published": "2026-10-30T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Perquimans",
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 10.9
-  },
-  {
-   "title": "Bertie High School (Windsor, NC) Football",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wcmw4Tmo1dS1HU1JtMEowaVc3eTdGZ0dKZkxwWncySnA3UzQ5WlVkUTlYQU9oQ2JYdHUwM3E2ZmRvTjJfT0JZMnpENG5aMWRGZXQybTg3WU9vZ2dpUDZ5cU8zUjllR0J3Y1JPLQ?oc=5",
-   "published": "2026-10-30T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 10.9
-  },
-  {
-   "title": "Martin County vs Hertford County - Boys Varsity Football 10/30/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZW9oWUVQYV9Za1hXNkxHRU9qekxKYVZVZGdwa2oyejNtUVJMVDc4ZDVNa045NEV2WW5zMkFzeThJSGRjdUU0Y240RlpMR3UtZDltT2xDMU9Tangtd1NrOFRPSGtIbWxaazVrTG8wbGw1NzQ3V01jLUw0RUF5VGlyRlMzLVlEMXlib1Rjem9RMVVvUWc?oc=5",
-   "published": "2026-10-30T06:12:37.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford",
-    "Martin"
-   ],
-   "summary": "",
-   "score": 10.8
-  },
-  {
-   "title": "Hertford County vs Bertie - Boys Junior Varsity Basketball 01/30/2027 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzFLNFpKb3BialJheU15eUsxWHJId1NJWWpnZU5HcXJXY09KQVU2RVlodWZ1eEt3REw2c3BPbEhUN0ZuRDd1LV9za0ZqM1k4aDBMVEdzUW55VnhwWTRDS29lQ01uUDlNXzl3dENuSEdoVks5ZzFQcEw0Q2hsRWk1WDVwTERXaUVKVlAxLUNENVQ?oc=5",
-   "published": "2026-10-30T00:47:20.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford",
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 10.6
-  },
-  {
-   "title": "Schedule - Pasquotank County Panthers (Elizabeth City, NC) Soccer 26-27",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeGNZazI3ZmJLeVR6bWRoUWtqMjcxNjZlb1lsR0F5VjkxQzJvWjJ0V3Z3OHZ4Vmh1RVdUa09zUzQ5NTVGc3pWRlROODlDOGVXMTlqTmRMbzJsdmQ1cmZhaE9uWS1ldzBibWNoWmwxYXh1My1XeDVIeDZEbTgwTG9Jb1U2OWswcmVLNHkxb3hnUQ?oc=5",
-   "published": "2026-10-29T02:00:31.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 9.6
-  },
-  {
-   "title": "Schedule - Pasquotank County Panthers (Elizabeth City, NC) Girls Basketball 26-27",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlpuUHd2YTJsbGg4cWF3TjRkZGdQYkxZSzZuSUhmczNQTGNadFBLYkxZdE9vdlZCSlVHMVY1Q1Y2REJCVFR1ZGxXVDRqN2JFNjYwVnZlNWx0SWZZRVlqRlpJZElXM3dpQWVrSVRZLVhzSWFaQ0xzdnRTUU9OWnZzbllnZnpFMDhXTm9VYlNuRDlGM1FpRll3a3JSYmk?oc=5",
-   "published": "2026-10-28T17:14:11.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 9.3
-  },
-  {
-   "title": "Videos - Holmes Aces (Edenton, NC) Soccer",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQakVzRVhWZHRybzFuN0RnVG1TXzRBckR6Rld4MHNqckhsQnM5OGhRWktqYnZMeEc0d0VjUUtWY0otRklvWTJvdnExSmNjZDZ2M3dGLVRoS0FiS1d0RG9fTHFNTmdoam1ZNUpQb1ZCWHFveHhaVkVsN3d3Qjc4cF9fZw?oc=5",
-   "published": "2026-10-28T12:52:31.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-chowan",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 9.1
-  },
-  {
-   "title": "Pasquotank extends NAI Tri contract for a third time",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1RoTDlQQnp5dFR3VERCS0ItN0g5OXJ0Ymxjb3BDeWNFSlViZzZoM1ZOR2lKM0xsT3VQS0w5dV9DS3MzN0gxaHFqRDRvTW1TbHlJSE9mLXFRZ0c2RlVjSkRmRzJfcHdseHNxWEthYzBKMm1zQXQzaFZ1U3Zjbmh3ckZleGJZZVd2YU1uQ1ZuSy1GQjA5SkJOVUs0RndVVzNmZFJZaWdWbmdDTEs3Z01WaDZrbm9WeTFNQmpVX1Y3U0JqRG9BMld2R0tndUJYcHpQbEF6Q19LNVhYQQ?oc=5",
-   "published": "2026-10-21T07:00:00.000Z",
-   "source": "The Daily Advance (Elizabeth City)",
-   "sourceId": "dailyadvance",
-   "tier": "local-print",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 9
-  },
-  {
-   "title": "Belhaven names Tim Wenzel interim Police Chief",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53Zkw5N0dvVk5ydV83NTV1Z0JiTlBSN2R2MG5JMlEzVTZOVWo1dkdLSmhJTGNjQjRFYmR6UjBnY2pwcmNRSDNVR1VMdnVSWl9RT1g4bWRDVllCU25pOUJxeGVSMXNVRXJFTE1aSm9wZjlHeGl2dGlldUVfdDlWQdIBgwFBVV95cUxQTDZjUko2dmVUUGFfWXhRZ29GRF8tQ2RJNkVWTnJhaFpsTGhPeVVzZ0xiZkprczJCZ0ZjODNMQ0o2MGVmQXZ4S2Q0YU5kWUYxRTh3V1FrZEhwM3dqSHlPSW9SOUxndHNUSW5qUUFZaEt1ZWxkUjZieXpIbjVuMUdISlEtUQ?oc=5",
-   "published": "2026-10-23T07:00:00.000Z",
-   "source": "WNCT (Greenville, NC)",
-   "sourceId": "wnct",
-   "tier": "local-tv",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Beaufort"
-   ],
-   "summary": "",
-   "score": 9
-  },
-  {
-   "title": "Holmes High School (Edenton, NC) Soccer",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjTkw1dUcwRG5xblRuTWFlV2dmN185QUw2OVNoSFFUWVFrWVhiU1hZNF9fYXkwUGFSRmM3QzlTQmJzTUpLTk15S3lkeHk3VWs0V0FUR1pTWWhtMG5uMTVMTDNXWURzaTVFWXNTOHcwTQ?oc=5",
-   "published": "2026-10-28T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-chowan",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 8.9
-  },
-  {
-   "title": "Middle School Football Martin County High School - 10/28/2026 | Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWG9hcTEtc2dNRGw5V1lmaXZFbWRoMFM2aDh5S3FRdU1Ib2tMX1BGZ20xcTlBWjRWOXJfbUo3V011U2dZTzVYWVdyQmlCa1BCbXlSaEV3aThFYndxN1ozWUpseEtZdERKUGhCVU5jZ2c2Qnp3NFhwVTZHQnFCODNWcFpPanpkUGMydEVmaU5jZFVLZGs?oc=5",
-   "published": "2026-10-28T07:00:00.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 8.9
-  },
-  {
-   "title": "New Life Academy (Elizabeth City, NC) Basketball",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU01OdXo0V1hacUw5WkJHUktpTTNVOHg5SElzakgteFVMMENOdkRWX1pFcFdVNzFDeTE5RkEtRHpYVWdneUhLVkdMM0RNYTNGVk1FS2hiQ3pTc0ZlU3A4RE41RmNCdzVZZm9GQjNlNnNNTjdyeHlQNFJWT09aSTJqcS1TMzZvZw?oc=5",
-   "published": "2026-10-28T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 8.9
-  },
-  {
-   "title": "Hertford County vs Away - Girls Varsity Basketball 02/08/2027 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWFZLa2pCNlRRMWV2QmUwNktvelExQlZTRVlsLXUyYk82VTJVdVFEbEMtS091d0xjeVpQczJiMl9RMlB3cllfU0U1dkE5dGRaVDNYRHdheEdRb1BiNlQ3VjZ2cThQdk9MTHpUQk92WGJPQmo3d3NnS01uR2h6OGdqcWhoc0NZc0tpMkdTN3UyMzQ?oc=5",
-   "published": "2026-10-27T08:06:21.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 7.9
-  },
-  {
-   "title": "Martin County vs Away - Boys Varsity Soccer 10/26/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbnRrdVRweGJTOGI5bllNOHZnZGtXNGdhMzJzaEdWZjJFTVljQm1HOFhfTXFvWmNCb1VvYVlmbXJaSFdFQ2s3eVpwVzlKaHhwRDZsZzJTTVdYYmpvYjZhdjFSX1VVTEJWSVB2WENaMmRubWpOOXRubEt5NmlrZU9jMlRTaWFranU0Y3ZobS1tSURSa0E?oc=5",
-   "published": "2026-10-26T21:00:00.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 7.4
-  },
-  {
-   "title": "Hertford County vs Pasquotank Co. - Boys Junior Varsity Basketball 01/08/2027 | Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb3l3dW91UXgySmkzNHNYTlNvRUJLMmxxYWtJdjktczFwSW54akN6amt4TlY3REFjMnVOejAzVk14ckRrRnhTbkpiMkZXSGpOTnlxUmFndXB1emNQYVM2MWc4STFxcEdkQk1rQ0VyU3FYMG1jQm1yUEEzOUN6VkpGejlMWWlYRmRlSFpMelZXMHE?oc=5",
-   "published": "2026-10-26T15:00:23.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank",
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 7.2
-  },
-  {
-   "title": "Gov. Stein talks NC 12 solutions during Edenton visit",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWG1BWl9NOXFIWERjcWV4V1hCVFkyaHk4SXRDRlRHSFJkZklwSVRGQXd1SFBYdFljXzZKZV93Y1puXzJrWWxZUGp2UUt6MU5xNU5lcW00SzdCbGszeS1OYUpKa3FTclRyVmNjd09nY2doajZaaUFOd2JKQ2pvQ21ISC1naGdzWFgxTVgyMTJuUWYwOHRhOFBMS2x30gGfAUFVX3lxTE12VjVoUG04NzN3Z3pxQjU5NHhBWGdFSl9jLURIZlJxbW5QV2k3S094aXlhXzE0X21VUndBV3Z5YWE0SXFZR01sQ1gwTGc2aThMeWRLN09oUUx3NUpDSnZtd0ZQOXYwNmEteV9LSFFSNWU5Q0dTZlJoV0RjbE5MaW5pakp5Tkp3Q2dVa3k0a3pKMDlwZGxuRVIwNWZMbkE0RQ?oc=5",
-   "published": "2026-10-20T07:00:00.000Z",
-   "source": "WAVY.com",
-   "sourceId": "sw-chowan",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Whiskey Project Group Opens Edenton, NC Boat Plant",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXdnem1vNlhWcjFjMG84WmQ5ZHJZbjVlOHV4aVJKZ3RET3RaOGM0Y2R6SjRkN0N4ZVh5d29qNVNsT3RfYUJkdUJpSlluOG8wUHJQWjRYeF9INUdNVTctbndORVhIUGdxbnk3RzI5c3IyT0U2T1BRVXRySW1qdUZoTG1DVW5Ha3BvM2dnZnp1dUFra1B1ell2R3pnZ0k4bE9EWlRWQ2Z6Zw?oc=5",
-   "published": "2026-10-21T07:00:00.000Z",
-   "source": "Hoodline",
-   "sourceId": "sw-chowan",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Edenton DMV driver license office closes Friday for repairs",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMHpTSzdJOG5FTEFUVHJoak9qOG05clhJRmZpX3pXcFlOYTJ3bm5EdnR6ako5eDgzODV0T0VhODlYdzdsMk92OURaUzBVVzhTYVh1Z1NtQlhDQkhlVGpTdzVXYkkyWW1oWENfMEdLZXdLMEJfVU1YbS1YdVZad2NfWXVpOHhaTTdKbUNHSmRHTVRkYTg?oc=5",
-   "published": "2026-10-09T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-chowan",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Edenton Driver License Office closed indefinitely for repairs",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOai1TRUozMWd6dEFnUFZYcW94SjJDcUVrd1dJMGNzUVRjQkZ3TkxZV0VxcFVBdnFleEdYWTFKRGJYS3p0TnljV2NBUnJ4Z3J2TnJKSVpfQ3p0VlNoNHNLQ3FmY3psRmhMUS05UGFjZW82XzVOSXJGd0dMeGtoQkhhSzNfS1hIXzh2MzZIZ2pCNmcwR0k3SGJMQmZTRUhmQTdkdjFMTVVB0gGrAUFVX3lxTE1mRFc2NWRIdVpRUDV3ZUJSSkRpdWs4cVc5c25sbnhKQ1Nha29WVXlzd0k4cmNmb3ZCUGlHOWNtQnM4LVhhVnFHSmZqSGVsM2E0UXJxMUZrcHhEWVM1VnFGeV9JUmdaNG1TdHQ3VVFnN04zRXlfczRNYmliOHZGR21pWkpWV0Vld2Jya09wM1AyZUpnTVg1Y2F5WmVaR1haRTJSU0ttWlE0bmJ4UQ?oc=5",
-   "published": "2026-10-10T07:00:00.000Z",
-   "source": "WAVY.com",
-   "sourceId": "sw-chowan",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Free fraud prevention event set for Oct. 29 in Beaufort County",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHlYZkpRT2xZWjJUTFdnVnNTek50aG9XR0pwQ2FPa2o3S1ROdmxyRExKM2FadVVOYjVjb3JFdHRwR2VFR1lqQlhhWTJwVERnYnJvX3hud0FNdk84d0dTcVp6TURKN2RwQzlkR0dqSlJXREdrQXRFSU1fWWtWT25tSw?oc=5",
-   "published": "2026-10-23T07:00:00.000Z",
-   "source": "AOL.com",
-   "sourceId": "sw-beaufort",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Beaufort"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Family raises concerns about cemetery upkeep in Beaufort County",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWVmc1E2YWxEbFZHX2NWb09YSHlPRkdYTkpuMmxSZnoyZ2ZGYlRiallkc0h6U3hXLVZ0WjlMdHlRNUtUWjBGallUNTJqVWJfOWp2MFVJZ1dOQW9yYzZwS1M1UUpNNHlObzdaajREaWZia1gyMkpYcDhqTk5TV3ozM0pHUGFONjFMdkczUGJWZkpmWjZaVDRGatIBrAFBVV95cUxOX2VTTFZTOFIyWEVYZG1TbHlIc3BCMmVZeENQOHBILVFaSEIyU3ZraUd0MHZ3cERYX2V0bWdDWnF4QkpZVzZlMmZ2cmFSSC1vanEyX1pqU0xvTkFWMnUwSjhzTkRVcENyTC1NWVhwM2Z3R2VEYnVMRlR2Smw3NDlYU0VzakdtT2tFcG12b09VWm1hQXhpRlZFb01ma0FWajhQYl82dV9wTFQtdUFY?oc=5",
-   "published": "2026-10-12T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-beaufort",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Beaufort"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Early voting opens Oct. 15 - Roanoke-Chowan News-Herald",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObDg0bXZaNzUxbG0yRTJmWTNsS29WbXBzTHUzRHI0T3ZLS1l0c0JtU19xckVuZEk2VHdXYWcyaDFpR19VVjFFTkkzMGNMdFYzd1puclJJNmszTFd3Mk9mQU1wMFpCOEgzNE5fRWhnRzBzNUdxMTAxRHZsYVhHQncyYi02OENQcG8?oc=5",
-   "published": "2026-10-13T07:00:00.000Z",
-   "source": "Roanoke-Chowan News-Herald",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Early voting begins in Bertie County next Thursday",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZkZianpDbHNyc09Ta213dlBmSUpuM0tqcWZWNVJGdUJCbk44MDRLb0xyRkNCaS1RX19VOVVGZ01XVUliNWZYY0VyTGI1SzZZems4WEVvc2ppajY4cGZOUzRmU1FHdkdhUXFyX2hQNFo1aUpXMWY1ejZaR2RFd3hFaGlkdGtMUnBGaUZBUXQ1cG5nZm9FUVFnYXNrWFBzUG5ZbzJCMEtxeXREZjJqQlFrT3hYYzRrXzYtWnpkYnN6ZjhuSC1TMjBLU2Rhd0RCOGVsVzJ3bnc0dXRCTVlNRnhUMA?oc=5",
-   "published": "2026-10-09T07:00:00.000Z",
-   "source": "dailyadvance.com",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Bertie County receives $1 million grant from USDA",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOTlLUXBFdHNvTlg5VVVzaDd5ZnpyYzNwSDIta2hqbjdVYzJENXl2M1hoWm9DOThfci1ZT2stUk8wZmdRanpNX21RUFQ5Skd5VnhXMS1kWGlqNVl5bVotNi1nNDhjMzlkaDhzNHVjeFhDTzAtUE9JQ25sOFFtZzVmVzBB?oc=5",
-   "published": "2026-10-15T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Bertie County EMS joins Edgecombe Community College mass-casualty drill",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXpTcXFTbVluem5LeWxIbE01VlVCQkpYWDFKeUFpTDVNWjRVazZsOGZkMWY1M3JkSG1EREtNUUYxUWpHZWFPSDRNVkczQTVZeDVGbTd3RXVjbEk3eWR5TEFuRWNiUFZFY1Z2RmNGRTFXUDZQdXltSENMWEttWGQ2UlUtX2IzOG44cXhCdzA1aE9HOHFVWEZpaHktMFpkZnVfLVln?oc=5",
-   "published": "2026-10-08T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Two in custody after high-speed chase through Bertie and Chowan County",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc2RrYWlJenp2M2l6SGViazNfYk5hSEp6Ry05OGlGOFIyM3VNclFnNUxKVmJZMW9scUNGUWZiSEYzVWNiZHEzdzhDMXE2WUdLT1pfTmQ5a1hHSXQ3dXFiNjlnZVNFRkJMbmZ5cm1adkdiOEZMRmIzcF9hV0dQMTdEUlNTZjlzd3RNY2I3ck9lT1JfVDE0MjFWdDN0NkRFZ9IBowFBVV95cUxQaEV4S2V4S29mQUxaRWJEdC00OXhqU3hyMG9HbUw3cUpGY2oteEFlc2tqTERqcjRTZEFDYWp4ZWxfb3FQS1ZkTmVPOXE5U2lkSXowSEpCSlVnMzhYZnlrQ2NwLUE1Wm01U3Q2ZHVibUNWdHZUWGFZT1Npc2FBUW13OWg0ZWozMDBGMlctZUphR2o0dE5nRS16eG9GanFjN3ZyR1RJ?oc=5",
-   "published": "2026-10-12T07:00:00.000Z",
-   "source": "WNCT",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Chowan",
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Power plant plans are not a novelty in Hertford County - Roanoke-Chowan News-Herald",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWF5U0RSWHk2SVVoNThaU0VobHJJQ3J3VzN0OFJrWWg5V3FwbXRqWmlYR0lxcUs2Z1JocmZsRHU3SjRsOURQQUpfWXN4aUNoNFBDdVd3cmhydVp1UmxaVnNRWjVudnhlMklQc0R6aVpIQnpJU05OOHEyX1hzR0ZBYzNWdHljQUVsZURiS3lVSEVwem9pYTUzQ0FOX0hUUFQwNzhQYlNtejVUaXZrRHc?oc=5",
-   "published": "2026-10-20T07:00:00.000Z",
-   "source": "Roanoke-Chowan News-Herald",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "ECU Health receives $25 million to help restore Martin County hospital services",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZEFQZ2ZUams4aTkxNllwdGV6ZmJmWnVzejV1WVBUR09seUl3SWhRMF9ZbWNqSW5BSnhpUk5LS1FKNHBTSi1IZ19XUmE3Tjd2U3hGRWVna0xVXzJvUTVURWFUTmEyTWd3NTI5b2ZFOGtwS3hobzNaSTZFZzVCOXZCYWktbzBnM3JsaVVVcll5MWVKRHg3dTN5U05JY0JQaTFFMVR6bUtn?oc=5",
-   "published": "2026-10-09T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "ECU Health receives funding for new rural emergency hospital in Martin County",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeVVTVmNFOW9ib0NVcXh4dnRrbWIwajFMd1NNdTBaYW5YM1Vhbk84LV9tMWlWak1ZcUNPYVRVZ0NENERwazcxaTFULXRLRXhWbzcydmQ0S3FKeTk2Y19DclU0YVBPaEdxaGVUejlmbWtUVk0zaE52dW9XTkMzaGtUMW9pb0xpZDlTamRmeWN3MHhyeEpWdkNn0gGrAUFVX3lxTE1hLWM5czVZWmlKYTZmZTVSZnhMV05EcFcxZjRzN19ZQlFCeDZoNWFZYmJIVjE3d0tkaVotYVFfTFJleGFqb01PdE1mcFE3VjdFazB5RFlDS1A3TURUR3BFbk9UQUkxY1VOaE1iN0djSlRCemc1WXdhT21fTkRlWDlHcjQ2c3FLUlFwY1hSdTJCSDE3NEdSOFRQNlVnRGdZaXljTURnMzV2SzJMMA?oc=5",
-   "published": "2026-10-08T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Martin County Sheriff’s Office introduces scam prevention hotline",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa3VnUlJUeDl1QzZfakFNMkV0NUtRV3JSNzROb1RVZHJXTEhxTGJ4TUhKb2NKZXhxNGhpb2V2NUlocnVnRmlmRi1YZDBNWGlFVmkwVjJRSnlXRGhUWFFrdzVjOFdOMThWRGpHZmZLYVpfTGk3bWpidlB2MlVZTkRUUHo0MUh4NWM1MTJQeWczd3hodHQtY0V3Y1NSbFhvQdIBsgFBVV95cUxQQTJtU2xZcE1UWTJlNEl2bjIweXdiY01BZnNaRUFjRlRhbUE1eGtsdXJVYzZwMUNTUWZ3TjVCa1I5WW5wR3hMVHJJaU5adXUyRnE1aEZqcWJGd1pvaFN1bVozNGlpV2xfdV8wU3ZkYmVWNzVmNENQaTBaVnR2Wno3MmpNMTNld3dwZ2tXRkFDdmJoNENJNXlHeF9MTC1seHNkNVlsV25mQlptelEwU0RwSG9R?oc=5",
-   "published": "2026-10-21T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Woman faces charges in fatal Elizabeth City house fire",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFByNkw3dGt3THdyb0g5SDAzNldDNkRNZm90QUhwM3ZHcjVEU0gtRkZKRTZlS21UdnI2UUt2ZFdNWURWOEtvZ3hHVTBIQ1A0dGFPMUVhcXk3Ty1oZXVSa0l2SkQ1clZXd3JTUkJ1VEVrd2hsMDNzRUt5SkNpM2NTVGhXcG5zTVJuTEs2SVRjRU9HeGpqRHZHd1FpTW44YktvRVNVYmRoOEFCdktfTGln0gG0AUFVX3lxTE9aOXNqQ25sRGZXQ2laOFZaT1NrSWJZWkZIYzl5ODJXSHRFXzhlZ25nTnExdnRzMk5kb2sybUt6TS1YSjYzUHFKdmMwbzVEQUVheXh4aXg4S0lEcWdlSTdSMkZsWUxHOFBORWV5Q1hlbkRfZi1VY3dQcXhBZGEzUjZQSXd5Y1RYaE8xXzBOTGowN0JNNmVEUEoxRkdQV2NSVEx1WGZ2OGpTQk9MajFXNlRkaDRCTg?oc=5",
-   "published": "2026-10-14T07:00:00.000Z",
-   "source": "WAVY.com",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Taste of the Inner Banks returns to Chowan County",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeW5rNGo5UTFIanp5dmJUd3ZYUjZIY09PdkFhWU5zaTdKREZzZUxTLXY5TzFJN3JUVmJKVEZDSjRIN1hKdWlzNG5fbEdsTV9aWEpZanhpSEZZdXV2T1RJZHhzYjdNZTBqVml2cWJoaGQzOWtyaFhHMmpCY3FvVVg4NlppUFVxVVRZNHV0bElTRTROeVlibTZDSUhCT0M0SE5HcDJDMmNLSE1CVjM2TXVuQXQ5aHBaSnRrcUNPckNuZ3UtYV9pczNtLVI1RFhObXl4bFJGZGhVUGQ0ZVF1RlNF?oc=5",
-   "published": "2026-10-21T14:10:00.000Z",
-   "source": "dailyadvance.com",
-   "sourceId": "sw-albemarle",
-   "tier": "independent",
-   "category": "other",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 7
-  },
-  {
-   "title": "Hertford County vs First Flight - Boys Junior Varsity Football 10/26/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmVwbHppcGNZZnhQckkxbzU0Y3EyaU5WbzJPYkM1cFB0dHZQRmVKcE51ZzBsbFFnOUxYYklFeHBEckhrbE5RYzVLUG5TMFJHU252cnpLVHZ0YTRlWDVLV18xVE5UcEN6aGROeDVTaV9RdDFmZ2VYT2NMR1NLeXlGSk5ZbXNCUERnQmZkMFZlS2U?oc=5",
-   "published": "2026-10-26T07:00:00.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford"
    ],
    "summary": "",
    "score": 6.9
   },
   {
-   "title": "Schedule - Perquimans County Pirates (Hertford, NC) Volleyball 26-27",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQejRXVFNOSU5aR2dUNGtDMENVbXI5TlBEc08wSEtOdVNoNk0yRHliblNSS3JYYmYySm9OVm92UXBJeFBxZk1saXpJbmp4VURJRHN2OVJoWGRPRllsbUhGckRVSHpmeU45QjhQeVFUNThUV2ZOdU40MWJLZjk1eHlRcEtB?oc=5",
-   "published": "2026-10-26T00:55:53.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-perq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Perquimans",
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 6.6
-  },
-  {
-   "title": "Raffle Tickets & Red Solo Cup Challenge - 2026 Hoffer Flow Charity Golf Tournament",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeF9JZXRmUDc5TWtDNG9BTFY3UjkxVDZsTWNOc0U4Umt0WTdaUW16TEdIWU1GODN2RmNXNFcwWjE0LTJDWE1JZ0VJLU4zVkhJb1pGSVZhbXVnSU94Q0ZrS1hfTmRLbzNPU1Q3V1BXN2V2N2ROSzNseXEtZTV6eHp4OGdIMks0U3JFU01PY3ZXWkMtLVBBd25YSG1uR3pUcjF3SFpYRHRuNEdPUXZ6LWFnYnpnbHVtUQ?oc=5",
-   "published": "2026-10-16T07:00:00.000Z",
-   "source": "Albemarle Area United Way",
-   "sourceId": "unitedway",
-   "tier": "grassroots",
-   "category": "sports",
-   "hidden": true,
-   "places": [],
-   "summary": "",
-   "score": 6
-  },
-  {
-   "title": "Game Teaser: Varsity Football Bertie High School vs. Gates County High School Highlights",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2djBva0pOcl9VVjhzQllRUG14bVNaWk5CWXZYYzUwTzUxU2dCbmlUY050MGFEX3Myc3pBNFZXUFJrV3dxazJsMEd4M0FyZUV3MW1JNDJjXzljSHV4UUd6ekNn?oc=5",
-   "published": "2026-10-23T23:00:00.000Z",
+   "title": "Team Highlights: Varsity Boys Basketball Gates County High School vs. Cape Hatteras Secondary School - Gates County",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kWklMcWRXd3hsZzhDSXEydk5EaXRLSDJFUThXZUR4clUxUE03YjNBOHZqY2NTazAzZFlBVFZKWkNIbjVCekh6S3FIZmtoend1MElHVTVhRmVRNWRpTFRmTkhB?oc=5",
+   "published": "2026-12-02T23:45:00.000Z",
    "source": "NFHS Network",
    "sourceId": "sw-perq",
    "tier": "independent",
    "category": "sports",
    "hidden": true,
    "places": [
-    "Gates",
-    "Bertie"
+    "Gates"
    ],
    "summary": "",
-   "score": 4.5
+   "score": 6.6
   },
   {
-   "title": "Martin County JV Football @ Hertford County",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM2ZzandFNUZPcnJrYzVLZV9DTUk4T3d6R0NkbGJocHQwcGJNalA5TFluNWl2RnR6Ti1OZ0NlN3JhSkxBSzVYbGV1QWFSM1A4LUJsNDJBT1V4a3kxX3RrNHlQaEUxU3F5d2pNcnJOMzh1TFRiYlE1RFYxYW4zbGYtWUlpTGJicVhUQjl0ZFpQdHNYQm5EREQ2WFN2VUlTZlFad3pmT1NQNTFZclVCaU1ySlVydWhZVngyS1I3SnFYLW9FUVgwWjFvYTh2S3lYN2VtUTFQYVczMzdVMFhpN2VLV0RR?oc=5",
-   "published": "2026-10-23T18:14:56.000Z",
+   "title": "Perquimans County Basketball Roster (2026-27)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDluRUxUYUp5MUQ0Z0NuMGpuVzZ6U2xrVFJPVElyc2xLMklkVVV2LV9kUHJ1NEV2T2VsOGstUFJxanVrTEpNeE04MUV2Zk9tN08zczJrdVZtWFFNbmRpeDhOM1psYmtSNllqVmV3a1BTcTdmXzJzY2ltcGkyMFYxY3Jid2ZyTWM4?oc=5",
+   "published": "2026-12-02T16:36:03.000Z",
    "source": "MaxPreps",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans"
+   ],
+   "summary": "",
+   "score": 6.3
+  },
+  {
+   "title": "Winton ICE detention center reportedly takes first detainees in Hertford County",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KaFVpc2FIam9KbXBoNDJuNDFsZUxwdnloalkwTXlqSmNNSnZTRnExelp6WFpqV1RBZHJsd2VURXlMa1B3S01HbzRqV0o5R0lNYThwZlA5NTI1cTRUa1Z4SU1HY2plMVNENEpiQ0ktOUZtRlBa?oc=5",
+   "published": "2026-12-02T03:43:41.000Z",
+   "source": "The North Carolina Beat",
    "sourceId": "sw-hertford",
    "tier": "independent",
    "category": "sports",
    "hidden": true,
    "places": [
-    "Hertford",
-    "Martin"
+    "Hertford"
    ],
    "summary": "",
-   "score": 4.3
+   "score": 5.7
   },
   {
-   "title": "Juvenile charged in shooting at Edenton McDonald’s",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTlZWNHFtUWtoWDlEM3ZVZkx6bVdFbkVNaGQ2ZVZjbVZKQlB4LV93Qnc5NHFGV01ac2dScEd6djJydkJOOEZhbFJQbkctR3BuUldsRk5qUXU1d0RPTGJDZi1wN1ZrMEE5YlR5bUxXMlFKdjkwaVhRRTgzai16UDRkd3QtekRPUlR5X2hsTVdMaUc1cEZxLV90Sk4xdDN5LU1sbUZFVlh4RHpTdktIczVqbDJZSUhzdw?oc=5",
-   "published": "2026-10-18T07:00:00.000Z",
-   "source": "13newsnow.com",
-   "sourceId": "sw-chowan",
+   "title": "Pasquotank Shooting On Northside Road Ends With Suspect In Custody",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWHdEcV81cGl5a0o1bVpfVEl1OWRDN3ljSE42Y0lVSldrU3JqSE11azdBaWtXcHZEaHYydFFuN2k1Y1VwS3hvV3Q1Z2JvcVlMTzFZemphWkFFNUxlb0ROMzlLVWh5cS0xNlRwUmtXU3d1WGI4blMxOG8wVmIweXhKN19IR0JfWm5qZ2lPRW5VWjhwU3JHajl6X0hwMno?oc=5",
+   "published": "2026-12-01T14:28:04.000Z",
+   "source": "Hoodline",
+   "sourceId": "sw-pasq",
    "tier": "independent",
    "category": "crime",
    "hidden": true,
    "places": [
-    "Chowan"
+    "Pasquotank"
    ],
    "summary": "",
-   "score": 4
+   "score": 5.2
   },
   {
-   "title": "Police: Man seriously injured in shooting at Chowan County McDonald's, juvenile detained",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEdMYUJjTW1tOUo0WmNVWEs4VW5qQnlKXy14Y0NSWksybXVxZlU3QWp5MFB0T2JwRHVwaFRMSDRPU3BNSDI3cUdMZmhZTjVZbTA3c2VsQldiRHFIN2l1UW1TLTh5eTRGZUUtd1VtZGFQeUlUY01SRFV0eGg1ai01elVGQVN6bTNnUjM2SXhpNlNwUTRFMnpYWEZTVzFmYWlPNEpvVkVSbnM2R1cxVjdfOWg3SFVpczdpZVE?oc=5",
-   "published": "2026-10-18T07:00:00.000Z",
-   "source": "WRAL",
-   "sourceId": "sw-chowan",
+   "title": "SBI: former Bertie County deputy arrested after investigation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmg4bS13SEUtQ183cFNYcDZ5LXNHYWxjbHpqX3VJRHlFUTJlTmtQVkhDSFNFMU96Z2hYc2dWN1FpMkZ1eEl0RkZfeFdhU3BaX3ZrdzIzV29UTHBUSV80ay1wRTFsLWRYNG5ybzBlUVhxcS1FQVd0VDI0MmEySFFCaU9aMFJmUUFRT25QTkhn?oc=5",
+   "published": "2026-12-01T08:00:00.000Z",
+   "source": "Yahoo",
+   "sourceId": "sw-bertie",
    "tier": "independent",
    "category": "crime",
    "hidden": true,
    "places": [
-    "Chowan"
+    "Bertie"
    ],
    "summary": "",
-   "score": 4
+   "score": 4.9
   },
   {
-   "title": "Juvenile arrested after man shot multiple times at Edenton McDonald's: Police",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMV9BZ0U0ejhsY3ZrNUtVT3FqNmszUEt1T2pORDlFQmFqQV9oNU5JUW9jU0FCSWxIczZqdFJMT0RSY2ptdDhVMWdPVl9LbDItWDZET2hZeEhfXzFJRGxWMm9iMmV5amQ1SXdDQ05JWHQ0ZkdiemJoV3lYMVBTTUlyS0ZMSVN6U21IRVdpeV9ycFhlbGNIT2NuZ1dHdTFOSkJoMjU0bnVNU1dHUTU0WGpuLWNqQ1B1Z1JkSUFRbmxvSGE3MlBEbGo3T0VkNmdyaFk2TzJ2Z082eFFQUFkxa1Iw?oc=5",
-   "published": "2026-10-19T07:00:00.000Z",
-   "source": "WTKR",
-   "sourceId": "sw-chowan",
+   "title": "Bertie County Former Major Arrested On Felony Fraud Charges",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NY092WmpzMXZyNlBNendvNEk4b2IybDBEM19PY1lyN2pRMV9CS0tUOGRjelBmWDNOQldtTW1JZ053UVczdFZDSHB5N1FkRlZJdGVOVjRoeGdZcVI5X2xDUU5Cc2c2ZFNkd0ZZQnF1MnRQNkF2a0NISmhkT2tGc00?oc=5",
+   "published": "2026-12-01T08:00:00.000Z",
+   "source": "The North Carolina Beat",
+   "sourceId": "sw-bertie",
    "tier": "independent",
    "category": "crime",
    "hidden": true,
    "places": [
-    "Chowan"
+    "Bertie"
    ],
    "summary": "",
-   "score": 4
+   "score": 4.9
   },
   {
-   "title": "Edenton man Aaron D. Coston arrested on felony extortion charge",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29Bb0wzbzlKdnZEWDBlRmdsZjhYeG5YNkcwQWdDa1RjY0U3YklhM0R2RUVXUF9BRWlNQXZaVFd5bEJaVVJmVTktYVg1VW9pekNhRlIwV1JjUng2NTJlcmxGelVObGh2S0FueDlCWVRrblA3NXU2OEV4SGtRNC1DOFY0U1JVTHV2TTNKQ0l2SGoyNDRJaWNj?oc=5",
-   "published": "2026-10-23T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-chowan",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Juvenile suspect charged after shooting at a McDonald’s in Edenton",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2JGTWRoTTV0NVNySXN3dmpxSkVUdDczQVhWVTk4M3Etd3FSUjM3V0VoMC0yYXJfQy1Zc3Q0RXhHc3lqV0NCT0x1SkVULXIxcF9JekxkYVNISHJsSjE3eW8xenVCaUlWQ3p0NFZTOHdSWG1Hel8yTzdUUVFzb0dkSUV2XzAwWlJFRFN4YUt2R0FoYXFTdjNVNHpwODlqZnF3REVQRVlPajhjMjTSAbABQVVfeXFMTlhPSC1QcVU2MHg0ZHU1Ri1INC1PQWEwYXg1anRuOUZCQ29JZ2JFT0tQUmJTMUtIVXpKSllkVGxBODZLTHpTODVSZUw5YXFBMmZ6ZFd0RFNuWlZENm0xdVZLcXRZbU5ORHE5YUlQcWtEMXVRSWlKZFVWMVRKRHl6NlhmWl9ubjVueVB5MDc2aGxWR2ZQcnBvUW5rUmV3b2otMjFwNEQ1TFVRQkQ2TEdHZkg?oc=5",
-   "published": "2026-10-18T07:00:00.000Z",
-   "source": "WAVY.com",
-   "sourceId": "sw-chowan",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Juvenile arrested after man was shot multiple times at Edenton McDonalds, police say",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkFPS3FLc1ZFYnRYMF81aHV4OU1OT184R0lxeUM5NFZsUEY5a3E1TE5hek03bVhxWlU1cEZ3VlBZNGpjRGw5UmR2N2JXMGRtZUlwVzNtdDJwZ2xNeFJydjREUEc1UWx0RUdRQl9odENka2U1NE85Tm1RT3RMNENMYWc4andRU2E0RFpELTkyQXRsY0kydDFGSFAyNkdfbldYM0hXNVEwU0UweWFPTmlCYW5IZ9IBxwFBVV95cUxOaVFLT3E5ZTZNSWZwSFNxWkJzUE8wcTE3NzZIX1YyN2thb0hTVFhOV2k3eXFCNXBQOGxOekhXUDB2TlpxR0NLUFBERm1ka1U0aDZ1S19xS2E1ZHlmQ2N2czM0Q0NFUzUySXMtaDFmQ3g3ZVhfbjJlOWlFNmY5TmpZMTNKSkd3Zlg1S3VicEZlUjVnOWFGQzdiOWRscktYaTBrSmVOWkNhdXdsdHdpZWRuZHB3MUVqUl9YR0lLZi1zTTlncWNyUUE0?oc=5",
-   "published": "2026-10-18T07:00:00.000Z",
+   "title": "State offers reward for information leading to conviction in 2023 Bertie County murder",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeVRXdE9Fd1RqRjFPdFViTGV1YVJzMkg2UVB6S3U2NjZfdTFvZ2NNanNPclEyN2hlc2dYcE5DSmhEMGM2ZGllY21MWXhKX2g3YjQ4azNEZFdJQ3RoNjNDcFRhWjhwY0RSLUg5aFd1QlloUVRKZEpUX1l0TlZrcUFGc2toM2hfTVNBdTh5VzB4NVRQbktzYTFCZHBQLWM5Y0EyV0YtSHNScUV6M1dObXJyZ01FU3dQNXBuQzFF?oc=5",
+   "published": "2026-11-23T22:26:00.000Z",
    "source": "WITN",
-   "sourceId": "sw-chowan",
+   "sourceId": "sw-bertie",
    "tier": "independent",
    "category": "crime",
    "hidden": true,
    "places": [
-    "Chowan"
+    "Bertie"
    ],
    "summary": "",
    "score": 4
   },
   {
-   "title": "Videos - Holmes Aces (Edenton, NC) Volleyball",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa3BpalpEbWZSS1lwak1qbnk1UExHd0I1X0RYcjVIX2VzbElBTEYzclBmTHNoQ1lveDBnRUNxbXljYk10OWlNX1AwY19ZWXNqczU2QWVXQU1Sa2d1U19SNUJmVmU2V2VjV05PYWVFbFRYV3BlZmE1WjJaZ1VWcU52NGJJTkR6cFJHbTBJRXpNRUowU3BWekNCNm0yWnAySGpEUDJRVk9WWERtbHFYVTFQTUFEZi1xV2ozWGxRRmU4cnhnUQ?oc=5",
-   "published": "2026-10-14T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-chowan",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Chowan"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Beaufort County man charged with assaulting girlfriend after breaking into home",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWFpjRzhyUVZrN3hFdy1pODhTV0hRdTkzcG55UFFlWlJNY3JGVS1uNkRFZHZJNEZTMWxRUERwcW44NXlPYjd2UVl6MFY3eW02VnA5a20zNmNpdmhhMnJzMGZnUWJiNEJYeURycHVDRlhGX24zSUNXNUgzWFc0ZEVDQ3l3bkFhWmZwNXBBNG9yQXVHUEM0SWlvRzRpcjZXMXRUb2JPVVpUNDNfVzlzczdITjFn0gHGAUFVX3lxTFBDd1ktTnU4LXMwamlrbjgxMU5NRFZWemhMZFZsN21ySk5kYmZRcW1XM21hempYMTh0bHV3VDlKNnhHOGdyX3ZTY05jV0NiYW5CX1RkeU5idEFmSk9KVUVJUTF4NkxxLXR2SE9PUFJ1YlIyN1JsNnk3Z0hnbFRsVk1MYXdMUkxPWFktazBrRWllVU9VVW5NZnBOa2dneTRTU00tNkQ4QWZLOVhndVhybEd6WnkwSlhGVE4yQzhlaGRfVWM0QUg2Zw?oc=5",
-   "published": "2026-10-12T07:00:00.000Z",
-   "source": "WITN",
+   "title": "Beaufort County deputies arrest multiple people on drug, weapon charges",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVlwNW9HaWdkcU9Ta3BicFlTTXpqTTBhVzRRcFN6OUNoeEVuWFl5UTB0ZWFFZjIwNFRMOGpwdVR4VmM4RDM5d2t4UzRjZFBVMHFMT1h5SzdjOTNXUVVrS2tsaXRXalZuYVZHdmJqUnlNN3RXZDYxZ0tYZ1RMZ0xzQnhId0hkbzd4amVzbQ?oc=5",
+   "published": "2026-11-25T08:00:00.000Z",
+   "source": "AOL.com",
    "sourceId": "sw-beaufort",
    "tier": "independent",
    "category": "crime",
@@ -1447,115 +1802,9 @@
    "score": 4
   },
   {
-   "title": "Two arrested after chase reaches speeds over 130 mph, Bertie County Sheriff says",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFlQaWZhZExoUDhUck9zTGZwU1BkSUd4dk9vam8xNWVyYnRQRkJfUHpQYjFsOXBLQlZiRXJVVWpEZnh1dDdIQW5UVF9ZaHNVRnBCd1U0d1M1M2l0UmJvWEdlb2dkSm9nblBEUHh1YVAyeTlUOEF2VFZ2Vm1DamItN2Z2MnlkMjVYcDk4Y3pEYlhPTDBFZnFzTTRFUXUtWUxfUHg5VmlEZkJMNFE5Qnc?oc=5",
-   "published": "2026-10-12T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Windsor man arrested after reported break-in, deputies say",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUd3MFNVdUdQXzZxdVdMUGNvNEtfREVybzl5eW41NTBIZUk5RmU2ZmhYZ2U4TWJTT0hwS21QLU5HUnJtRmlibzR0S1NBeUVUcVVjbUc3UFFFd0FSdXg4YnIzbm1xZzlaaGRieFBGaHQ5NExOLWZGRnRMM1dncHVNQmk5dmg4ZENmQVJOd3V0QTQ?oc=5",
-   "published": "2026-10-12T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Second Bertie County break-in suspect captured in West Virginia",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUkZaa2VwRHF0U2tKNFJJeC1uRDBjVkljRDRFUHFhTW9kZmM0eWFUdk82QTlUY0dNSWt5WlExZ2x1cTd2STc5TmxWbHlUVm1kWWozLVR2Y0RxamNwN1B5QVg4V29iNWhjWENRc2NJVlU4STA3WWlGR3plRTNCY1FIQjVVNVB1dW03eTltQU93aFpXc0JUbF9IZw?oc=5",
-   "published": "2026-10-08T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Second suspect in Bertie County break-in case returned from West Virginia, held on no bond",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQck5XMW9fUlV1ZEFDVG1ZeF9LV2padWtheUpNYVU2TndlWVBHckZzQi16ckl3c1k5b2RiQ2x0UnRaTU9pY3g2aDNVRnJ2a3hpejh3UzlkRTU2NkRJRzEwQ0V5blk1bmFvUTBpRmpTVmRVc3NYZzdyV2k4UGYxTW1DLUprZlBScVRaLVpMQTNoUW5xWHV3THNpVWpYUDJhTlp6VG9KMEtVLTI2TXB0YU1RLWFyTzZTSkU?oc=5",
-   "published": "2026-10-08T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Bertie Martin Regional Jail Commission signs $1.4 million contract to renovate entire facility - Roanoke-Chowan News-Herald",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcEJINUtqZUE2MVF3M2s4T0tncnhINC1vd2h2UlQzVEwxWDhFM1VNU1BWQno1aE45WVZhMURSdktSb19jaVd5XzgxWlMtaVYwUHdRV3dhaGwxenY1eHQyN2dyVkRLRjNWQVpNWEFHVDZjZlZnOEZEYzhXS0JtZmNQTzNRRHZJNHVoTDQyTm9PeEljMXFMejZYNjdEVFFjcGR0RGtCaHMtOHJSNzEyNWwzQzNNUURYaUtMM2VfMmN2MHBOc0xoOHc5a2toaTRBWVVFWUQ2eUdWY3A2STAtSHFfMA?oc=5",
-   "published": "2026-10-09T07:00:00.000Z",
-   "source": "Roanoke-Chowan News-Herald",
-   "sourceId": "sw-bertie",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Martin",
-    "Bertie"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Cofield man arrested in Ahoskie shooting investigation",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUk5FbTNIdm9abDhwNmhuZkw1U1prbl9iR0FaUUhfUldpTXphU1ZaTWJYYkFEV2RiaEZxWUpOeUY0ZlVnelA4bFZwajkxWF9qSWtPQzEwQjd3cU0wdm5MWmlENXA4SzRyYnRSUG1GRTI2YXRQRnVCSm5pQ3hQeWg5TWVFZ2VzQTMtYkY3cA?oc=5",
-   "published": "2026-10-16T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Videos - Hertford County Bears (Ahoskie, NC) Football",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQWdzbWdmamtQck9kQUstYXZQTHdhSGVnZGgwSWVCU2VGTzJKSUp2NlhuVHhuaG5ROWVrTWNDaTdpbHQ4NXA0NDZvelFhalhtMnEtRnV6djYtWWFxQ3h5TXIwTWdLcDBFS3JqcUJNb0VJLUozS3Z0ZWd6bjVtTXdwWDAtaEpZa3B0YTMtRjJtckxtdWxXbXltRDFySmtkNGlxOG0yaEpPaFR6RWNPNlgyTG5FSUdjT3JFOFR3X0JWR2NWSGM?oc=5",
-   "published": "2026-10-16T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Hertford County vs New Bern - Girls Varsity Flag Football 10/14/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDlTcGRWWXhaeWhWNkZuOUlWRDdFOV9EbnR6NTB0Z1lnNG1mUnhmRWktclNCQS0yNkFON0JQd3NBSDNVUDBsQ0dPRnNMWFRpOVExX094X3dxbWdYQXR3ZFA1bkZnOHlsUE14aWRfX08wSzBWeGNZUG1CMVdFb2RYQy1TS2Z6OGY5VmQtT2JmUXE?oc=5",
-   "published": "2026-10-14T07:00:00.000Z",
+   "title": "Game Recap: 2026 NCHSAA Football Playoffs Farmville Central High School vs. Hertford County High School",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzcUxGOEpYTTlOMlNaRURvVzUwLUtvaUxidWQ3RWxWMFY4LXdCTmlEVjRrUUxNTmxJSU4yLVJHTFRMbnVCa3VxUUt0NGFFZEdHZzJGWXJDTy0xZWd0bXlFNTdB?oc=5",
+   "published": "2026-11-15T08:00:00.000Z",
    "source": "NFHS Network",
    "sourceId": "sw-hertford",
    "tier": "independent",
@@ -1568,116 +1817,9 @@
    "score": 4
   },
   {
-   "title": "Hertford County vs Away - Girls Varsity Flag Football 10/21/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDliRkhqTUJqU3pwdVRublV3UGR5WXVwbVFMMGY1c3hoRkE1dHotT3lDWDVmZFlWMDZPLUpTQXlzTkc2TDRzdkJVdzRjQ3d6cHFBTXptb0szakNXRXJYUE1YT3Zzd3dENmFGWW0zQ09JdEp1RmF4VHRIRUhiek9CYVZqLWk2WXJraWFiaHdsc0E?oc=5",
-   "published": "2026-10-21T07:00:00.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Game Recap: Varsity Football Northeastern High School vs. Hertford County High School",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42WkU5X2taYU11XzNMQUJ3LVU4Q0k0Vm5md3l6ektyUHhjNE1LZFZEemxRSVliRFBoWTNVRFE3RncxbVY5Vkh1RnBGdzRKcF9sYXROS3NlTk5qSWd3RDNCdFlB?oc=5",
-   "published": "2026-10-22T07:00:00.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Hertford County vs Pasquotank Co. - Boys Varsity Basketball 01/08/2027 | Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN19ha0xneTFnRC0tQk1GVUs3a0ZlMUJFMTViQ2QzVC1UT2FqMi1pZ01JUDNMblZBN1RQOVVxTVJEWGs2WWFTY0pydGxtQmFrV19KM3FFbW4xaUYzcDdpaC1tMTYxRE04MzUyQ2RDZTZLTDJTTEMwMk9hY1J0bmpSanptbWdzUGhJUk44N0g1T3Q?oc=5",
-   "published": "2026-10-22T02:28:28.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank",
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Team Highlights: Varsity Football Pasquotank County High School vs. Hertford County High School - Hertford County",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zSGtzcERDaEp5Ulllb1p4MVJfYnhZTHk5SGlNeElfRkJKOEZqeGlJalA3RVNZWHhnY0N2SlF1RGpZTzNBUnBRVDVhbXZVcExtWExyMVRwQkVrb3RlSUJXeXZB?oc=5",
-   "published": "2026-10-14T07:00:00.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank",
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Game Teaser: Varsity Football Northeastern High School vs. Hertford County High School Highlights",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RR18yYXZZQmJNU3dNY2ZtX1ZJWDZjZjExdHQyLVZ5VGduSzNlZWx1cnp5SEJTcEVjY21UODlDSkY0ZlFuNXE0YkZydkFjWnhRRS1xaXF3ZnhkWUh5ckFyVTB3?oc=5",
-   "published": "2026-10-16T07:00:00.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Team Highlights: Varsity Football Hertford County High School vs. Currituck County High School - Hertford County",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwQ2d2SmtBUTA3RHViT0dZQ0F2UjAzZjItZ0hVVFJOeUx5ZG5QU1g3cUJ6UDU5YVJ5cEZKNzlybEc4RDh1YTZ1WFd6bHdCdGoxQ2FaQnNQTlhvOWFzTU9ZbDZB?oc=5",
-   "published": "2026-10-19T07:00:00.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-hertford",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Hertford"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "SHERIFF: Suspect dead after Martin County standoff",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Mb3p2MVgwNmZsdUVEWjczdUpScWJaazVNWXpUWmJKOXFRcVM2N1hENkFOenNpX0UxeEFxdWtWQm8tUGxQX1BIZHRMLVdFNEhuNTIydTVrSmw5bm5fNFhVaHVsdTdpcWZhZWdjOW5fY3lDY25SZkQxd25n?oc=5",
-   "published": "2026-10-15T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Martin County High School (Williamston, NC) Girls Basketball",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTktTWpXeGd6a1BVLUUzR2d1bExUREJrZktlZVJtUmpGVjJNVkZuekwwYXdSd2h1Q0twSVhCb1NRVC1uLS1Xbmo0S203MDdZNDdBb28yU21TS0lBZnBVbE9fZnUyNGlXZ3hlYnNucEZKZUdmTFpLQ3Z2TGxjY0lRcXRTRkg?oc=5",
-   "published": "2026-10-22T07:00:00.000Z",
+   "title": "Staff - Martin County Gators (Williamston, NC) Girls Basketball 26-27",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamRudkFoZW5GdURWTnJ3NjJ1c19icUMwdUtTYkpTci1TWWxOT3ZSWVp5TUZ4VjBwbldXQmpvNXU2TUdtMHVhdGhEYko1dzFYc0VQOVphUlZZTXpvYnVuLUtzSlRuVmNjR1F0Vm5xZVpvZjFDUXlTUkNKUS1wc2k0Ui04VlJiNHpZOU5FUg?oc=5",
+   "published": "2026-11-29T12:24:39.000Z",
    "source": "MaxPreps",
    "sourceId": "sw-martin",
    "tier": "independent",
@@ -1690,40 +1832,10 @@
    "score": 4
   },
   {
-   "title": "Suspect dead after Martin County pursuit leads to standoff, gunfire",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ2FVdTY2R211eG5Ga0ZHNmQ1RHZjMVU0MVNIQ2NUV1A4UVhrNjY2RmtvZ1RRT0JMdi1wNmNrbV9vTWIzeDNmUGZERDNGdW5RR2JuSldTZFJselpBM0ViWUtQMkNTcF9mUUdpMVJ0ai05RTlTamM3T1lVRDFGSk9DVHZBRlpaSkRQb3RwazJYVGxlaWdGLUNWZEt4YU9zTEc5Nnp5Rg?oc=5",
-   "published": "2026-10-15T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "SBI releases name of suspect killed in Martin County standoff",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZVdhZ3hhLWJlRnZaLWxRcElldU9EYnRMaVIycDJOOVBaMVZ5N0xlUU1CZHhVeEJzYW94dlRIX3RSNDI3MjlMMkd0UUFXZ2J5QW9ETDZlb1lEUWFOc3VmczhqUk02ME0talhxbFY1cnY3RDd1QlBHVEZkX3h6el9qRzNzX1ZPQXJ2T1lRWmVhZndTRkR5OWFFbjMtM05UVXlYNWtn0gG3AUFVX3lxTE5icEtWRGJ1SWJKakp2dUVjaFZybVoyejk2N3Q5ZVNCTThSUnJKSmpzUkwxaUVUamNYNElRaFhKemNzWWZSMU8ydm0xYTlzMzRJby1scG1zQjJxZ3A3RWx0SG41NHd2SFhIN0tnVWdSd0U1ZGZralppT3k1eXQtUWVwVXUzem5MMUtVcFlnZHVwMnhET1BQem84dURPck1Rb1lfcS1XR2stMVowVFpnNFhxRFBhbHVnTQ?oc=5",
-   "published": "2026-10-16T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Martin County vs Kenan, James - Girls Varsity Volleyball 10/17/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUZ0YmRJa0xQWTRUS3JfQklKTzVJYlRpN0daRFpyTlVLSGczMlJQV0pVTVgySGJyOHpjbE1UNFdJWWs4aWFfVUw4dEtfWVdNc0RjV2pYR1BRLVZVbFBoUDlCUGR3NkJ5VXgtVG5GR0hOczBlOTU2ZDVWR0dhTzljZTh2TDM0SmRIc2p4TTNkbkJxYVE?oc=5",
-   "published": "2026-10-17T07:00:00.000Z",
-   "source": "NFHS Network",
+   "title": "James Kenan vs Martin County Football - Nov 20, 2026",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcm1WcE9PRDJnLVBBbC1YWE5FNUhYb0dnUFJPTXNKU1A5V3VLanE4alBtcE5wREdocDFhYW9ySnBMRzFlOERmZnVXYVpQYi1SZjJqYmtCQnJIbmtkbWlCc2ZmbjRidGZieFpGbWp3dzFiQV9fOFFYcWMxYUJvUzdyVFdadjJ6YkZWVVJOaGtRV2pVMjJ4d2RQS0RQQmJhR2lBSDd1WkVB?oc=5",
+   "published": "2026-11-14T17:18:02.000Z",
+   "source": "Sports Illustrated",
    "sourceId": "sw-martin",
    "tier": "independent",
    "category": "sports",
@@ -1735,220 +1847,24 @@
    "score": 4
   },
   {
-   "title": "Martin County vs Away - Boys Junior Varsity Basketball 02/09/2027 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaTBPY1ZSRWhoZmpCUVRuY2NEYXpUdnFMaEJyRV9EajhDZG9lRTJGQXR6ZXpHT2pTbDd2ZGxlNjZOTDQ4UTZNUHpkVUo0TE5EOU9rSkFqbzQ4NXVYT1c1UE1hR2ZrV0pkd2JXT0JuRmNwLTlCZDVwVnR2UkJYMXVUcEZ6S0JZbU5RVk5VVlZwTVN1bzA?oc=5",
-   "published": "2026-10-07T22:22:07.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Suspect dead after pursuit leads to barricaded standoff in Martin County",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR2FibWlfbmYxZ3lhRGZldS1rTWZ1WXBZSzdpOFNMcW83OWR1N0hiS2loSDJqWTI0dTJmLXNNZ29wa0ZlWXhIdWxtRUF5eFBjUWFEMXlsbkUxc21OaXpNcE04eEpSSzFVWm9QMnVuMFBMSUpsQWJXbDBLR21vWnNzZm1rS2hBQVFUMFNsR2tkc0wycWl5aWVTcU5wcWg0UFY20gG0AUFVX3lxTE85MFlOeWRZNjZ0bkxYVjlGTnpEX2pmeU84cFlsYTJqb1ROeDFiRGxqZkdEaUhCWUduTUVveWRkdFljbkJBWF9UZWFwWWk2R0pxVTJRZVFFUnZzOFl3eFlJRTE0N2U2UVZuaDEzRkoyUjJEOS1lcVQ1aVVWa1RfTkZwODM0dmVHQ28zai1zZzN2ZU54V01tbXhaYzZENHJTMjdZaWZYSmx5RkNaLS16MTk5dXJ0Xw?oc=5",
-   "published": "2026-10-15T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Game Teaser: Varsity Football Pasquotank County High School vs. Martin County High School Highlights",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yWnRJU1RnUkw4a3JyVmlXUURNcUFScEpubnJKS0d6VjR3WkV0bll5NG5MSHBsRlVaNDlWSzdNN0k1eVNWSHZLSnRHVVUyQ0RFT2x2MTlvZTBrOXpSNElwYURR?oc=5",
-   "published": "2026-10-09T07:00:00.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank",
-    "Martin"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Martin County vs Away - Boys Varsity Basketball 02/09/2027 | Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWNFckh5b3JZV21yaUt1dk9CMjVWbnphY2pUdm9qcDVuQmVkYVM0d3JqdkI3N3lETnhpMzN0NjAyaFpuNUFvd0czelRELUNBOW1WMVNYZ1FpemlEb0t5c0RuV2w0QllON1dPaUxsdUF3Z1VjbTJMUXhpUXhHSlU1ckJMMFlIMGY5VXVIc2pxVEVtS28?oc=5",
-   "published": "2026-10-07T22:22:10.000Z",
-   "source": "NFHS Network",
-   "sourceId": "sw-martin",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Martin"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Woman charged with defrauding elderly Elizabeth City man out of $21,000",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkw3MmItYzVURXJ0d1ZHaEtXNmNYZWxsSDhVUnRMZlhLbTNhejBfYzVyTFhiR0ZuUVk5MHh3VEpmVXFBSFBMRnFTRTlHeUloS2tZODNoY3lBZGNiVWFZZlkwY21UU1V5SGJRUVZLVFp4dTBJc01xT2RGYzBzVTdDTHBJTEZCbXNiSExORmtXd01xTUtiVnhYVW5UMjFTRUVZ0gG0AUFVX3lxTFBLNjByeEpIWDJ4NC1rYUhYYjlRUm8xZ2xtRWVkNkhwYklqSDA3UlVuRFUyVGM4SU1mQTVURXQxSTRDQTVVTXM0RHFEVGx2N0NXUEJCT0dFSjdEaGdacW52N0VDYlV5VFVFNTlZNnBJdnNhWWZnbzgxamJSZDZFQWFiVEU3NmJsYXJqSGNZZVJtOG85YnNxZ0hIVVFDbVFWak9GZlZtcUJKZW1kZkE2WXFnSGx5YQ?oc=5",
-   "published": "2026-10-12T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Pasquotank County woman charged with exploiting elderly man",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT1RXcmpEbnI4WHAyaF9lRUpHc1BPaUVkamQ3eWdKTHhIVjUwY0xpdGd2TE1Ka2ZiWS1xUnRGUkJRYnlNRWN0NWpoTE0yMFRoRDNELU5OOHdIaVIwZWxBaHJmVkNiUE5HWFpzYVR4X1RNTEJFeng2YUZDQVl4QXB1Uk5wTG1GN1RJYXE1eHl6Z080bjg?oc=5",
-   "published": "2026-10-13T07:00:00.000Z",
-   "source": "WCTI",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Elizabeth City Police make arrest in deadly June house fire",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUjl3aERYV1F2VVBuY0s4T2tpZ3ZOOEhkWFZGNElXektOUEhjdXc5M0ZWcG5DeDRmanJjV1lRYkhzUzUyanJoR3YyM2FNSG5YbzZ4b0ZkWkdLeU9Pd2pJczlPSDV0NUozQmk2U3hxLTc1eklFcDd1N3dwS1ZDd3d0LVowTmxjNGVMNkMwRXhBbGdodExpelZWSDVtb3RWdlJGSUVPTW1ROHdnNm90bTlXeFlNVVU3QVdFcVc1dW5jSWs5TWdfRDhaT2R3?oc=5",
-   "published": "2026-10-14T07:00:00.000Z",
-   "source": "WTKR",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Elizabeth City police seeking wanted man in shooting investigation",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2xKaFg4OEgwOU4xelZwRDI0bmhDa1o5TnViT1VURnpJS2pkd05IZUI0aGlwSDc0aFVJQzJ0MnlmQWIyYlZNekJHOHhPbk5rdU41ZXZJVWVfLUtVZ1JJTGk4NnMwX29VeXZVVnpsby01MDJ1QmVlZWt6bU9TVWhWai1obGhBXy1JczhYNjI2eG9CazJwVy02b0JGcHA?oc=5",
-   "published": "2026-10-12T07:00:00.000Z",
-   "source": "WITN",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "crime",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Schedule - Pasquotank County Panthers (Elizabeth City, NC) JV Football 26-27",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUW9IX2FJYkxfZVdfZE83eW1la2pPZEo5dzFpdFRJRDZGM0t0eFByS0FjdTdmRGd4Vk1keFVlTVJqUTlxQVF1QmxIV0JEZkxBSWJZY2ZqZjc5ZmVyWjNKcmFOVjdrd2ZzMy0wcjVjX291Vk9pOGNUOHd2YzBMRmNpNWJmb1BrNzlVc0hzTUhnNkpLVlc4bWc?oc=5",
-   "published": "2026-10-22T07:00:00.000Z",
+   "title": "Football Recap: Martin County Skates Past South Columbus with Ease + How To Watch",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnZyZmhzTjJWTjFFc3RVLV95YTgtNkUzd2tIY1hVOWt3QzBrQUNmQmdjTnYtVGs2Q0NESFVjYi1ZdVZWOFVmeVhmb25QUjM2TzZoT1ppeDNUYzZkSklqX1pHcU5EZ2I0SG9nZC1hUzUtN2x2cU92TTJ0ajJEdjQ3bDdHeC1FaGw3Q1NVandJNlc5VUZFUGxCQzdHZW1IZ2V4Ti1YU0dNRGd2UFlnRUprOG5kdXRZczVCQWl5UjV4Skg3R3NJd0NpS0JoMWpZTXd6X2c?oc=5",
+   "published": "2026-11-16T08:00:00.000Z",
    "source": "MaxPreps",
-   "sourceId": "sw-pasq",
+   "sourceId": "sw-martin",
    "tier": "independent",
    "category": "sports",
    "hidden": true,
    "places": [
-    "Pasquotank"
+    "Martin"
    ],
    "summary": "",
    "score": 4
   },
   {
-   "title": "Videos - Pasquotank County Panthers (Elizabeth City, NC) Football",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT05zR2dUaG1iZmtBWnhEVXVUNy1EY0xnOFR3QmNkMnhuclhjc2hGUVpMcnl4TTdPSmZRamtqUEc4Wmhsb29idjBmZENiQ3A3WlFQODVpR1J4cVozdG55TGVya2xBREFxSy1XcGtwQmZtU3FoXzNIc3hvdm42c0l5Zk1lVDd1R3p2Q3A4alQzY3RQckxfQmZxUTZTQ0JQRUtsNmE0UkExLVRRd3VUdG9tajl3b19ib2NYZERRbU96bWJXa2w3Nll5c1kybm5xOGdkVTV3?oc=5",
-   "published": "2026-10-09T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Videos - Northeastern Eagles (Elizabeth City, NC) Football",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS3kyQTd0MUk5MlFaY2JEMFZxaTB6MXl1QmotbzBNWjZrWV9CWVp0QVZ1WlhtM245UmltUVhPYjVxRUJ6RTVnc2xMeUYtTnV3bzI4QUlCZjdyY1BVOV92aHdhQ2NhcXJiREI0ZGkzUjZZclhtMFUzRGR5OFNyemtRbHJsek5Fd3NnSTdOY0l3?oc=5",
-   "published": "2026-10-16T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Pasquotank County High School (Elizabeth City, NC) JV Football",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdDNlTVJHRGlCUTBOR2VoQS1EcmJLMTI4dEdieXgtYV9EY2FCMGpkb1hXTExwN0o3Q1ZSVHBNeVlVRkJEeTYzWnotTG5DVlVLQXJjRmVuYUJTSnU4UVMxY2tULXdTcnVYb3VFS3hWYXVKQVd6VXF5eHo2S0hPOW5aZml2MWhhWUNMR2c?oc=5",
-   "published": "2026-10-22T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Schedule - Northeastern Eagles (Elizabeth City, NC) JV Football 26-27",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORmF4Qjc0OGgwYmR2cklZOUNWdHI5Sms1QXJ5RlZGNHgyTk5VbnBsR3NaUlp4ZDF2OTk1RGFqUFkwTGdDMWtINUJJdnJUMHR0WHB4UXhSYi1IR0hRT2lTVnlZVTJUZnBLQWVKRmptMEJILTBjM0RYZ2JLTUg3Zk5NaElBMGxPdkZPd1Bseg?oc=5",
-   "published": "2026-10-18T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-pasq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Pasquotank"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Gates County High School (Gatesville, NC) Volleyball",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42djlDYmF6N1hBS0MyNmNfS3h1TVpydVE0ZVlNZndMdXIzeU5XQzZ5MFExWUU4SF9FMF83M1RRNlRHMGhxMXlFUUYzV1FIeUpTLURyYnlzbnBrWUVrZHd6VFhwaEo5UUxnQ3hlOHJSY2JaUUxGRFZNRE5mNnhBTFE?oc=5",
-   "published": "2026-10-22T07:00:00.000Z",
-   "source": "MaxPreps",
-   "sourceId": "sw-perq",
-   "tier": "independent",
-   "category": "sports",
-   "hidden": true,
-   "places": [
-    "Gates"
-   ],
-   "summary": "",
-   "score": 4
-  },
-  {
-   "title": "Team Highlights: Varsity Boys Soccer Manteo High School vs. Gates County High School - Gates County",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOYlRXM2lYOW55VFE3UWozb1NWRklJamdDUzRYaVZmcEdBUU5JdGNmeDBRUGNkWWo3bW1HNTBQdEZlQmtaWWhxUWV0VnFrUndOYWN2eDRVVWJOUDRXYmNWSjlR?oc=5",
-   "published": "2026-10-22T07:00:00.000Z",
+   "title": "2026 NCHSAA Football Playoffs Gates County High School vs. Tarboro High School - 11/20/2026 | Live & On Demand",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRjd1MnAzeUc5ZjM2S2o5YW5XUU05ZF9zT2JPSG52LXhxN1N0VlBWYUNKQTdzNEtCRDJYV1piRmpzb3YtdXZmMXptZUFOaE5ON2RtZUNFdHBjRWNMU01VbGRmZTB5LUJPQk1NV2JhaExQS0tmYkVKMnFiQWRsNlFTQ3dUNWhpZw?oc=5",
+   "published": "2026-11-20T08:00:00.000Z",
    "source": "NFHS Network",
    "sourceId": "sw-perq",
    "tier": "independent",
@@ -1961,9 +1877,9 @@
    "score": 4
   },
   {
-   "title": "Videos - Gates County Red Barons (Gatesville, NC) Soccer",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSndWQ2pLQ2FpUm45d09nblRWdnVNLVVqRUNMQ3BXOXR4aGhheERDYkpYdFhqYWlPSFFYNFhsNnFtVjBwUDYwS2FfTldrdVZEblY1TW5Pa0RNMElFWm9JODQzVGxUUVZuaTkzLW5va1NDOGVqakFXcGItQUJXWjlRMWhIbS1FMGhBWDNTNjNXa2VpalQ3cXlSeFQ3OGs5NHZFcFJHNl8wdHVkUHpGczdibjNBMnplYXZLSkpRb2w4R096UjV6bnJN?oc=5",
-   "published": "2026-10-23T04:40:37.000Z",
+   "title": "Videos - Gates County Red Barons (Gatesville, NC) Football",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlJhcGxYZ1BtV09TNEtMSkZMLXVXajBOaGh0UnNPd1hYWGpTSWgxWTZQSDg4Yjlvd0VWRHR4OTg1NG1FeldCSWhsWHVyOHJIajF3T2pUc0FpZExza0RrRnh0YmxPV0VxVlZJWEdDb0JtN2lsVnZSaEFvQkkxUmwyMVdUVTlBNDVPVlF3LXdR?oc=5",
+   "published": "2026-11-21T08:00:00.000Z",
    "source": "MaxPreps",
    "sourceId": "sw-perq",
    "tier": "independent",
@@ -1976,9 +1892,9 @@
    "score": 4
   },
   {
-   "title": "Gates County vs Away - Boys Junior Varsity Football 10/08/2026 | Watch Live & On Demand",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3Z4R0szWHdLeU8wQXlNdV9aUUxzNk9MYU1DZjNDOVRJcmZSc2thb0xJOWpwSWRDcFBlUEZfUFl2MFRZVmdUMXk0cFJXa2h1WmJwdGxlb1R1SURNMUFXNDl6YWJnTDNRQ2ZJYWIwY3RNSzVaeHBDczVSSW1lZk9wNDlQdTFNOV9oU0tOanFJaW0?oc=5",
-   "published": "2026-10-08T07:00:00.000Z",
+   "title": "Game Recap: 2026 NCHSAA Football Playoffs North Duplin High School vs. Gates County High School",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ibEFDRk9ac3gwdEJHaF9qQ1NRQ21Kb0pQSGFDdGlsNUFLamx4MjFjMktON1dXb1l0TUxYbk1INFFwcjJfdjF0QUpQbkVlcW9pd2hNQWs4SlptREw4bW1Hdlhn?oc=5",
+   "published": "2026-11-15T08:00:00.000Z",
    "source": "NFHS Network",
    "sourceId": "sw-perq",
    "tier": "independent",
@@ -1991,16 +1907,32 @@
    "score": 4
   },
   {
-   "title": "Game Recap: Varsity Boys Soccer Manteo High School vs. Gates County High School",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50MG9fUzZHeVRNZnZId1gyd2tMOERua3pERE5ERUo5cnBBVkg4dTh5TVozVHp4OEFRZUw2cGxnd1FzbHY5Sl9lWmlCaEFiN01WYlZfMjdTYTA3d0xEUkZDbUt3?oc=5",
-   "published": "2026-10-22T22:00:00.000Z",
+   "title": "Schedule - Perquimans County Pirates (Hertford, NC) Baseball 26-27",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMnU1dnVEN1p1LWhqV3FTNjNqY1YxNHUyZDZfZ0UtZmdxVk1HMWxTSVZLYW5OSWU5MEpsM1ZJSVNKMXZHby16Yjg5MWpsaXNjeTZfM0xZcGt5QXdqWGQwaWpkNmM1OWJVdDJnclFnTXF3cTJQbzJLVFc2N2hBUHlwWU42WWcxckI0?oc=5",
+   "published": "2026-11-20T08:00:00.000Z",
+   "source": "MaxPreps",
+   "sourceId": "sw-perq",
+   "tier": "independent",
+   "category": "sports",
+   "hidden": true,
+   "places": [
+    "Perquimans",
+    "Hertford"
+   ],
+   "summary": "",
+   "score": 4
+  },
+  {
+   "title": "Team Highlights: Varsity Girls Basketball Currituck County High School vs. Perquimans High School - Currituck Co.",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41cm83LUJqNUZJbGdMd0FkQjEzcmY0dlVicHRlOFhvX3poV19SQ0drZDRGaVFwOUIyR1dqRE1GUFNOR2FndnkzS2NKcDRmQWhWaG5NU1N3YUFrdTF4WEFfSExn?oc=5",
+   "published": "2026-11-23T08:00:00.000Z",
    "source": "NFHS Network",
    "sourceId": "sw-perq",
    "tier": "independent",
    "category": "sports",
    "hidden": true,
    "places": [
-    "Gates"
+    "Perquimans"
    ],
    "summary": "",
    "score": 4

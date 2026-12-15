@@ -363,19 +363,54 @@ function fromDoc(doc) {
     flaws: d.flaws || d.notes || "",
     price: Number(d.price) || 0,
     buy: hasLink(d.payment_link) ? d.payment_link : SHARED_STRIPE_LINK,
-    imgs: pics,
+    id: doc.id,
+    extra: Number(d.photo_count) || 0,
+    imgs: [...pics, ...((EXTRA[doc.id] && EXTRA[doc.id].urls) || [])],
     img: pics[0] || "",
     ts: ts ? ts.getTime() : 0
   };
 }
 
+/* Back, tag, measurement and other photos live in inventoryItems/{id}/photos.
+   They load only when a tag scrolls into view, then stay cached. */
+const EXTRA = {};
+function thumbRow(l) {
+  if (l.imgs.length < 2) return "";
+  return `<div class="thumbs" role="group" aria-label="More photos of ${esc(l.title)}">${l.imgs.map((u, i) =>
+    `<button type="button" class="thumb" data-src="${esc(u)}" aria-label="Photo ${i + 1} of ${l.imgs.length}" aria-pressed="${i === 0}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>`;
+}
+async function loadExtra(l, el) {
+  const hit = EXTRA[l.id];
+  if (hit && hit.count === l.extra) return;
+  EXTRA[l.id] = { count: l.extra, urls: [] };
+  try {
+    const snap = await firebase.firestore().collection("inventoryItems").doc(l.id).collection("photos").orderBy("order").get();
+    const urls = snap.docs.map((d) => d.data().data).filter(Boolean);
+    const base = l.imgs.slice(0, l.imgs.length - ((hit && hit.urls.length) || 0));
+    EXTRA[l.id].urls = urls;
+    l.imgs = [...base, ...urls];
+    if (!el.isConnected) { render(); return; }
+    const old = el.querySelector(".thumbs");
+    if (old) old.remove();
+    el.querySelector(".tag-img").insertAdjacentHTML("afterend", thumbRow(l));
+  } catch (err) {
+    delete EXTRA[l.id];
+    console.error("More photos failed to load:", err);
+  }
+}
+const seen = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    seen.unobserve(e.target);
+    const l = LOTS.find((x) => x.id === e.target.dataset.id);
+    if (l) loadExtra(l, e.target);
+  });
+}, { rootMargin: "300px" }) : null;
+
 function card(l) {
   const specs = Object.entries(l.specs).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
   const src = l.img || stencil(l);
-  const thumbs = l.imgs.length > 1
-    ? `<div class="thumbs" role="group" aria-label="More photos of ${esc(l.title)}">${l.imgs.map((u, i) =>
-        `<button type="button" class="thumb" data-src="${esc(u)}" aria-label="Photo ${i + 1} of ${l.imgs.length}" aria-pressed="${i === 0}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>`
-    : "";
+  const thumbs = thumbRow(l);
   const grade = l.grade
     ? `<div class="grade" aria-label="Grade ${esc(l.grade)}, ${esc(l.gradeNote)}"><b>${esc(l.grade)}</b><span>${esc(l.gradeNote)}</span></div>`
     : "";
@@ -384,7 +419,7 @@ function card(l) {
     ? `<a class="btn buy" href="${esc(l.buy)}" target="_blank" rel="noopener" aria-label="Buy ${esc(l.title)} for $${money(l.price)}">Buy now</a>`
     : '<span class="btn buy off">Link soon</span>';
   return `
-  <article class="tag" data-cat="${esc(l.cat)}">
+  <article class="tag" data-cat="${esc(l.cat)}" data-id="${esc(l.id)}">
     <div class="tag-top"><span>Lot IBX-${esc(l.lot)}</span><span class="hole" aria-hidden="true"></span></div>
     <div class="tag-img">
       <img src="${esc(src)}" alt="${esc(l.title)} ${esc(l.cat)}" loading="lazy" data-fallback="${esc(l.lot)}">
@@ -427,6 +462,11 @@ function render() {
     (!q || [l.title, l.cat, l.kind, l.specs.Size || ""].some((s) => String(s).toLowerCase().includes(q))));
   grid.innerHTML = list.length ? list.map(card).join("") : '<div class="empty">No lots on this shelf right now.</div>';
   $("#count").textContent = `${list.length} lot${list.length === 1 ? "" : "s"} available`;
+  document.querySelectorAll("#grid .tag").forEach((el) => {
+    const l = LOTS.find((x) => x.id === el.dataset.id);
+    if (!l || !l.extra) return;
+    if (seen) seen.observe(el); else loadExtra(l, el);
+  });
   document.querySelectorAll("#grid img[data-fallback]").forEach((img) => {
     img.addEventListener("error", () => {
       const l = LOTS.find((x) => x.lot === img.dataset.fallback);
@@ -443,7 +483,16 @@ function buildFilters() {
     return `<button class="chip" type="button" aria-pressed="${c === active}" data-cat="${esc(c)}">${esc(c)}<sup>${n}</sup></button>`;
   }).join("");
 }
+/* Tap the big picture to see it whole, so tags and tape measures are readable */
+const viewer = document.createElement("dialog");
+viewer.setAttribute("aria-label", "Full photo");
+viewer.style.cssText = "padding:0;border:0;background:#000;max-width:96vw;max-height:96vh;cursor:zoom-out";
+viewer.innerHTML = '<img alt="" style="display:block;max-width:96vw;max-height:96vh">';
+viewer.addEventListener("click", () => viewer.close());
+document.body.appendChild(viewer);
 $("#grid").addEventListener("click", (e) => {
+  const big = e.target.closest(".tag-img img");
+  if (big && viewer.showModal) { viewer.firstChild.src = big.src; viewer.showModal(); return; }
   const t = e.target.closest(".thumb"); if (!t) return;
   const card = t.closest(".tag");
   card.querySelector(".tag-img img").src = t.dataset.src;

@@ -6,7 +6,9 @@ import { fileURLToPath } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.resolve(here, "..");
-const SRC = path.resolve(OUT, "..");           // live source copies (identical to live as of 2026-11-06)
+// SRC must be the PRISTINE pre-redesign pages. The build patches the page script, so reading the already-built live
+// files makes patches stack (the #post snippet duplicated on earlier runs, 2026-11-07). Override with IBX_SRC if needed.
+const SRC = process.env.IBX_SRC ? path.resolve(process.env.IBX_SRC) : path.resolve(OUT, "..", "_old-2026-11-06");
 const read = (p) => fs.readFileSync(p, "utf8");
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const TODAY = new Date(process.env.BUILD_DATE || Date.now());

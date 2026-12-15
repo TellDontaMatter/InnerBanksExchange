@@ -66,7 +66,7 @@
       color: var(--muted);
       margin-bottom: 6px;
     }
-    input, select {
+    input, select, textarea {
       width: 100%;
       padding: 12px 14px;
       background: #11131a;
@@ -77,7 +77,7 @@
       outline: none;
       transition: border-color 0.2s;
     }
-    input:focus, select:focus {
+    input:focus, select:focus, textarea:focus {
       border-color: var(--accent);
     }
     .row {
@@ -187,7 +187,22 @@
     .projlink { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; color: var(--text); text-decoration: none; }
     .proj .rm { background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: 6px; width: 28px; height: 28px; cursor: pointer; flex: none; }
     .proj .rm:hover { border-color: #ef4444; color: #ef4444; }
-  </style>
+    .pslots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .pslot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:110px;margin:0;padding:8px;border:1px dashed var(--border);border-radius:10px;text-align:center;cursor:pointer;text-transform:none}
+  .pslot.full{border-style:solid;border-color:var(--accent)}
+  .pslot img{width:100%;height:120px;object-fit:contain}
+  .pslot img[hidden]{display:none}
+  .pslot small{color:var(--muted);font-weight:400}
+  .pmore{display:block;margin:8px 0;padding:12px;border:1px solid var(--border);border-radius:10px;text-align:center;cursor:pointer}
+  .pstrip{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+  .pstrip span{position:relative}
+  .pstrip img{width:72px;height:72px;object-fit:cover;border-radius:8px;display:block}
+  textarea{font-family:inherit;resize:vertical}
+  .count{display:block;margin-top:4px;color:var(--muted);font-size:12px;text-align:right}
+  .editbox{display:grid;gap:8px;width:100%;padding:12px;border:1px solid var(--accent);border-radius:10px}
+  .editbox label{margin:0}
+  .pstrip button{position:absolute;top:-6px;right:-6px;width:24px;height:24px;padding:0;border:0;border-radius:50%;background:#ef4444;color:#fff;cursor:pointer}
+</style>
 </head>
 <body>
 
@@ -324,30 +339,53 @@
           <input type="number" id="price" placeholder="e.g. 25" min="1" step="any" required>
         </div>
 
-        <div class="row">
-          <div class="field">
-            <label for="grade">Grade (optional)</label>
-            <select id="grade">
-              <option value="" selected>No grade</option>
-              <option value="A">A: Clean and ready</option>
-              <option value="B">B: Honest wear</option>
-              <option value="C">C: Priced for the work</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="flaws">Flaws &amp; work done (optional)</label>
-            <input type="text" id="flaws" maxlength="160" placeholder="e.g. Small chip on rim. Rewired.">
-          </div>
+        <div class="field">
+          <label for="grade">Grade (optional)</label>
+          <select id="grade">
+            <option value="" selected>No grade</option>
+            <option value="A">A: Clean and ready</option>
+            <option value="B">B: Honest wear</option>
+            <option value="C">C: Priced for the work</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="flaws">Flaws &amp; work done (optional)</label>
+          <textarea id="flaws" rows="3" maxlength="600" placeholder="e.g. Small chip on rim. Rewired."></textarea>
+          <small id="flawsCount" class="count">0 / 600</small>
         </div>
 
         <div class="field">
-          <label for="photoFile">Photo</label>
-          <input type="file" id="photoFile" accept="image/*" capture="environment" style="padding:10px">
-          <img id="photoPreview" alt="" style="display:none;width:100%;max-height:220px;object-fit:cover;border-radius:10px;margin-top:8px;border:1px solid var(--border)">
-          <small id="photoHint" style="display:block;margin-top:6px;color:var(--muted)">Take a photo or pick one from your phone. It's shrunk and saved with the item, no link needed.</small>
+          <label>Photos (up to 10)</label>
+          <div class="pslots">
+            <label class="pslot" data-kind="front">
+              <input type="file" accept="image/*" hidden>
+              <img alt="" hidden>
+              <b>Front</b><small>Required. Shop cover</small>
+            </label>
+            <label class="pslot" data-kind="back">
+              <input type="file" accept="image/*" hidden>
+              <img alt="" hidden>
+              <b>Back</b><small>Full back view</small>
+            </label>
+            <label class="pslot" data-kind="tag">
+              <input type="file" accept="image/*" hidden>
+              <img alt="" hidden>
+              <b>Tag</b><small>Style code, size, care</small>
+            </label>
+            <label class="pslot" data-kind="measure">
+              <input type="file" accept="image/*" hidden>
+              <img alt="" hidden>
+              <b>Measurements</b><small>Optional, tape showing</small>
+            </label>
+          </div>
+          <label class="pmore">+ Add more photos
+            <input type="file" id="morePhotos" accept="image/*" multiple hidden>
+          </label>
+          <div id="moreList" class="pstrip"></div>
+          <small id="photoHint" style="display:block;margin-top:6px;color:var(--muted)">Tap a box to take a photo or pick one from your phone.</small>
         </div>
         <div class="field">
-          <label for="photoUrl">Or paste a photo link (optional)</label>
+          <label for="photoUrl">Or paste a link for the front photo (optional)</label>
           <input type="url" id="photoUrl" placeholder="https://...">
         </div>
 
@@ -499,6 +537,12 @@
       for (const c of ['inventoryItems', 'posts', 'spotlights', 'comments', 'reports', 'settings']) {
         const s = await db.collection(c).get();
         out[c] = s.docs.map(d => ({ id: d.id, ...d.data() }));
+        if (c === 'inventoryItems') {
+          for (const item of out[c].filter(x => x.photo_count > 0)) {
+            const p = await db.collection(c).doc(item.id).collection('photos').get();
+            item.photos = p.docs.map(d => ({ id: d.id, ...d.data() }));
+          }
+        }
       }
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' }));
@@ -508,19 +552,24 @@
 
     // ── PHOTOS: shrink on-device and store as a data URL inside the item ──
     // (No Storage bucket exists on this project, so the image lives in Firestore.)
-    function fileToDataUrl(file, maxSide = 1000, quality = 0.82) {
+    function fileToDataUrl(file, maxSide = 1000, maxLength = 900000) {
       return new Promise((resolve, reject) => {
         const img = new Image();
         const url = URL.createObjectURL(file);
         img.onload = () => {
-          const scale = Math.min(1, maxSide / Math.max(img.width, img.height));
           const c = document.createElement('canvas');
-          c.width = Math.round(img.width * scale);
-          c.height = Math.round(img.height * scale);
-          c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+          let side = maxSide, quality = 0.82, out;
+          // Lower the quality first, then the size, until it fits.
+          do {
+            const scale = Math.min(1, side / Math.max(img.width, img.height));
+            c.width = Math.round(img.width * scale);
+            c.height = Math.round(img.height * scale);
+            c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+            out = c.toDataURL('image/jpeg', quality);
+            if (quality > 0.62) quality -= 0.1; else side = Math.round(side * 0.85);
+          } while (out.length > maxLength && side > 400);
           URL.revokeObjectURL(url);
-          const out = c.toDataURL('image/jpeg', quality);
-          if (out.length > 900000) reject(new Error('Photo is still too big after shrinking. Try a smaller one.'));
+          if (out.length > maxLength) reject(new Error('Photo is still too big after shrinking. Try a smaller one.'));
           else resolve(out);
         };
         img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('Could not read that image.')); };
@@ -528,25 +577,132 @@
       });
     }
 
-    let photoData = '';
-    document.getElementById('photoFile').addEventListener('change', async (e) => {
-      const f = e.target.files[0];
-      const prev = document.getElementById('photoPreview');
-      const hint = document.getElementById('photoHint');
-      photoData = '';
-      prev.style.display = 'none';
-      if (!f) return;
-      try {
-        hint.textContent = 'Shrinking photo...';
-        photoData = await fileToDataUrl(f);
-        prev.src = photoData;
-        prev.style.display = 'block';
-        hint.textContent = `Ready (${Math.round(photoData.length * 0.75 / 1024)} KB).`;
-      } catch (err) {
-        hint.textContent = err.message;
-        e.target.value = '';
-      }
+    // Size limits are per kind: the tag stays sharp enough to read, and the
+    // front stays small because the shop loads every cover at once.
+    const PHOTO_LIMITS = {
+      front: [1000, 300000], back: [1200, 450000], tag: [1600, 600000],
+      measure: [1400, 500000], extra: [1200, 450000]
+    };
+    const MAX_PHOTOS = 10;
+    const shrink = (file, kind) => fileToDataUrl(file, ...PHOTO_LIMITS[kind]);
+
+    const picked = { front: '', back: '', tag: '', measure: '' };
+    let morePicked = [];
+    let shrinking = 0;
+    const hint = document.getElementById('photoHint');
+    const HINT = hint.textContent;
+    const photoCount = () => Object.values(picked).filter(Boolean).length + morePicked.length;
+
+    function photoStatus(message) {
+      const n = photoCount();
+      hint.textContent = message || (shrinking ? 'Shrinking photos...' : n ? `${n} photo${n === 1 ? '' : 's'} ready.` : HINT);
+      document.getElementById('submitBtn').disabled = shrinking > 0;
+    }
+
+    function drawSlots() {
+      document.querySelectorAll('.pslot').forEach(el => {
+        const img = el.querySelector('img');
+        const data = picked[el.dataset.kind];
+        img.hidden = !data;
+        if (data) img.src = data; else img.removeAttribute('src');
+        el.classList.toggle('full', !!data);
+      });
+      const list = document.getElementById('moreList');
+      list.innerHTML = '';
+      morePicked.forEach((data, i) => list.appendChild(thumbWithRemove(data, () => {
+        morePicked.splice(i, 1); drawSlots(); photoStatus();
+      })));
+    }
+
+    function thumbWithRemove(data, onRemove) {
+      const wrap = document.createElement('span');
+      const img = document.createElement('img');
+      img.src = data; img.alt = '';
+      const x = document.createElement('button');
+      x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', 'Remove photo');
+      x.onclick = onRemove;
+      wrap.append(img, x);
+      return wrap;
+    }
+
+    document.querySelectorAll('.pslot input').forEach(input => {
+      input.addEventListener('change', async () => {
+        const f = input.files[0];
+        const kind = input.closest('.pslot').dataset.kind;
+        input.value = '';
+        if (!f) return;
+        if (!picked[kind] && photoCount() >= MAX_PHOTOS) { photoStatus(`${MAX_PHOTOS} photos is the limit. Remove one first.`); return; }
+        let problem = '';
+        shrinking++; photoStatus();
+        try { picked[kind] = await shrink(f, kind); } catch (err) { problem = err.message; }
+        shrinking--; drawSlots(); photoStatus(problem);
+      });
     });
+
+    document.getElementById('morePhotos').addEventListener('change', async (e) => {
+      const files = [...e.target.files];
+      e.target.value = '';
+      let problem = '';
+      shrinking++; photoStatus();
+      for (const f of files) {
+        if (photoCount() >= MAX_PHOTOS) { problem = `${MAX_PHOTOS} photos is the limit. The rest were skipped.`; break; }
+        try { morePicked.push(await shrink(f, 'extra')); drawSlots(); } catch (err) { problem = err.message; }
+      }
+      shrinking--; drawSlots(); photoStatus(problem);
+    });
+
+    function clearPhotos() {
+      Object.keys(picked).forEach(k => picked[k] = '');
+      morePicked = [];
+      drawSlots(); photoStatus();
+    }
+
+    // Everything except the front lives in inventoryItems/{id}/photos, one
+    // document each, because a single Firestore document is capped at 1 MB.
+    const photosOf = (itemRef) => itemRef.collection('photos');
+
+    async function managePhotos(docId, box) {
+      const itemRef = db.collection('inventoryItems').doc(docId);
+      const snap = await photosOf(itemRef).orderBy('order').get();
+      box.innerHTML = '';
+      const strip = document.createElement('div');
+      strip.className = 'pstrip';
+      snap.forEach(p => strip.appendChild(thumbWithRemove(p.data().data, async () => {
+        if (!confirm('Remove this photo from the listing?')) return;
+        try {
+          await p.ref.delete();
+          await itemRef.update({ photo_count: snap.size - 1 });
+          await managePhotos(docId, box);
+        } catch (err) { alert('Could not remove it: ' + err.message); }
+      })));
+      const add = document.createElement('label');
+      add.className = 'pmore';
+      add.textContent = '+ Add photos';
+      const input = document.createElement('input');
+      input.type = 'file'; input.accept = 'image/*'; input.multiple = true; input.hidden = true;
+      add.appendChild(input);
+      const note = document.createElement('small');
+      note.style.color = 'var(--muted)';
+      note.textContent = `${snap.size} added besides the front photo.`;
+      input.onchange = async () => {
+        const files = [...input.files].slice(0, MAX_PHOTOS - 1 - snap.size);
+        const skipped = input.files.length - files.length;
+        if (!files.length) { note.textContent = `${MAX_PHOTOS} photos is the limit. Remove one first.`; return; }
+        note.textContent = 'Uploading...';
+        try {
+          const batch = db.batch();
+          const start = Date.now();
+          for (let i = 0; i < files.length; i++) {
+            batch.set(photosOf(itemRef).doc(String(start + i)), { data: await shrink(files[i], 'extra'), kind: 'extra', order: start + i });
+          }
+          batch.update(itemRef, { photo_count: snap.size + files.length });
+          await batch.commit();
+          await managePhotos(docId, box);
+          if (skipped) alert(`${skipped} photo(s) skipped: ${MAX_PHOTOS} is the limit.`);
+        } catch (err) { note.textContent = 'Upload failed: ' + err.message; }
+      };
+      box.append(strip, add, note);
+    }
 
     // Hidden picker used by the "Fix photo" buttons on existing items
     const fixPicker = document.createElement('input');
@@ -683,6 +839,83 @@
       });
     }
 
+    // Same lot number the shop prints on the tag
+    const lotOf = (id) => 'IBX-' + id.slice(0, 4).toUpperCase();
+
+    const FLAWS_MAX = 600;
+    function countChars(field, out) {
+      const show = () => { out.textContent = `${field.value.length} / ${FLAWS_MAX}`; };
+      field.addEventListener('input', show);
+      show();
+      return show;
+    }
+
+    // Edit the details of a saved item (photos have their own buttons)
+    function editForm(id, d, box) {
+      const f = document.createElement('form');
+      f.className = 'editbox';
+      const add = (name, el, value) => {
+        const wrap = mk('label', name);
+        el.value = value;
+        el.style.marginTop = '4px';
+        wrap.appendChild(el);
+        f.appendChild(wrap);
+        return el;
+      };
+      const input = (type) => { const e = document.createElement('input'); e.type = type; e.required = true; return e; };
+      // Copy the choices from the intake form, keeping any older value that is not on the list
+      const choices = (sourceId, value) => {
+        const e = document.getElementById(sourceId).cloneNode(true);
+        e.removeAttribute('id');
+        [...e.options].forEach(o => { o.defaultSelected = false; if (o.disabled) o.remove(); });
+        if (![...e.options].some(o => o.value === value)) e.add(new Option(value || 'Pick one', value));
+        return e;
+      };
+      const brand = add('Brand / title', input('text'), d.brand || '');
+      const category = add('Category', choices('category', d.category || ''), d.category || '');
+      const size = add('Size', input('text'), d.size || '');
+      const price = input('number');
+      price.min = '1'; price.step = 'any';
+      add('Price ($ USD)', price, d.price ?? '');
+      const grade = add('Grade', choices('grade', d.grade || ''), d.grade || '');
+      const flaws = document.createElement('textarea');
+      flaws.rows = 4; flaws.maxLength = FLAWS_MAX;
+      add('Flaws & work done', flaws, d.flaws || d.notes || '');
+      const count = mk('small'); count.className = 'count';
+      f.appendChild(count);
+      countChars(flaws, count);
+      const link = add('Stripe Buy Link', input('url'), d.payment_link || '');
+
+      const save = mk('button', 'Save changes'); save.type = 'submit'; save.className = 'submit-btn';
+      const cancel = mk('button', 'Cancel'); cancel.type = 'button';
+      cancel.onclick = () => { box.hidden = true; box.innerHTML = ''; };
+      f.append(save, cancel);
+      f.onsubmit = async (e) => {
+        e.preventDefault();
+        save.disabled = true;
+        try {
+          await db.collection('inventoryItems').doc(id).update({
+            brand: brand.value.trim(),
+            category: category.value,
+            size: size.value.trim(),
+            price: parseFloat(price.value),
+            grade: grade.value,
+            flaws: flaws.value.trim(),
+            payment_link: link.value.trim()
+          });
+          banner.textContent = `✓ Saved changes to ${lotOf(id)}`;
+          banner.className = 'status-banner success';
+          await loadItems();
+          banner.scrollIntoView({ block: 'nearest' });
+        } catch (err) {
+          save.disabled = false;
+          alert('Could not save: ' + err.message);
+        }
+      };
+      box.innerHTML = '';
+      box.appendChild(f);
+    }
+
     async function loadItems() {
       const list = document.getElementById('itemList');
       const snap = await db.collection('inventoryItems').where('sold', '==', false).get();
@@ -693,7 +926,7 @@
         const row = document.createElement('div');
         row.style.cssText = 'display:flex;justify-content:space-between;align-items:center;gap:8px';
         const label = document.createElement('span');
-        label.textContent = `${d.brand || ''} ${d.category || ''} · ${d.size || ''} · $${d.price}`;
+        label.textContent = `${lotOf(doc.id)} · ${d.brand || ''} ${d.category || ''} · ${d.size || ''} · $${d.price}`;
         const thumb = document.createElement('img');
         thumb.src = d.photo_url || '';
         thumb.alt = '';
@@ -714,10 +947,29 @@
           loadItems();
         };
         const actions = document.createElement('span');
-        actions.style.cssText = 'display:flex;gap:0;flex:none';
-        actions.append(fix, btn);
+        actions.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px 0';
+        const photosBtn = document.createElement('button');
+        photosBtn.textContent = 'Photos';
+        photosBtn.style.marginRight = '8px';
+        const box = document.createElement('div');
+        box.hidden = true;
+        photosBtn.onclick = () => {
+          box.hidden = !box.hidden;
+          if (!box.hidden) managePhotos(doc.id, box).catch(err => { box.textContent = 'Could not load photos: ' + err.message; });
+        };
+        const editBtn = document.createElement('button');
+        editBtn.textContent = 'Edit';
+        editBtn.style.marginRight = '8px';
+        const editBox = document.createElement('div');
+        editBox.hidden = true;
+        editBtn.onclick = () => {
+          editBox.hidden = !editBox.hidden;
+          if (!editBox.hidden) editForm(doc.id, d, editBox); else editBox.innerHTML = '';
+        };
+        actions.append(editBtn, photosBtn, fix, btn);
+        row.style.flexWrap = 'wrap';
         row.append(thumb, label, actions);
-        list.appendChild(row);
+        list.append(row, editBox, box);
       });
     }
 
@@ -725,14 +977,16 @@
     const submitBtn = document.getElementById('submitBtn');
     const banner = document.getElementById('statusBanner');
 
+    const showFlawsCount = countChars(document.getElementById('flaws'), document.getElementById('flawsCount'));
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       banner.className = 'status-banner';
       banner.style.display = 'none';
 
-      const photo = photoData || document.getElementById('photoUrl').value.trim();
+      const photo = picked.front || document.getElementById('photoUrl').value.trim();
       if (!photo) {
-        banner.textContent = 'Add a photo (take one, or paste a link) before saving.';
+        banner.textContent = 'Add a front photo (take one, or paste a link) before saving.';
         banner.className = 'status-banner error';
         return;
       }
@@ -754,15 +1008,21 @@
       };
 
       try {
-        await db.collection('inventoryItems').add(itemData);
+        const extras = [['back', picked.back], ['tag', picked.tag], ['measure', picked.measure],
+          ...morePicked.map(d => ['extra', d])].filter(([, d]) => d);
+        const itemRef = db.collection('inventoryItems').doc();
+        const batch = db.batch();   // all or nothing: no half-saved listings
+        batch.set(itemRef, { ...itemData, photo_count: extras.length });
+        extras.forEach(([kind, data], i) => batch.set(photosOf(itemRef).doc(String(i)), { data, kind, order: i }));
+        await batch.commit();
 
-        banner.textContent = `✓ Item "${itemData.brand} ${itemData.category}" added to inventory!`;
+        banner.textContent = `✓ Item "${itemData.brand} ${itemData.category}" added to inventory! Tag it ${lotOf(itemRef.id)}.`;
         banner.className = 'status-banner success';
 
         form.reset();
-        photoData = '';
-        document.getElementById('photoPreview').style.display = 'none';
-        document.getElementById('photoHint').textContent = "Take a photo or pick one from your phone. It's shrunk and saved with the item, no link needed.";
+        showFlawsCount();
+        clearPhotos();
+        banner.scrollIntoView({ block: 'nearest' });
         document.getElementById('brand').focus();
         loadItems();
       } catch (err) {

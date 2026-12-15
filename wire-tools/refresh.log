@@ -18,3 +18,99 @@
 2026-11-06T05:30:05 ingest: sources ok 26/26; kept 133, shown by default 15 | by category: {"youth":4,"government":8,"resources":2,"hidden":118,"jobs":1} | dropped: {"place":900,"obituary":12,"old":32,"duplicate":3} | 
 2026-11-06T05:30:05 sanity ok: sources 26/26, shown 15, alerts 0
 2026-11-06T05:30:11 deployed hosting:connect
+2026-11-07T07:02:02 start
+2026-11-07T07:02:05 ingest: sources ok 26/26; kept 131, shown by default 16 | by category: {"resources":4,"youth":4,"government":7,"hidden":115,"jobs":1} | dropped: {"place":904,"obituary":9,"old":30,"duplicate":8} | 
+2026-11-07T07:02:05 sanity ok: sources 26/26, shown 16, alerts 0
+2026-11-07T07:02:12 deployed hosting:connect
+2026-11-11T06:05:09 start
+2026-11-11T06:05:12 ingest: sources ok 26/26; kept 123, shown by default 19 | by category: {"youth":6,"resources":2,"jobs":2,"events":1,"government":8,"hidden":104} | dropped: {"place":895,"obituary":11,"old":20,"duplicate":7} | 
+2026-11-11T06:05:12 sanity ok: sources 26/26, shown 19, alerts 0
+2026-11-11T06:05:18 deployed hosting:connect
+2026-11-13T22:17:42 start
+2026-11-13T22:17:46 ingest: sources ok 26/26; kept 113, shown by default 20 | by category: {"youth":9,"government":6,"jobs":2,"resources":2,"events":1,"hidden":93} | dropped: {"place":912,"obituary":13,"old":12,"duplicate":8} | 
+2026-11-13T22:17:46 sanity ok: sources 26/26, shown 20, alerts 0
+2026-11-13T22:17:58 deployed hosting:connect
+2026-11-14T05:45:01 start
+2026-11-14T05:45:03 ingest: sources ok 26/26; kept 101, shown by default 17 | by category: {"youth":9,"government":4,"jobs":1,"resources":2,"events":1,"hidden":84} | dropped: {"place":904,"obituary":14,"old":12,"duplicate":8} | 
+2026-11-14T05:45:04 sanity ok: sources 26/26, shown 17, alerts 0
+2026-11-14T05:45:12 deployed hosting:connect
+2026-11-15T06:37:57 start
+2026-11-15T06:38:00 ingest: sources ok 26/26; kept 94, shown by default 22 | by category: {"youth":11,"government":6,"jobs":2,"resources":2,"events":1,"hidden":72} | dropped: {"place":896,"obituary":23,"old":11,"duplicate":6} | 
+2026-11-15T06:38:00 sanity ok: sources 26/26, shown 22, alerts 0
+2026-11-15T06:38:09 deployed hosting:connect
+2026-11-16T05:43:42 start
+2026-11-16T05:43:44 ingest: sources ok 26/26; kept 101, shown by default 21 | by category: {"government":5,"jobs":2,"youth":11,"resources":2,"events":1,"hidden":80} | dropped: {"place":887,"obituary":22,"old":8,"duplicate":8} | 
+2026-11-16T05:43:44 sanity ok: sources 26/26, shown 21, alerts 0
+2026-11-16T05:43:54 deployed hosting:connect
+2026-11-18T05:30:02 start
+2026-11-18T05:30:05 ingest: sources ok 26/26; kept 98, shown by default 24 | by category: {"resources":5,"government":5,"jobs":1,"youth":12,"events":1,"hidden":74} | dropped: {"place":897,"obituary":20,"old":4,"duplicate":7} | 
+2026-11-18T05:30:05 sanity ok: sources 26/26, shown 24, alerts 0
+2026-11-18T05:30:15 deployed hosting:connect
+2026-11-19T06:08:16 start
+2026-11-19T06:08:18 ingest: sources ok 26/26; kept 103, shown by default 27 | by category: {"resources":7,"government":5,"youth":12,"jobs":2,"hidden":76,"events":1} | dropped: {"place":879,"obituary":20,"old":5,"duplicate":5} | 
+2026-11-19T06:08:19 sanity ok: sources 26/26, shown 27, alerts 0
+2026-11-19T06:08:27 deployed hosting:connect
+2026-11-20T05:30:02 start
+2026-11-20T05:30:04 ingest: sources ok 24/26; kept 88, shown by default 15 | by category: {"resources":4,"government":4,"youth":6,"events":1,"hidden":73} | dropped: {"place":894,"obituary":24,"old":1,"duplicate":0} |   FAIL College of the Albemarle: HTTP 429 |   FAIL Search: Martin County: HTTP 429 | 
+2026-11-20T05:30:04 sanity ok: sources 24/26, shown 15, alerts 0
+2026-11-20T05:30:15 deployed hosting:connect
+2026-11-21T05:30:02 start
+2026-11-21T05:30:04 ingest: sources ok 26/26; kept 99, shown by default 23 | by category: {"youth":12,"government":7,"resources":3,"events":1,"hidden":76} | dropped: {"place":939,"obituary":23,"old":3,"duplicate":3} | 
+2026-11-21T05:30:04 sanity ok: sources 26/26, shown 23, alerts 0
+2026-11-21T05:30:19 deployed hosting:connect
+2026-11-22T05:30:02 start
+2026-11-22T05:30:04 ingest: sources ok 26/26; kept 104, shown by default 28 | by category: {"youth":15,"government":9,"jobs":1,"resources":2,"events":1,"hidden":76} | dropped: {"place":920,"obituary":24,"old":3,"duplicate":5} | 
+2026-11-22T05:30:05 sanity ok: sources 26/26, shown 28, alerts 0
+2026-11-22T05:30:13 deployed hosting:connect
+2026-11-23T05:30:02 start
+2026-11-23T05:30:04 ingest: sources ok 26/26; kept 97, shown by default 25 | by category: {"resources":4,"youth":12,"government":7,"jobs":1,"events":1,"hidden":72} | dropped: {"place":894,"obituary":33,"old":9,"duplicate":4} | 
+2026-11-23T05:30:04 sanity ok: sources 26/26, shown 25, alerts 0
+2026-11-23T05:30:14 deployed hosting:connect
+2026-11-24T05:30:02 start
+2026-11-24T05:30:04 ingest: sources ok 24/26; kept 111, shown by default 28 | by category: {"youth":14,"resources":4,"government":9,"hidden":83,"events":1} | dropped: {"place":955,"obituary":37,"old":8,"duplicate":8} |   FAIL Albemarle Area United Way: HTTP 429 |   FAIL Edenton This Week: HTTP 429 | 
+2026-11-24T05:30:04 sanity ok: sources 24/26, shown 28, alerts 0
+2026-11-24T05:30:17 deployed hosting:connect
+2026-11-25T05:30:01 start
+2026-11-25T05:30:04 ingest: sources ok 26/26; kept 149, shown by default 32 | by category: {"youth":13,"events":2,"resources":4,"government":12,"hidden":117,"jobs":1} | dropped: {"place":1080,"obituary":66,"old":12,"duplicate":18} | 
+2026-11-25T05:30:04 sanity ok: sources 26/26, shown 32, alerts 0
+2026-11-25T05:30:20 deployed hosting:connect
+2026-11-30T22:22:07 start
+2026-11-30T22:22:09 ingest: sources ok 26/26; kept 123, shown by default 26 | by category: {"alerts":2,"youth":7,"resources":4,"events":2,"jobs":1,"government":10,"hidden":97} | dropped: {"place":975,"obituary":59,"old":1,"duplicate":14} | 
+2026-11-30T22:22:09 sanity ok: sources 26/26, shown 26, alerts 2
+2026-11-30T22:22:20 deployed hosting:connect
+2026-12-01T06:53:21 start
+2026-12-01T06:53:23 ingest: sources ok 26/26; kept 113, shown by default 23 | by category: {"alerts":2,"youth":7,"resources":3,"events":3,"government":8,"hidden":90} | dropped: {"place":1009,"obituary":28,"old":1,"duplicate":9} | 
+2026-12-01T06:53:23 sanity ok: sources 26/26, shown 23, alerts 2
+2026-12-01T06:53:33 deployed hosting:connect
+2026-12-02T05:30:02 start
+2026-12-02T05:30:05 ingest: sources ok 25/26; kept 123, shown by default 24 | by category: {"alerts":2,"resources":5,"jobs":1,"youth":7,"government":8,"hidden":99,"events":1} | dropped: {"place":1029,"obituary":55,"old":1,"duplicate":10} |   FAIL Search: Albemarle region: HTTP 429 | 
+2026-12-02T05:30:05 sanity ok: sources 25/26, shown 24, alerts 2
+2026-12-02T05:30:15 deployed hosting:connect
+2026-12-03T05:30:02 start
+2026-12-03T05:30:05 ingest: sources ok 26/26; kept 107, shown by default 21 | by category: {"alerts":3,"resources":5,"events":2,"youth":7,"government":4,"hidden":86} | dropped: {"place":979,"obituary":23,"old":2,"duplicate":9} | 
+2026-12-03T05:30:05 sanity ok: sources 26/26, shown 21, alerts 3
+2026-12-03T05:30:13 deployed hosting:connect
+2026-12-07T05:30:01 start
+2026-12-07T05:30:04 ingest: sources ok 26/26; kept 152, shown by default 18 | by category: {"resources":6,"jobs":2,"government":4,"events":2,"hidden":134,"youth":4} | dropped: {"place":1024,"obituary":52,"old":8,"duplicate":13} | 
+2026-12-07T05:30:04 sanity ok: sources 26/26, shown 18, alerts 0
+2026-12-07T05:30:11 deployed hosting:connect
+2026-12-08T05:30:01 start
+2026-12-08T05:30:04 ingest: sources ok 26/26; kept 153, shown by default 14 | by category: {"resources":4,"jobs":2,"government":4,"hidden":139,"youth":4} | dropped: {"place":1024,"obituary":52,"old":7,"duplicate":17} | 
+2026-12-08T05:30:04 sanity ok: sources 26/26, shown 14, alerts 0
+2026-12-08T05:30:14 deployed hosting:connect
+2026-12-09T05:30:01 start
+2026-12-09T05:30:05 ingest: sources ok 26/26; kept 157, shown by default 13 | by category: {"resources":4,"jobs":2,"hidden":144,"government":3,"youth":4} | dropped: {"place":1030,"obituary":53,"old":9,"duplicate":15} | 
+2026-12-09T05:30:05 sanity ok: sources 26/26, shown 13, alerts 0
+2026-12-09T05:30:14 deployed hosting:connect
+2026-12-12T05:30:02 start
+2026-12-12T05:30:05 ingest: sources ok 26/26; kept 141, shown by default 18 | by category: {"resources":3,"youth":8,"events":2,"government":1,"jobs":4,"hidden":123} | dropped: {"place":1017,"obituary":57,"old":12,"duplicate":20} | 
+2026-12-12T05:30:05 sanity ok: sources 26/26, shown 18, alerts 0
+2026-12-12T05:30:16 deployed hosting:connect
+2026-12-13T05:30:02 start
+2026-12-13T05:30:04 ingest: sources ok 26/26; kept 124, shown by default 12 | by category: {"resources":3,"events":2,"government":1,"jobs":4,"hidden":112,"youth":2} | dropped: {"place":1006,"obituary":59,"old":10,"duplicate":24} | 
+2026-12-13T05:30:04 sanity ok: sources 26/26, shown 12, alerts 0
+2026-12-13T05:30:15 deployed hosting:connect
+2026-12-14T05:30:01 start
+2026-12-14T05:30:04 ingest: sources ok 26/26; kept 129, shown by default 14 | by category: {"resources":3,"events":2,"government":3,"jobs":4,"hidden":115,"youth":2} | dropped: {"place":1007,"obituary":53,"old":10,"duplicate":20} | 
+2026-12-14T05:30:04 sanity ok: sources 26/26, shown 14, alerts 0
+2026-12-14T05:30:12 deployed hosting:connect
